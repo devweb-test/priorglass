@@ -6,7 +6,6 @@
   const slides = [...track.querySelectorAll('.partition-slide')];
   const controls = slider.querySelector('.partition-controls');
   const buttons = [...controls.querySelectorAll('button')];
-  const position = slider.querySelector('.partition-position');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   let current = 0;
   let width = track.clientWidth;
@@ -15,7 +14,6 @@
     // ResizeObserver restores the selected slide before new scroll offsets are read.
     if (track.clientWidth !== width) return;
     current = clamp(Math.round(track.scrollLeft / width));
-    position.textContent = `${current + 1} / ${slides.length}`;
     buttons[0].disabled = current === 0;
     buttons[1].disabled = current === slides.length - 1;
     slides.forEach((slide, index) => {
