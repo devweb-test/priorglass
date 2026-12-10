@@ -45,6 +45,7 @@
 .partition-more summary:hover{color:var(--green)}
 .partition-more summary .icon{width:24px;height:24px;transition:transform .2s}
 .partition-more[open] summary .icon{transform:rotate(180deg)}
+.partition-more[open]>summary>span{transform:none}
 .partition-more .more-open,.partition-more[open] .more-closed{display:none}
 .partition-more[open] .more-open{display:inline}
 .partition-more-copy{margin-top:24px}
