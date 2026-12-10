@@ -1,4 +1,4 @@
-"""Clip scanner edges in SVG; embed the original JPEG bytes without retouching.
+"""Clip scanner edges in SVG while preserving the original embedded JPEG bytes.
 
 Run from any directory with Python 3. The SVG works both online and via file://.
 Bounds are measured in original scan pixels, outside the printed content.
@@ -16,11 +16,29 @@ for document in manifest['documents']:
     assert min(left, top, right, bottom) >= 0
     assert display_width > width * .95 and display_height > height * .95
     original = base64.b64encode((ROOT / document['image']).read_bytes()).decode('ascii')
+    definitions = image_filter = ''
+    if 'paperWhitePoint' in document:
+        # A non-destructive SVG transfer removes the photographed paper tint.
+        # Pixel coordinates, printed content, signatures and seals stay intact.
+        white = document['paperWhitePoint']
+        black = document.get('paperBlackPoint', 0)
+        assert 0 <= black < white <= 1
+        slope = 1 / (white - black)
+        intercept = -black * slope
+        channels = ''.join(
+            f'<feFunc{channel} type="linear" slope="{slope:.8f}" intercept="{intercept:.8f}"/>'
+            for channel in 'RGB'
+        )
+        definitions = (
+            '<defs><filter id="paper-white" color-interpolation-filters="sRGB">'
+            f'<feComponentTransfer>{channels}</feComponentTransfer></filter></defs>'
+        )
+        image_filter = ' filter="url(#paper-white)"'
     svg = (
         '<svg xmlns="http://www.w3.org/2000/svg" '
         f'width="{display_width}" height="{display_height}" '
         f'viewBox="{left} {top} {display_width} {display_height}" overflow="hidden">'
-        f'<image width="{width}" height="{height}" href="data:image/jpeg;base64,{original}"/>'
+        f'{definitions}<image width="{width}" height="{height}"{image_filter} href="data:image/jpeg;base64,{original}"/>'
         '</svg>\n'
     )
     (ROOT / document['displayImage']).write_text(svg)

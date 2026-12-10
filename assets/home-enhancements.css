@@ -49,7 +49,7 @@
 .document-caption{display:flex;align-items:center;justify-content:space-between;flex:1;gap:18px;min-height:76px;padding:20px}
 .document-caption>h3{margin:0;font-size:16px;font-weight:600;letter-spacing:-.2px;line-height:1.5;color:var(--ink)}
 .document-caption>.icon{width:20px;height:20px;flex-shrink:0;color:var(--green);transition:transform .25s,color .25s}
-.document-open:hover{border-color:var(--green);box-shadow:0 12px 28px #16495b10}
+.document-open:hover{border-color:#d6e6ed;box-shadow:0 12px 28px #16495b10}
 .document-open:focus-visible{box-shadow:0 12px 28px #16495b10}
 .document-open:hover .document-caption>.icon{color:#479b39}
 @media(max-width:760px){.document-open{border-radius:24px}.document-caption{padding:18px;gap:15px;min-height:72px}.document-caption>h3{font-size:15px}.document-caption>.icon{width:19px;height:19px}}
@@ -209,3 +209,17 @@
 .services-visual{height:260px;margin-top:28px;overflow:hidden;isolation:isolate;mix-blend-mode:luminosity;opacity:.75;mask-image:radial-gradient(ellipse 68% 70% at 50% 50%,#000 40%,transparent 78%);-webkit-mask-image:radial-gradient(ellipse 68% 70% at 50% 50%,#000 40%,transparent 78%)}
 .services-visual>img{width:100%;height:100%;object-fit:cover;object-position:center}
 @media(max-width:760px){.services-visual{height:220px;max-width:540px;margin-top:15px}.document-details h3{font-size:16px}.document-details p{font-size:12px}}
+/* Aligned scan stages and caption baselines; original document contents remain visible. */
+#certificates .document-track{align-items:stretch}
+#certificates .document-card{align-self:stretch}
+#certificates .document-open{flex:1}
+#certificates .document-preview{aspect-ratio:210/297;background:#f3f9fc;padding:10px}
+#certificates .document-preview>img{width:100%;height:100%;object-fit:contain;object-position:center;background:transparent}
+#certificates .document-preview>img[src*="certificate-04"]{clip-path:inset(2%)}
+#certificates .document-caption{flex:1}
+#certificates .document-details{display:flex;flex-direction:column;height:100%}
+#certificates .document-details h3{min-height:2.8em}
+#certificates .document-details p{min-height:3.3em}
+#certificates .document-validity{margin-top:auto;padding-top:12px}
+#certificates .document-preview{position:relative}
+#certificates .document-preview>img{position:absolute;inset:10px;width:calc(100% - 20px);height:calc(100% - 20px)}

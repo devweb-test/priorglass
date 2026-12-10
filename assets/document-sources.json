@@ -102,10 +102,10 @@
       "width": 700,
       "height": 1000,
       "trimEdges": [
-        2,
-        2,
-        2,
-        2
+        4,
+        3,
+        4,
+        10
       ],
       "displayImage": "assets/review-letter-06-clean.svg",
       "company": "КИФАТО МК"
@@ -120,13 +120,15 @@
       "width": 700,
       "height": 1000,
       "trimEdges": [
-        2,
-        2,
-        2,
-        2
+        4,
+        4,
+        16,
+        10
       ],
       "displayImage": "assets/review-letter-07-clean.svg",
-      "company": "Медиавывеска"
+      "company": "Медиавывеска",
+      "paperWhitePoint": 0.84,
+      "paperBlackPoint": 0.05
     },
     {
       "kind": "review",
@@ -360,10 +362,10 @@
       "width": 1653,
       "height": 2324,
       "trimEdges": [
-        10,
-        12,
+        35,
         22,
-        12
+        35,
+        55
       ],
       "displayImage": "assets/certificate-04-clean.svg",
       "documentType": "Сертификат соответствия",
