@@ -46,13 +46,13 @@ def icon(key):
     return '<svg class="icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + PATHS[key] + '</svg>'
 
 
-def local(node):
+def local(node, prefix='../'):
     node = deepcopy(node)
     for el in node.select('[href],[src]'):
         for attr in ['href', 'src']:
             value = el.get(attr)
             if value and not value.startswith(('#', '/', 'http:', 'https:', 'tel:', 'mailto:', 'data:')):
-                el[attr] = '../' + value
+                el[attr] = prefix + value
     return node
 
 
@@ -160,16 +160,17 @@ def shared(product, question_text, process_title='Для изделий без �
 
 
 def write_page(slug, product, title, description, main, extra_styles=(), extra_scripts=()):
+    prefix = '../' * len(Path(slug).parts)
     head = deepcopy(HOME.head)
     head.title.string = title
     head.select_one('meta[name=description]')['content'] = description
     for script in head.select('script'):
         script.decompose()
     for tag in head.select('link[href]'):
-        tag['href'] = '../' + tag['href']
+        tag['href'] = prefix + tag['href']
     for name in ['partitions.css', 'product-pages.css', *extra_styles]:
         version = hashlib.sha256((ROOT / 'assets' / name).read_bytes()).hexdigest()[:12]
-        head.append(fragment('<link rel="stylesheet" href="../assets/' + name + '?v=' + version + '"/>'))
+        head.append(fragment('<link rel="stylesheet" href="' + prefix + 'assets/' + name + '?v=' + version + '"/>'))
     body = []
     for child in HOME.body.children:
         if not getattr(child, 'name', None):
@@ -177,10 +178,10 @@ def write_page(slug, product, title, description, main, extra_styles=(), extra_s
         if child.name == 'main':
             body.append('<main id="main" data-page="' + slug + '">' + main + '</main>')
         elif child.name != 'script':
-            body.append(str(local(child)))
+            body.append(str(local(child, prefix)))
     for name in ['home.js', 'home-enhancements.js', 'product-pages.js', *extra_scripts]:
         version = hashlib.sha256((ROOT / 'assets' / name).read_bytes()).hexdigest()[:12]
-        body.append('<script defer src="../assets/' + name + '?v=' + version + '"></script>')
+        body.append('<script defer src="' + prefix + 'assets/' + name + '?v=' + version + '"></script>')
     (ROOT / slug).mkdir(parents=True, exist_ok=True)
     (ROOT / slug / 'index.html').write_text('<!DOCTYPE html>\n<html lang="ru">' + str(head) + '<body class="bright-design partitions-page product-page ' + product + '-page">\n' + '\n'.join(body) + '\n</body></html>\n')
     from site_layout import sync_page_layout

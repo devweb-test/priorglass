@@ -1,0 +1,511 @@
+{
+  "importedOn": "2026-12-11",
+  "hub": {
+    "slug": "o-nas/prays-list",
+    "source": "https://priorglass.ru/o-nas/prays-list/",
+    "title": "Прайс-лист",
+    "intro": "Уважаемые клиенты и партнеры, обращаем Ваше внимание, что стоимость может меняться при определенных объемах заказа, также у нас индивидуальные условия для постоянных клиентов. Чтобы узнать стоимость, выберите ниже необходимый раздел.",
+    "choices": [
+      {
+        "title": "Узнать стоимость изделий с монтажом",
+        "href": "/stoimost-izdelij-s-montazhom/"
+      },
+      {
+        "title": "Узнать стоимость изделий без монтажа",
+        "href": "/stoimost-izdelij-bez-montazha/"
+      }
+    ]
+  },
+  "without": {
+    "slug": "stoimost-izdelij-bez-montazha",
+    "source": "https://priorglass.ru/stoimost-izdelij-bez-montazha/",
+    "title": "Стоимость изделий без монтажа",
+    "intro": "Уважаемые клиенты, обращаем Ваше внимание, что стоимость на изделия из стекла всегда зависит от количества изделий, а также от количества обработок и коэффициента используемого стекла с листа (т.е. от отхода). Ниже предоставлены ориентировочные цены на изделия за квадратный метр.",
+    "sections": [
+      {
+        "title": "Cтемалит",
+        "headers": [
+          "Наименование",
+          "Стоимость"
+        ],
+        "rows": [
+          [
+            "Cтемалит 4 мм",
+            "от 1000 руб. за м.кв."
+          ],
+          [
+            "Cтемалит 5 мм",
+            "от 1100 руб. за м.кв."
+          ],
+          [
+            "Cтемалит 6 мм",
+            "от 1200 руб. за м.кв."
+          ],
+          [
+            "Cтемалит 8 мм",
+            "от 1800 руб. за м.кв."
+          ],
+          [
+            "Cтемалит 10 мм",
+            "от 2000 руб. за м.кв."
+          ],
+          [
+            "Cтемалит 12 мм",
+            "от 2100 руб. за м.кв."
+          ]
+        ],
+        "originalPhoto": "/wp-content/uploads/2015/05/steklo_stemalit_2.jpg",
+        "photo": {
+          "path": "assets/prices/stemalite-hd.webp",
+          "width": 1536,
+          "height": 1024
+        }
+      },
+      {
+        "title": "Триплекс сырой",
+        "headers": [
+          "Наименование",
+          "Стоимость"
+        ],
+        "rows": [
+          [
+            "Триплекс сырой 3+3",
+            "от 1100 руб. за м.кв."
+          ],
+          [
+            "Триплекс сырой 4+4",
+            "от 1500 руб. за м.кв."
+          ],
+          [
+            "Триплекс сырой 5+5",
+            "от 1550 руб. за м.кв."
+          ],
+          [
+            "Триплекс сырой 6+6",
+            "от 1600 руб. за м.кв."
+          ],
+          [
+            "Триплекс сырой 8+8",
+            "от 2800 руб. за м.кв."
+          ],
+          [
+            "Триплекс сырой 10+10",
+            "от 3000 руб. за м.кв."
+          ],
+          [
+            "Триплекс сырой 12+12",
+            "от 3400 руб. за м.кв."
+          ]
+        ],
+        "originalPhoto": "/wp-content/uploads/Tripleks-steklo-600x250.jpg",
+        "photo": {
+          "path": "assets/triplex/stratobel-hd.webp",
+          "width": 1536,
+          "height": 1024
+        }
+      },
+      {
+        "title": "Триплекс каленый",
+        "headers": [
+          "Наименование",
+          "Стоимость"
+        ],
+        "rows": [
+          [
+            "Триплекс каленый 4+4",
+            "от 2500 руб. за м.кв."
+          ],
+          [
+            "Триплекс каленый 5+5",
+            "от 2650 руб. за м.кв."
+          ],
+          [
+            "Триплекс каленый 6+6",
+            "от 3200 руб. за м.кв."
+          ],
+          [
+            "Триплекс каленый 8+8",
+            "от 3800 руб. за м.кв."
+          ],
+          [
+            "Триплекс каленый 10+10",
+            "от 4000 руб. за м.кв."
+          ],
+          [
+            "Триплекс каленый 12+12",
+            "от 5000 руб. за м.кв."
+          ]
+        ],
+        "originalPhoto": "/wp-content/uploads/2015/05/Tripleks-steklo-300x225.jpg",
+        "photo": {
+          "path": "assets/triplex/sentryglas-hd.webp",
+          "width": 1536,
+          "height": 1024
+        }
+      },
+      {
+        "title": "Стекло закаленное",
+        "headers": [
+          "Наименование",
+          "Стоимость"
+        ],
+        "rows": [
+          [
+            "Стекло закаленное 4 мм",
+            "от 700 руб. за м.кв."
+          ],
+          [
+            "Стекло закаленное 5 мм",
+            "от 750 руб. за м.кв."
+          ],
+          [
+            "Стекло закаленное  6мм",
+            "от 800 руб. за м.кв."
+          ],
+          [
+            "Стекло закаленное 8 мм",
+            "от 1300 руб. за м.кв."
+          ],
+          [
+            "Стекло закаленное 10 мм",
+            "от 1400 руб. за м.кв."
+          ],
+          [
+            "Стекло закаленное 12 мм",
+            "от 2000 руб. за м.кв."
+          ]
+        ],
+        "originalPhoto": "/wp-content/uploads/2015/05/zakalennoe_steklo_6-300x225.jpg",
+        "photo": {
+          "path": "assets/tempered/glass-clear-hd.webp",
+          "width": 1536,
+          "height": 1024
+        }
+      },
+      {
+        "title": "Гнутое закаленное стекло",
+        "headers": [
+          "Наименование",
+          "Стоимость"
+        ],
+        "rows": [
+          [
+            "Гнутое закаленное стекло 5 мм",
+            "от 1200 руб. за м.кв."
+          ],
+          [
+            "Гнутое закаленное стекло 6мм",
+            "от 1700 руб. за м.кв."
+          ],
+          [
+            "Гнутое закаленное стекло 8 мм",
+            "от 2500 руб. за м.кв."
+          ],
+          [
+            "Гнутое закаленное стекло 10 мм",
+            "от 3500 руб. за м.кв."
+          ],
+          [
+            "Гнутое закаленное стекло 12 мм",
+            "от 4000 руб. за м.кв."
+          ]
+        ],
+        "originalPhoto": "/wp-content/uploads/Gnutoe-steklo-7-575x400.jpg",
+        "photo": {
+          "path": "assets/prices/curved-glass-hd.webp",
+          "width": 1536,
+          "height": 1024
+        }
+      }
+    ]
+  },
+  "with": {
+    "slug": "stoimost-izdelij-s-montazhom",
+    "source": "https://priorglass.ru/stoimost-izdelij-s-montazhom/",
+    "title": "Стоимость изделий с монтажом",
+    "intro": "Уважаемые клиенты и партнеры, компания «ПРИОРГЛАСС» приглашает Вас к сотрудничеству. За годы работы нами накоплен огромный опыт работы в сфере внутренних и внешних светопрозрачных конструкций.",
+    "facadeTitle": "Фасадное остекление зданий",
+    "facadeIntro": "Мы предлагаем следующие виды остекления фасадов здания:",
+    "facades": [
+      {
+        "title": "Структурное остекление фасадов",
+        "price": "от 8500 руб. за м 2",
+        "href": "https://priorglass.ru/osteklenie-zdanij/strukturnoe-osteklenie/",
+        "originalPhoto": "/wp-content/uploads/strukturnoe_osteklenie_min.jpg",
+        "photo": {
+          "path": "assets/portfolio/1e3289f1919d63bc.webp",
+          "width": 1179,
+          "height": 642
+        }
+      },
+      {
+        "title": "Стоечно-ригельное остекление зданий",
+        "price": "от 7000 руб. за м 2",
+        "href": "https://priorglass.ru/stoechno-rigelnoe-osteklenie/",
+        "originalPhoto": "/wp-content/uploads/3b_min.jpg",
+        "photo": {
+          "path": "assets/portfolio/11a53634a3eb348f.webp",
+          "width": 1179,
+          "height": 874
+        }
+      },
+      {
+        "title": "Спайдерное остекление зданий",
+        "price": "от 13000 руб. за м 2",
+        "href": "https://priorglass.ru/osteklenie-zdanij/spaydernoe-osteklenie/",
+        "originalPhoto": "/wp-content/uploads/spajdernoe_osteklenie_min.jpg",
+        "photo": {
+          "path": "assets/prices/spider-glazing-hd.webp",
+          "width": 1536,
+          "height": 1024
+        }
+      },
+      {
+        "title": "Полуструктурное остекление фасадов зданий",
+        "price": "от 7100 руб. за м 2",
+        "href": "https://priorglass.ru/osteklenie-zdanij/polustrukturnoe-osteklenie-fasadov/",
+        "originalPhoto": "/wp-content/uploads/polustrukturnoe-osteklenie_min.jpg",
+        "photo": {
+          "path": "assets/portfolio/ca2572645fc82e1a.webp",
+          "width": 1800,
+          "height": 1350
+        }
+      },
+      {
+        "title": "Панорамное остекление фасадов",
+        "price": "от 8000 руб. за м 2",
+        "href": "https://priorglass.ru/osteklenie-zdanij/panoramnoe-osteklenie-fasadov/",
+        "originalPhoto": "/wp-content/uploads/Panoramnoe-osteklenie_min.jpg",
+        "photo": {
+          "path": "assets/panoramnoe-osteklenie-1-d652511f272b.jpg",
+          "width": 1024,
+          "height": 819
+        }
+      },
+      {
+        "title": "Модульное остекление фасадов зданий",
+        "price": "от 12000 руб. за м 2",
+        "href": "https://priorglass.ru/osteklenie-zdanij/elementnoe-modulnoe-osteklenie/",
+        "originalPhoto": "/wp-content/uploads/zeppelin_2new-1.jpg",
+        "photo": {
+          "path": "assets/portfolio/a023c29a454ccee1.webp",
+          "width": 1158,
+          "height": 610
+        }
+      },
+      {
+        "title": "Джамбо остекление фасадов зданий",
+        "price": "от 9000 руб. за м 2",
+        "href": "https://priorglass.ru/osteklenie-zdanij/dzhambo-osteklenie/",
+        "originalPhoto": "/wp-content/uploads/Osteklenie-dzhambo_min.jpg",
+        "photo": {
+          "path": "assets/portfolio/55bdd78e73a5bdf8.webp",
+          "width": 1179,
+          "height": 884
+        }
+      },
+      {
+        "title": "Вантовое (планарное) остекление",
+        "price": "от 15000 руб. за м 2",
+        "href": "https://priorglass.ru/osteklenie-zdanij/planarnoe-vantovoe-osteklenie/",
+        "originalPhoto": "/wp-content/uploads/top4_min.jpg",
+        "photo": {
+          "path": "assets/prices/cable-glazing-hd.webp",
+          "width": 1536,
+          "height": 1024
+        }
+      },
+      {
+        "title": "Безрамное остекление зданий",
+        "price": "от 9000 руб. за м 2",
+        "href": "https://priorglass.ru/osteklenie-zdanij/bezramnoe-osteklenie/",
+        "originalPhoto": "/wp-content/uploads/terraces_min.jpg",
+        "photo": {
+          "path": "assets/portfolio/9f055435fbeb82b2.webp",
+          "width": 1179,
+          "height": 1168
+        }
+      }
+    ],
+    "benefitsTitle": "Вот почему стоит выбрать именно компанию «ПРИОРГЛАСС»",
+    "benefits": [
+      "Собственное производство. Работая с нами, Вы всегда можете быть уверены, что получаете лучшую стоимость на рынке.",
+      "Срочное изготовление. Порой приходится проявлять гибкость в сроках изготовления конструкций. Это наш конек. В отдельных случая возможно изготовление конструкций с закаленным стеклом или триплексом за 1-3 дня.",
+      "Качество. В производстве конструкций мы используем только стекло наивысшей марки М1. Все вырезы и отверстия под фурнитуру изготавливаются только на высокоточном оборудовании, ручная работа исключена. С производства стекло отправляется на монтаж только в чистом виде.",
+      "Комплексность. Работая с нами, Вы получаете все в одном месте (замер, проектирование, производство, доставка, монтаж).",
+      "Широкий ассортимент. Немного изучив наш ассортимент на сайте, можно понять, что компания «ПРИОРГЛАСС» осуществляет комплексную работу с застройщиками, генподрядчиками и другими компаниями строительной сферы. Нам можно доверить обустройство объектов в комплексе: стеклянные перегородки, двери, ограждения, противопожарные конструкции, облицовка стен, ригельно-стоечное остекление и т.д. Доверяя все работы одному подрядчику Вы снимаете с себя ненужные заботы, мы их берем на себя.",
+      "Опыт работы. За весь период работы нашей компании на рынке по 01.01.2017г. нами было смонтировано 1279 объектов разной сложности. Вы можете быть уверены, что работая с нами, риски получить некачественную продукцию или наткнуться на неисполнение обязательств со стороны подрядчика сведены к минимуму.",
+      "Условия сотрудничества. Все наши действия направлены на долгосрочную работу. В некоторых случая возможно согласование работы по пост-оплате или работе с отсрочкой платежа.",
+      "Гарантия. На все наши конструкции распространяется гарантия, а также пост-гарантийное обслуживание.",
+      "Наши сотрудники = Ваши сотрудники. Существует ряд объектов, где нашу компанию нанимают для выполнения каких-либо работ, при этом у заказчика есть потребность, чтобы наши сотрудники представлялись компанией Заказчика. Для нас в этом нет никаких проблем. Наши сотрудники при необходимости могут надеть униформу Вашей компании."
+    ],
+    "perksTitle": "Что Вы получаете, работая с нами",
+    "perks": [
+      "оперативное решение поставленных задач (конструктивные решения, подбор фурнитуры и материалов)",
+      "бесплатные образцы",
+      "высокое качество монтажа и произведенной продукции",
+      "бесплатный выезд на замер-консультацию",
+      "взаимовыгодное долгосрочное сотрудничество",
+      "полный комплекс услуг от поставки до сервисного и пост-гарантийного обслуживания"
+    ],
+    "note": "Обращаем Ваше внимание, что стоимость изделий с монтажом всегда зависит от количества. Чтобы узнать стоимость, перейдите по ссылке интересующей Вас продукции:",
+    "groups": [
+      {
+        "title": "Стеклянные перегородки",
+        "href": "https://priorglass.ru/steklyannye-peregorodki/",
+        "cards": [
+          {
+            "title": "Безрамные перегородки",
+            "href": "https://priorglass.ru/steklyannye-peregorodki/bezramnye-steklyannye-peregorodki/",
+            "price": "от 2000 руб. за м 2",
+            "originalPhoto": "/wp-content/uploads/Peregorodki_bezramnye-1.jpg",
+            "photo": {
+              "path": "assets/partitions/type-01-clean.webp",
+              "width": 1402,
+              "height": 1122
+            }
+          },
+          {
+            "title": "Каркасные перегородки",
+            "href": "https://priorglass.ru/steklyannye-peregorodki/karkasnye-peregorodki/",
+            "price": "от 2000 руб. за м 2",
+            "originalPhoto": "/wp-content/uploads/Steklyannye-peregorodki-s-plenkoj.jpg",
+            "photo": {
+              "path": "assets/partitions/type-08.webp",
+              "width": 2240,
+              "height": 1500
+            }
+          },
+          {
+            "title": "Стеклянные межкомнатные перегородки",
+            "href": "https://priorglass.ru/steklyannye-peregorodki/mezhkomnatnyie-dlya-zonirovaniya-v-kvartire/",
+            "price": "от 2500 руб. за м 2",
+            "originalPhoto": "/wp-content/uploads/peregorodki-dlya-zonirovaniya-iz-stekla_3.png",
+            "photo": {
+              "path": "assets/partitions/type-10-clean.webp",
+              "width": 1445,
+              "height": 1088
+            }
+          }
+        ]
+      },
+      {
+        "title": "Остекление зданий",
+        "href": "https://priorglass.ru/osteklenie-zdanij/",
+        "cards": [
+          {
+            "title": "Изготовление витрин из стекла",
+            "href": "https://priorglass.ru/osteklenie-zdanij/vitriny-iz-stekla/",
+            "price": "от 2000 руб. за м 2",
+            "originalPhoto": "/wp-content/uploads/TSelnosteklyannye-peregorodki-1.jpg",
+            "photo": {
+              "path": "assets/portfolio/92caf513933345c5.webp",
+              "width": 1800,
+              "height": 1195
+            }
+          },
+          {
+            "title": "Модульное остекление фасадов",
+            "href": "https://priorglass.ru/osteklenie-zdanij/elementnoe-modulnoe-osteklenie/",
+            "price": "от 12000 руб. за м 2",
+            "originalPhoto": "/wp-content/uploads/zeppelin_2new-1.jpg",
+            "photo": {
+              "path": "assets/portfolio/a023c29a454ccee1.webp",
+              "width": 1158,
+              "height": 610
+            }
+          },
+          {
+            "title": "Остекление лифтовых шахт",
+            "href": "https://priorglass.ru/osteklenie-zdanij/osteklenie-liftovykh-shakht/",
+            "price": "от 12000 руб. за м 2",
+            "originalPhoto": "/wp-content/uploads/osteklenie-liftovykh-shakht.jpg",
+            "photo": {
+              "path": "assets/portfolio/6d6344f015a75425.webp",
+              "width": 1179,
+              "height": 1056
+            }
+          }
+        ]
+      },
+      {
+        "title": "Стеклянные душевые кабины",
+        "href": "https://priorglass.ru/steklyannye-dushevye-kabiny/",
+        "cards": [
+          {
+            "title": "Стеклянные перегородки для ванной",
+            "href": "https://priorglass.ru/steklyannye-dushevye-kabiny/peregorodki-dlya-vannoy-iz-stekla/",
+            "price": "от 13000 руб. за м 2",
+            "originalPhoto": "/wp-content/uploads/8.steklannie-shtorki-3.png",
+            "photo": {
+              "path": "assets/portfolio/4ecebd3e78a6274a.webp",
+              "width": 1179,
+              "height": 1467
+            }
+          },
+          {
+            "title": "Стеклянные перегородки для душа",
+            "href": "https://priorglass.ru/steklyannye-dushevye-kabiny/dushevye-peregorodki/",
+            "price": "от 12000 руб. за м 2",
+            "originalPhoto": "/wp-content/uploads/1.dvery-dlya-dushevih.png",
+            "photo": {
+              "path": "assets/portfolio/44d94adb805d49a0.webp",
+              "width": 1179,
+              "height": 1460
+            }
+          },
+          {
+            "title": "Угловые душевые перегородки из стекла",
+            "href": "https://priorglass.ru/steklyannye-dushevye-kabiny/uglovye/",
+            "price": "от 35000 руб. за м 2",
+            "originalPhoto": "/wp-content/uploads/2015/05/Steklyannye-dushevye-kabiny.jpg",
+            "photo": {
+              "path": "assets/portfolio/11fe03ae9403d1b8.webp",
+              "width": 1179,
+              "height": 1454
+            }
+          }
+        ]
+      },
+      {
+        "title": "Стеклянные изделия",
+        "href": null,
+        "cards": [
+          {
+            "title": "Зенитные фонари",
+            "href": "https://priorglass.ru/zenitnye-fonari/",
+            "price": "от 9000 руб. за м 2",
+            "originalPhoto": "/wp-content/uploads/2015/05/Zenitnye-fonari-7.jpg",
+            "photo": {
+              "path": "assets/portfolio/4f8358f697015cfc.webp",
+              "width": 1400,
+              "height": 933
+            }
+          },
+          {
+            "title": "Козырьки из стекла",
+            "href": "https://priorglass.ru/kozyrki-iz-stekla/",
+            "price": "от 5000 руб. за м 2",
+            "originalPhoto": "/wp-content/uploads/Karkasnyj-vynosnoj-kozyrek.jpg",
+            "photo": {
+              "path": "assets/portfolio/7dda2b8e96849510.webp",
+              "width": 1179,
+              "height": 881
+            }
+          },
+          {
+            "title": "Мебель из стекла",
+            "href": "https://priorglass.ru/mebel-iz-stekla/",
+            "price": "от 7000 руб. за м 2",
+            "originalPhoto": "/wp-content/uploads/2015/05/Steklyanny-j-stol.jpg",
+            "photo": {
+              "path": "assets/triplex/application-furniture-hd.webp",
+              "width": 1536,
+              "height": 1024
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

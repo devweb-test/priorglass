@@ -7,7 +7,7 @@ import re
 from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parents[1]
-STANDARD_SLUGS = {'o-nas', 'kontakty', 'nashi-obekty', 'presentations-en', 'presentation-turkish', 'presentation-deutch', 'presentation_china'}
+STANDARD_SLUGS = {'o-nas', 'kontakty', 'nashi-obekty', 'presentations-en', 'presentation-turkish', 'presentation-deutch', 'presentation_china', 'o-nas/prays-list', 'stoimost-izdelij-bez-montazha', 'stoimost-izdelij-s-montazhom'}
 
 
 def breadcrumbs(items, container=False):
@@ -19,8 +19,8 @@ def breadcrumbs(items, container=False):
     return '<nav class="site-breadcrumbs' + (' container' if container else '') + '" aria-label="Хлебные крошки"><ol itemscope itemtype="https://schema.org/BreadcrumbList">' + ''.join(rows) + '</ol></nav>'
 
 
-def standard_hero(title, intro_html, visual_html, *, eyebrow, actions_html='', title_id='standard-page-title'):
-    return breadcrumbs([('../index.html', 'Главная'), ('', title)], True) + '<section class="container standard-hero" aria-labelledby="' + title_id + '"><div class="standard-hero-copy"><span class="eyebrow">' + escape(eyebrow) + '</span><h1 id="' + title_id + '">' + escape(title) + '</h1><div class="standard-hero-intro">' + intro_html + '</div>' + ('<div class="standard-hero-actions">' + actions_html + '</div>' if actions_html else '') + '</div><div class="standard-hero-visual">' + visual_html + '</div></section>'
+def standard_hero(title, intro_html, visual_html, *, eyebrow, actions_html='', title_id='standard-page-title', breadcrumb_items=None):
+    return breadcrumbs(breadcrumb_items or [('../index.html', 'Главная'), ('', title)], True) + '<section class="container standard-hero" aria-labelledby="' + title_id + '"><div class="standard-hero-copy"><span class="eyebrow">' + escape(eyebrow) + '</span><h1 id="' + title_id + '">' + escape(title) + '</h1><div class="standard-hero-intro">' + intro_html + '</div>' + ('<div class="standard-hero-actions">' + actions_html + '</div>' if actions_html else '') + '</div><div class="standard-hero-visual">' + visual_html + '</div></section>'
 
 
 def sync_page_layout(path):
@@ -50,7 +50,7 @@ def sync_page_layout(path):
                 break
         text = text[:start] + new + text[end:]
     relative = path.relative_to(ROOT)
-    standard = len(relative.parts) == 2 and relative.parts[0] in STANDARD_SLUGS
+    standard = '/'.join(relative.parts[:-1]) in STANDARD_SLUGS
     if standard:
         body = re.search(r'<body\b[^>]*class=["\']([^"\']*)["\']', text)
         classes = body[1].split()
