@@ -6,7 +6,7 @@ from product_components import ROOT, HOME, e, write_page
 from site_layout import standard_hero
 
 pages = json.loads((ROOT / 'assets/presentations-content.json').read_text())['pages']
-photos = ['equipment-cutting-hd.webp', 'triplex/application-design-hd.webp', 'tempered/product-office-c3c4602caaf1.jpg', 'triplex/application-construction-hd.webp']
+photos = ['equipment-cutting-hd.webp', 'triplex/application-design-hd.webp', 'presentations/office-partitions-hd.webp', 'triplex/application-construction-hd.webp']
 
 
 def paragraph(text):
@@ -27,7 +27,8 @@ for page in pages:
     intro = '<section class="container presentation-intro" lang="' + page['lang'] + '" aria-label="PRIORGLASS">' + ''.join(paragraph(p) for p in page['intro'][1:]) + '</section>'
     cards = []
     for i, group in enumerate(page['groups']):
-        cards.append('<section class="presentation-service" aria-labelledby="presentation-service-' + str(i) + '"><img src="../assets/' + photos[i] + '" alt="' + e(group['title']) + '" width="1448" height="960" loading="lazy" decoding="async"/><div class="presentation-service-copy"><h2 id="presentation-service-' + str(i) + '">' + e(group['title']) + '</h2><ul>' + ''.join('<li>' + e(item) + '</li>' for item in group['items']) + '</ul></div></section>')
+        width, height = (1536, 1024) if i == 2 else (1448, 960)
+        cards.append('<section class="presentation-service" aria-labelledby="presentation-service-' + str(i) + '"><img src="../assets/' + photos[i] + '" alt="' + e(group['title']) + '" width="' + str(width) + '" height="' + str(height) + '" loading="lazy" decoding="async"/><div class="presentation-service-copy"><h2 id="presentation-service-' + str(i) + '">' + e(group['title']) + '</h2><ul>' + ''.join('<li>' + e(item) + '</li>' for item in group['items']) + '</ul></div></section>')
     services = '<div class="container presentation-services" lang="' + page['lang'] + '">' + ''.join(cards) + '</div>'
     closing = '<section class="container presentation-closing" lang="' + page['lang'] + '" aria-label="PRIORGLASS">' + ''.join(paragraph(p) for p in page['closing']) + '</section>'
     write_page(page['slug'], 'presentations', page['title'] + ' — PRIORGLASS', page['intro'][0], hero + intro + services + closing, extra_styles=('presentations.css',))
