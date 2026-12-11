@@ -9,6 +9,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from copy import deepcopy
 from html import escape
+from runpy import run_path
 import hashlib,json,re
 from bs4 import BeautifulSoup
 
@@ -102,4 +103,5 @@ def detail(project):
 
 catalog()
 for project in PROJECTS:detail(project)
+run_path(str(ROOT/'scripts/sync-certificates.py'))['sync_certificates']()
 print(f'Built portfolio index and {len(PROJECTS)} project pages.')

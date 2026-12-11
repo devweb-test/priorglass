@@ -80,13 +80,6 @@ for slug in slugs:
  p=BY_SLUG[slug];assert 'partitions' in p['works'];card=local(template);card['href']='../nashi-obekty/'+slug+'/index.html';im=card.select_one('img');photo=p['photos'][0];im.attrs.update({'src':'../'+photo['path'],'alt':p['title'],'width':photo['width'],'height':photo['height']});card.h3.string=p['title'];card.select_one('.project-number').string='СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ';values={r['label']:r['value'] for r in p['params']};card.select_one('p').string=values.get('Адрес','Изготовление и монтаж перегородок');track.append(card)
 projects.select_one('a.all-projects')['href']='../nashi-obekty/index.html?work=partitions#portfolio-catalog'
 certificates=local(HOME.select_one('#certificates'));reviews=local(HOME.select_one('#reviews'))
-# The compact certificate rollback is specific to the homepage.
-if 'certificates-compact' in certificates.get('class',[]):
- certificates['class'].remove('certificates-compact')
- for el in certificates.select('[href],[src]'):
-  for attr in ['href','src']:
-   if 'certificate-04-home.svg' in el.get(attr,''):el[attr]='../assets/certificate-04-clean.svg'
- certificates.select('.document-details h3')[-1].string='Декларация — стеклопакеты'
 # Keep partition-page customer letters alongside the homepage's review collection.
 review_template=reviews.select_one('.document-card')
 for row in DATA['reviews']:

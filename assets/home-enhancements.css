@@ -33,7 +33,7 @@
 .client-logo img{mix-blend-mode:multiply}
 .client-logo:hover{transform:translateY(-3px);box-shadow:0 12px 25px #12627c10}
 .document-section{background:#f1faff}
-.certificates-section{background:#fff}
+.certificates-section{background:#fff;font-size:17px;line-height:1.75}
 .document-section .section-head{align-items:center;margin-bottom:22px}
 .document-controls{display:flex;gap:10px;flex-shrink:0}
 .document-controls button,.viewer-bottom button{width:48px;height:48px;border:1px solid #b6dfea;border-radius:50%;background:#fff;font-size:24px;color:var(--teal);transition:background .2s,color .2s,transform .2s}
@@ -188,12 +188,14 @@
 @media(max-width:360px){.bright-design .topbar .header-phones>a{font-size:9px;letter-spacing:-.35px}.header-phones small{font-size:7px}.bright-design .topbar .header-phones{gap:6px}.header-contact-actions>button,.bright-design .header-contact-actions>.callback{font-size:10px;padding-inline:9px}.mounting-card>img{height:100px}.mounting-card>span{font-size:12px;padding:12px;gap:6px}.mounting-showcase h3{font-size:19px}.portal-grid>div>span{font-size:11px}.portal-logo{width:62px;height:62px}.document-section h2{font-size:26px}.document-section .eyebrow{font-size:8px}.document-controls{gap:6px}.document-controls button{width:33px;height:33px;font-size:18px}.footer-project h2{font-size:26px}.footer-project-actions>.button{font-size:12px}.footer-nav>a{font-size:12px}.footer-contacts{column-gap:14px}.footer-contacts>a[href^="tel:"]{font-size:11px}.footer-contacts .footer-email{font-size:11px;gap:5px}.footer-project{padding:23px 18px}.site-footer .container{width:calc(100% - 30px)}.viewer-toolbar h2{max-width:calc(100% - 130px);font-size:11px}.viewer-toolbar>div{gap:5px}.viewer-toolbar button{width:32px;height:32px}.viewer-bottom{gap:12px}}
 @media(prefers-reduced-motion:reduce){.bright-design *,.bright-design *:before,.bright-design *:after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 
-/* Compact document cards: the scan determines its own height. */
-#certificates .document-track{align-items:flex-start}
-#certificates .document-open{flex:none}
+/* Equal card bottoms; scans retain their own aspect ratios. */
+#certificates .document-track{align-items:stretch}
+#certificates .document-open{flex:1}
 #certificates .document-preview{aspect-ratio:auto}
 #certificates .document-preview>img{height:auto;object-fit:initial}
-#certificates .document-caption{align-items:flex-start;min-height:0;padding:18px;gap:12px}
+#certificates .document-caption{align-items:stretch;min-height:0;padding:18px;gap:12px}
+#certificates .document-details{display:flex;flex-direction:column}
+#certificates .document-validity{margin-top:auto;padding-top:12px}
 .document-details{min-width:0;flex:1}
 .document-details h3{font-size:17px;line-height:1.4;letter-spacing:-.3px;color:var(--ink)}
 .document-kind{display:block;margin-top:10px;font-size:11px;line-height:1.5;font-weight:600;color:#08758d}
@@ -209,27 +211,3 @@
 .services-visual{height:260px;margin-top:28px;overflow:hidden;isolation:isolate;mix-blend-mode:luminosity;opacity:.75;mask-image:radial-gradient(ellipse 68% 70% at 50% 50%,#000 40%,transparent 78%);-webkit-mask-image:radial-gradient(ellipse 68% 70% at 50% 50%,#000 40%,transparent 78%)}
 .services-visual>img{width:100%;height:100%;object-fit:cover;object-position:center}
 @media(max-width:760px){.services-visual{height:220px;max-width:540px;margin-top:15px}.document-details h3{font-size:16px}.document-details p{font-size:12px}}
-/* Aligned scan stages and caption baselines; original document contents remain visible. */
-#certificates .document-track{align-items:stretch}
-#certificates .document-card{align-self:stretch}
-#certificates .document-open{flex:1}
-#certificates .document-preview{aspect-ratio:210/297;background:#f3f9fc;padding:10px}
-#certificates .document-preview>img{width:100%;height:100%;object-fit:contain;object-position:center;background:transparent}
-#certificates .document-preview>img[src*="certificate-04"]{clip-path:inset(2%)}
-#certificates .document-caption{flex:1}
-#certificates .document-details{display:flex;flex-direction:column;height:100%}
-#certificates .document-details h3{min-height:2.8em}
-#certificates .document-details p{min-height:3.3em}
-#certificates .document-validity{margin-top:auto;padding-top:12px}
-#certificates .document-preview{position:relative}
-#certificates .document-preview>img{position:absolute;inset:10px;width:calc(100% - 20px);height:calc(100% - 20px)}
-/* The homepage retains the compact certificate layout from before scan alignment. */
-#certificates.certificates-compact .document-track{align-items:flex-start}
-#certificates.certificates-compact .document-card{align-self:auto}
-#certificates.certificates-compact .document-open{flex:none}
-#certificates.certificates-compact .document-preview{aspect-ratio:auto;background:#fff;padding:0;position:static}
-#certificates.certificates-compact .document-preview>img{width:100%;height:auto;object-fit:initial;position:static;inset:auto;clip-path:none}
-#certificates.certificates-compact .document-details{display:block;height:auto}
-#certificates.certificates-compact .document-details h3,#certificates.certificates-compact .document-details p{min-height:initial}
-#certificates.certificates-compact .document-validity{margin-top:12px;padding-top:0}
-#certificates.certificates-compact .document-open:hover{border-color:var(--green)}
