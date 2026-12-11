@@ -34,14 +34,6 @@
   });
   readHash();
   window.addEventListener('hashchange', readHash);
-  const search = document.getElementById('contact-city-search');
-  const cards = [...document.querySelectorAll('.contact-region')];
-  const normalize = value => value.toLocaleLowerCase('ru').replace(/ё/g, 'е').trim();
-  search.addEventListener('input', () => {
-    const words = normalize(search.value).split(/\s+/).filter(Boolean);
-    cards.forEach(card => { card.hidden = !words.every(word => normalize(card.textContent).includes(word)); });
-    document.querySelector('.contacts-region-empty').hidden = cards.some(card => !card.hidden);
-  });
   document.querySelectorAll('[data-load-map]').forEach(button => button.addEventListener('click', () => {
     const container = button.closest('[data-map-src]');
     const iframe = document.createElement('iframe');
