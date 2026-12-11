@@ -52,6 +52,8 @@
 .partition-feature{padding:29px;background:#fff;border-radius:21px}
 .partition-feature h3{font-size:21px;line-height:1.5;letter-spacing:-.45px;margin-top:24px}
 .partition-feature>.partition-icon{background:#eefaff}
+.partition-feature,.partition-application{box-shadow:0 4px 15px #12627c03;transition:box-shadow .25s,transform .25s}
+.partition-feature:hover,.partition-application:hover{transform:translateY(-3px);box-shadow:0 12px 25px #12627c10}
 .partition-feature-intro{margin:-12px 0 34px;font-size:18px;line-height:1.8;max-width:1050px}
 .partition-applications{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .partition-application{display:flex;align-items:center;gap:23px;min-height:130px;min-width:0;padding:26px;border-radius:21px;background:#eefaff}

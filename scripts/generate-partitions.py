@@ -52,6 +52,7 @@ def section_head(title,eyebrow=''):
 
 hero=local(HOME.select_one('.hero'))
 hero.select_one('.hero-intro').decompose()
+hero.insert(0,fragment('<nav class="container partition-breadcrumbs" aria-label="Хлебные крошки"><a href="../index.html">Главная</a><span aria-current="page">Стеклянные перегородки</span></nav>'))
 hero.select_one('.hero-visual img').attrs.update({'src':'../assets/partitions/type-08.webp','width':'2240','height':'1500','alt':'Каркасные стеклянные перегородки в офисном пространстве'})
 hero.h1.clear();hero.h1.append(fragment('Стеклянные<br/><span>перегородки</span>'))
 hero.select_one('.hero-actions .video-link').decompose()
@@ -97,7 +98,7 @@ faq='<section class="section container" id="partition-faq">'+section_head('Во�
 clients=local(HOME.select_one('.clients-section'))
 form=deepcopy(HOME.select_one('#inquiry-form'));form['id']='questions-form';form.select_one('.form-status')['class']=['questions-status'];form.select_one('textarea')['placeholder']='Ваш вопрос о перегородках, размерах или монтаже'
 questions='<section class="partition-questions" id="questions"><div class="container partition-questions-grid"><div class="partition-questions-copy"><span class="eyebrow">МЫ НА СВЯЗИ</span><h2>Остались вопросы?</h2><p>Задайте их нашему специалисту! Поможем выбрать перегородки, обсудим размеры и монтаж, подготовим расчёт.</p><a href="tel:+74957773354">+7 (495) 777-33-54</a></div><div class="partition-questions-form">'+str(form)+'</div></div></section>'
-main='<main id="main" data-page="steklyannye-peregorodki"><nav class="container partition-breadcrumbs" aria-label="Хлебные крошки"><a href="../index.html">Главная</a><span aria-current="page">Стеклянные перегородки</span></nav>'+str(hero)+prices+intro+''.join(editorial)+str(projects)+str(certificates)+str(reviews)+advantages+str(process)+str(why)+applications+faq+str(clients)+questions+'</main>'
+main='<main id="main" data-page="steklyannye-peregorodki">'+str(hero)+prices+intro+''.join(editorial)+str(projects)+str(certificates)+str(reviews)+advantages+str(process)+str(why)+applications+faq+str(clients)+questions+'</main>'
 head=deepcopy(HOME.head)
 for script in head.select('script'):script.decompose()
 head.title.string='Стеклянные перегородки в Москве — изготовление и монтаж | Приоргласс'
