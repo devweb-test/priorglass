@@ -8,6 +8,7 @@ from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parents[1]
 STANDARD_SLUGS = {'o-nas', 'kontakty', 'nashi-obekty', 'presentations-en', 'presentation-turkish', 'presentation-deutch', 'presentation_china', 'o-nas/prays-list', 'stoimost-izdelij-bez-montazha', 'stoimost-izdelij-s-montazhom'}
+STANDARD_SLUGS.update({'dostavka', 'partneram', 'o-nas/proizvodstvo', 'o-nas/sertifikaty', 'o-nas/otzyvy-o-kompanii', 'o-nas/vakansii'})
 
 
 def breadcrumbs(items, container=False):
@@ -30,6 +31,8 @@ def sync_page_layout(path):
     """
     path = Path(path)
     text = path.read_text()
+    from site_links import company_links
+    text = company_links(text, path)
     soup = BeautifulSoup(text, 'html.parser')
     old = soup.select_one('.partition-breadcrumbs,.portfolio-breadcrumbs,.breadcrumbs-wrapper')
     if old:

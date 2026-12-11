@@ -1,0 +1,63 @@
+/* Company content builds on the same standard hero, typography and site components. */
+.company-navigation{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:42px}
+.company-navigation a{display:inline-flex;align-items:center;min-height:48px;padding:10px 19px;border-radius:12px;background:#eefaff;color:var(--ink);font-size:15px;line-height:1.6;font-weight:600;transition:background .2s,box-shadow .2s}
+.company-navigation a:is(:hover,[aria-current=page]){background:#f0f7e7;box-shadow:0 6px 22px #0788a517}
+.company-rich{color:var(--muted);line-height:1.85}
+.company-rich p{margin:0 0 24px}
+.company-rich h2{margin:44px 0 24px}
+.company-rich>h2:first-child{margin-top:0}
+.company-rich :is(ul,ol){margin:0 0 28px;padding-left:26px}
+.company-rich li{padding-left:6px;margin-bottom:10px}
+.company-rich li::marker{color:#7db84c}
+.company-rich a,.company-contact-note a{color:var(--teal);text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+.company-rich a:hover,.company-contact-note a:hover{color:var(--ink)}
+.company-table-wrap{padding:10px 30px;background:#eefaff;border-radius:22px;margin-bottom:38px}
+.company-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:18px;line-height:1.7}
+.company-table :is(th,td){padding:20px 12px;border:0;border-bottom:1px solid #d5e8ed;text-align:left;overflow-wrap:anywhere}
+.company-table tr:last-child :is(th,td){border-bottom:0}
+.company-table th{color:var(--ink);font-weight:600}
+.company-table td{color:var(--teal);font-weight:600}
+.company-table tr:first-child th{font-size:15px;font-weight:500;color:var(--muted)}
+.company-perks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;list-style:none;padding:0;margin:35px 0 45px}
+.company-perks li{padding:28px;border-radius:20px;background:#eefaff;color:var(--ink)}
+.company-perks .icon{display:block;width:40px;height:40px;color:var(--teal);margin-bottom:20px}
+.company-perks span{display:block;font-size:18px;line-height:1.7}
+.company-partner-photo{margin:0 0 40px;border-radius:25px;overflow:hidden;background:#f0f7e7}
+.company-partner-photo>img{display:block;width:100%;max-height:650px;object-fit:cover}
+.company-partner-photo figcaption{padding:25px 30px;font-size:20px;line-height:1.7;color:var(--ink)}
+.company-partner-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-bottom:35px}
+.company-partner-links a{display:flex;align-items:center;justify-content:space-between;gap:25px;min-height:100px;padding:26px;border-radius:20px;background:#eefaff;font-size:22px;line-height:1.5;color:var(--ink);transition:box-shadow .25s}
+.company-partner-links a:hover{box-shadow:0 12px 30px #0788a51c}
+.company-partner-links .icon{flex-shrink:0;color:var(--teal)}
+.company-contact-note{padding:28px 30px;border-radius:20px;background:#f0f7e7;color:var(--muted)}
+.company-equipment-list{display:grid;gap:30px}
+.company-equipment-card{display:grid;grid-template-columns:2fr 3fr;align-items:stretch;min-width:0}
+.company-equipment-card:nth-child(even){grid-template-columns:3fr 2fr}
+.company-equipment-card:nth-child(even) .equipment-photo{order:1}
+.company-equipment-card .equipment-photo{height:auto;min-height:330px;aspect-ratio:auto;position:relative;margin:0;border-radius:0}
+.company-equipment-card .equipment-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.company-equipment-card .equipment-copy{padding:35px;min-width:0}
+.company-equipment-card .equipment-copy h2{margin:0 0 26px}
+.company-equipment-card .company-rich p{font-size:17px;margin-bottom:0}
+body.company-page #main .standard-hero-visual>img.company-hero-scan{object-fit:contain;padding:22px;background:#e1f3f8}
+.company-document-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;overflow:visible;padding:0;scroll-snap-type:none}
+.company-document-grid .document-card{min-width:0}
+body.company-page #certificates .company-document-grid .document-preview{aspect-ratio:1/1.414213562}
+body.company-page #certificates .company-document-grid .document-preview>img{width:100%;height:100%;object-fit:contain;object-position:center;background:#fff}
+.company-careers{display:grid;gap:24px}
+.company-job{background:#eefaff;border-radius:24px;overflow:hidden}
+.company-job summary{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:30px;cursor:pointer;list-style:none}
+.company-job summary::-webkit-details-marker{display:none}
+body.standard-page #main .company-job h2{font-size:32px;line-height:1.35;letter-spacing:-.7px;margin:0}
+.company-job summary .icon{flex-shrink:0;color:var(--teal);transition:transform .2s}
+.company-job[open] summary .icon{transform:rotate(180deg)}
+.company-job-copy{padding:0 30px 30px}
+.company-job-copy .button{margin-top:12px;text-decoration:none}
+.company-career-note{padding:8px 0}
+.company-career-note p{margin:0}
+.company-page #main :is(.button,.button:hover,.button:focus){color:#fff}
+.company-page #main .button .icon{color:#fff;flex-shrink:0}
+.company-page #main :is(a,button,summary):focus-visible{outline:2px solid var(--teal);outline-offset:4px}
+@media(max-width:1100px){.company-perks{grid-template-columns:repeat(2,minmax(0,1fr))}.company-equipment-card .equipment-copy{padding:28px}.company-document-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.company-perks span{font-size:17px}}
+@media(max-width:760px){.company-navigation{gap:8px;margin-bottom:30px}.company-navigation a{font-size:13px;padding:9px 13px;min-height:43px}.company-rich h2{margin-top:35px}.company-table-wrap{padding:8px 14px}.company-table{font-size:15px}.company-table :is(th,td){padding:17px 7px}.company-perks{gap:16px;margin-block:28px 35px}.company-perks li{padding:23px}.company-perks span{font-size:16px}.company-partner-photo figcaption{font-size:17px;padding:22px}.company-partner-links{grid-template-columns:1fr;gap:16px}.company-partner-links a{font-size:20px;padding:23px}.company-contact-note{padding:24px}.company-equipment-list{gap:24px}.company-equipment-card,.company-equipment-card:nth-child(even){grid-template-columns:1fr}.company-equipment-card:nth-child(even) .equipment-photo{order:0}.company-equipment-card .equipment-photo{height:270px;min-height:0}.company-equipment-card .equipment-copy{padding:26px}.company-equipment-card .company-rich p{font-size:16px}.company-document-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.company-job summary{padding:24px;gap:16px}body.standard-page #main .company-job h2{font-size:26px}.company-job-copy{padding:0 24px 24px}.company-careers{gap:20px}}
+@media(max-width:460px){.company-perks{grid-template-columns:1fr}.company-document-grid{grid-template-columns:1fr;max-width:330px;margin-inline:auto}.company-equipment-card .equipment-photo{height:230px}.company-equipment-card .equipment-copy{padding:23px}.company-job summary{padding:22px}body.standard-page #main .company-job h2{font-size:24px}.company-job-copy{padding:0 22px 22px}}

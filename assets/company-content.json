@@ -1,0 +1,436 @@
+{
+  "importedOn": "2026-12-11",
+  "pages": [
+    {
+      "slug": "dostavka",
+      "source": "https://priorglass.ru/dostavka/",
+      "title": "Доставка изделий из стекла",
+      "intro": "Стекольная компания «Приоргласс» осуществляет доставку изделий из стекла на собственных автомобилях. В автопарке несколько машин с «пирамидами», позволяющими транспортировать конструкции различных размеров. Товары доставляются по Москве и Московской области. Отправка изделий из стекла в регионы осуществляется транспортными компаниями, в частности «Деловыми Линиями». В этом случае изделия упаковываются в надежную деревянную обрешетку.",
+      "photo": {
+        "key": "glass-delivery",
+        "prompt": "Use case: precise-object-edit. Asset type: highest native resolution landscape 3:2 professional glass delivery company website photograph. Enhance and reconstruct this same white cab-over glass delivery truck with its tall dark metal A-frame rack for glass sheets behind the cab. Preserve the truck silhouette, cab shape, wheels, real rack geometry, industrial glass delivery function and three-quarter front viewpoint. Improve sharp detail, clean white paint, natural reflections and balanced bright daylight. Replace the distracting crowded parking background with a quiet modern industrial loading yard. The complete cab and A-frame rack must stay visible with breathing room for responsive crops. Keep vehicle surfaces clean and neutral, no added lettering, no fabricated company names or plate characters, no people, no white bands or borders. Professional photorealistic industrial photography, not a toy or diagram.",
+        "source": "https://priorglass.ru/wp-content/uploads/Dostavka-stekla-s-piramidoj.jpg",
+        "path": "assets/company/glass-delivery-hd.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 481442,
+        "origin": "imagegen built-in"
+      },
+      "bodyHtml": "<h2>Сроки производства и поставки</h2><p>Сроки производства зависят от типа производимых изделий и составляют от 3 до 14 дней. В «Приоргласс» возможно срочное изготовление любых изделий за дополнительную плату. Так получить заказ можно всего через 1 день.</p><h2>Стоимость доставки</h2><table class=\"content-table standart_table\">\n<tbody>\n<tr class=\"header_table\">\n<td>Наименование</td>\n<td>Стоимость</td>\n</tr>\n<tr>\n<td>Доставка по Москве</td>\n<td>От 3000 руб.</td>\n</tr>\n<tr>\n<td>Доставка за МКАД</td>\n<td>От 3000 руб.</td>\n</tr>\n</tbody>\n</table><h2>Производство и монтаж</h2><p>В компании «Приоргласс» можно заказать изготовление изделий из стекла с их последующим монтажом на месте. В данном случае цена доставки товара включена в конечную стоимость.</p><p>Сроки реализации:</p><ul>\n<li>простые конструкции (двери, душевые кабины, перегородки) — 1–2 недели;</li>\n<li>сложные конструкции — 1–3 месяца (срок зависит от сложности монтажа и объема работ).</li>\n</ul>"
+    },
+    {
+      "slug": "partneram",
+      "source": "https://priorglass.ru/partneram/",
+      "title": "Партнерам",
+      "eyebrow": "Специальные условия",
+      "intro": "Дорогие Дизайнеры, Архитекторы и Прорабы! Компания «ПРИОРГЛАСС» с радостью приглашает Вас к сотрудничеству. Нами накоплен огромный опыт работы в сфере внутренних и внешних светопрозрачных конструкций, чем с удовольствием хотим с Вами поделиться.",
+      "bodyText": "Работа с Вами – одно из важнейших направлений нашей компании. «ПРИОРГЛАСС» — это многопрофильное профессиональное стекольное производство. Собственное оборудование и многолетний опыт работы позволяет исполнить запросы даже самого требовательного клиента. Мы заинтересованы в двустороннем сотрудничестве, поэтому готовы предложить самые выгодные условия работы. За более подробной информацией по проектам следует обращаться к нашим менеджерам. Широкий ассортимент производимых нами изделий и гибкость в решении поставленных Вами задач позволят Вашим проектам всегда быть на высоте. Ознакомиться с ассортиментом продукции можно на нашем сайте или в офисе компании. Работая с компанией «ПРИОРГЛАСС», Вы получаете:",
+      "perks": [
+        "оперативное решение поставленных задач (конструктивные решения, подбор фурнитуры и материалов)",
+        "бесплатные образцы",
+        "высокое качество монтажа и произведенной продукции",
+        "бесплатный выезд на замер-консультацию",
+        "взаимовыгодное долгосрочное сотрудничество",
+        "полный комплекс услуг от поставки до сервисного и постгарантийного обслуживания",
+        "благодарности и рекомендации довольных клиентов"
+      ],
+      "caption": "После сотрудничества с нами клиенты обычно имеют вот такое настроение:)",
+      "photo": {
+        "key": "partners",
+        "prompt": "Use case: photorealistic-natural. Asset type: highest native resolution landscape 3:2 premium architectural glass company website photograph, cooperation with architects and designers. Three adult architecture and interior design professionals, two women and one man aged 30 to 50, smile naturally after a productive project discussion at a contemporary bright studio. On the meeting table: neat architectural drawings and several real flat glass sample panels with subtle green polished edges. A completed transparent glass office partition is visible behind them. Authentic relaxed expressions and believable hands, understated smart casual clothing, soft daylight, editorial architecture business photography. Full bleed, no text, branding, watermark, collage or white borders. Avoid exaggerated stock-photo thumbs-up gestures.",
+        "source": null,
+        "path": "assets/company/partners-hd.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 411402,
+        "origin": "imagegen built-in"
+      },
+      "links": [
+        {
+          "title": "Производителям торгового оборудования",
+          "href": "/partneram/proizvoditelyam-torgovogo-oborudovan/"
+        },
+        {
+          "title": "Зеркала для танцевальных залов",
+          "href": "/zerkala-dlya-tancevalnykh-zalov/"
+        },
+        {
+          "title": "Производителям мебели и кухонь",
+          "href": "/partneram/proizvoditelyam-mebeli-i-kukhon/"
+        },
+        {
+          "title": "Производителям дверей и перегородок",
+          "href": "/partneram/proizvoditelyam-dverey-i-peregorodok/"
+        }
+      ],
+      "contact": "С нетерпением ждем Ваших обращений. Звоните нам по телефонам +7 (495) 777-33-54, +7 (925) 777-33-06 или направьте Ваше задание на почту info@priorglass.ru !"
+    },
+    {
+      "slug": "o-nas/proizvodstvo",
+      "source": "https://priorglass.ru/o-nas/proizvodstvo/",
+      "title": "Производство стекла",
+      "sections": [
+        {
+          "title": "Печь для закалки стекла",
+          "html": "<p>У нас на производстве установлена печь для закалки “KERAGLASS”, способная работать с различными видами стекла. Максимальные габариты закаливаемого печью стекла – 6000х3210 мм. В конструкции данной печи предусмотрена камера предварительного нагрева и конвекции. Камера предварительного нагрева уменьшает негативное влияние быстрого изменения температуры, изначально поднимая ее до 300 градусов. После этой процедуры стекло обрабатывается в камере основного нагрева, где температура увеличивается до 700 градусов и впоследствии резко падает. На выходе из камеры печь оборудована специальным сканером с датчиком инфракрасного излучения, способным контролировать области нагрева.</p>",
+          "originalPhoto": "/wp-content/uploads/2026/03/pech-zakalki-stekla-1.png",
+          "photo": {
+            "path": "assets/equipment-keraglass-hd.webp",
+            "width": 1586,
+            "height": 992
+          }
+        },
+        {
+          "title": "Печь химической закалки",
+          "html": "<p>Печка химической закалки упрочняет стекло в солевых растворах, при этом придавая стеклу толщиной от 1 до 19 мм большую прочность, стойкость к изменениям температур, сопротивление давлению, огнестойкость.</p>",
+          "originalPhoto": "/wp-content/uploads/2026/03/pechka-himicheskoj-zakalki.png",
+          "photo": {
+            "path": "assets/company/chemical-tempering-hd.webp",
+            "width": 1536,
+            "height": 1024
+          }
+        },
+        {
+          "title": "Стеклопакетная линия",
+          "html": "<p>Стеклопакетная линия обеспечивает высокое качество сборки стеклопакетов и производительность с размещением на линии стеклопакетов размерами до 3210х6000мм и толщиной до 100мм.</p>",
+          "originalPhoto": "/wp-content/uploads/2026/03/steklopaketnaya-liniya-1.png",
+          "photo": {
+            "path": "assets/equipment-glazing-line-hd.webp",
+            "width": 1586,
+            "height": 992
+          }
+        },
+        {
+          "title": "Валковая машина для стемалита",
+          "html": "<p>Валковая машина для листового стекла осуществляет нанесение эмалей на стекло до 2500х6000 мм и толщиной 3 — 19 керамическими и органическими красками.</p>",
+          "originalPhoto": "/wp-content/uploads/2026/03/pokraska-stekla-stemalit-1.jpg",
+          "photo": {
+            "path": "assets/company/enamel-roller-hd.webp",
+            "width": 1536,
+            "height": 1024
+          }
+        },
+        {
+          "title": "Столы для резки стекла",
+          "html": "<p>Первоначальная работа со стеклом и Стол зеркалами осуществляется на итальянских столах автоматической резки “BAVELLONI REV 372” и “MTS 42”, способных нарезать даже миниатюрные стекла размером от 20х20 мм. Мы можем осуществить как резку прямоугольных, так и фигурных форм зеркал и стекла толщиной от 3 до 19 мм. Криволинейная резка производится с помощью чертежа в электронной форме или жесткого шаблона.</p>",
+          "originalPhoto": "/wp-content/uploads/2026/03/stol-rezki-bottero-1.jpg",
+          "photo": {
+            "path": "assets/equipment-cutting-hd.webp",
+            "width": 1586,
+            "height": 992
+          }
+        },
+        {
+          "title": "Изготовление фацета",
+          "html": "<p>Мы используем итальянский станок Фацет “BAVELLONI B75” для изготовления фацета на стекле и зеркале. Ширина фацета может составлять от 5 до 40 мм – необходимо учитывать, что самый широкий фацет нельзя сделать на очень тонком стекле. Наша техника способна обрабатывать даже небольшие детали габаритами от 50х50 мм. Фацет на изделии может быть как с одной, так и с обеих сторон.</p>",
+          "originalPhoto": "/wp-content/uploads/BAVELLONI-B75-e1454254038991.jpg",
+          "photo": {
+            "path": "assets/company/bevel-machine-hd.webp",
+            "width": 1536,
+            "height": 1024
+          }
+        },
+        {
+          "title": "Сверление и фрезерование",
+          "html": "<p>Мы производим сверление отверстий диаметром от 4 до 130 мм при помощи итальянского оборудования “INTERMAC”. В функции обрабатывающего центра входит оформление зенковки просверленных отверстий, а также фрезерование вырезов под фурнитуру и другие назначения.</p>",
+          "originalPhoto": "/wp-content/uploads/INTERMAC-e1454254052849.jpg",
+          "photo": {
+            "path": "assets/equipment-intermac-hd.webp",
+            "width": 1586,
+            "height": 992
+          }
+        },
+        {
+          "title": "Обработка кромки",
+          "html": "<p>Для шлифовки и полировки кромок кромочник стекла, зеркал и триплекса наша компания использует итальянский станок “BAVELLONI”. Мы работаем со всеми толщинами стекол и зеркал, а также с триплексом толщиной до 30 мм.</p>",
+          "originalPhoto": "/wp-content/uploads/Kromochnik-Bavelloni-e1454254063163.jpg",
+          "photo": {
+            "path": "assets/equipment-edging-hd.webp",
+            "width": 1586,
+            "height": 992
+          }
+        },
+        {
+          "title": "Пескоструйная обработка",
+          "html": "<p>Компания “Приоргласс” предлагает услугу матирования поверхности стекла и зеркал при помощи станка “MAGNETOMAT” австрийского производителя. Вы можете заказать как равномерное матирование всей поверхности изделий, так и нанесения рисунка при помощи пленки-трафарета.</p>",
+          "originalPhoto": "/wp-content/uploads/Peskostruy-Magnetomat-e1454254168447.jpg",
+          "photo": {
+            "path": "assets/company/sandblasting-machine-hd.webp",
+            "width": 1536,
+            "height": 1024
+          }
+        },
+        {
+          "title": "Изготовление триплекса",
+          "html": "<p>Мы используем печи для изготовления Печь для триплекса триплекса габаритами до 3500х1500 мм и 2900х1900 мм. Ламинированное EVA-пленкой стекло становится более ударопрочным и звуконепроницаемым. А также у нас на производстве установлен Автоклав для изготовления триплекса на основе ПВБ-пленки джамбо-размеров. Также такой триплекс обладает способностью задержания УФ-излучения. Наша компания с удовольствием предлагает Вам широкий ассортимент прозрачных, матовых, цветных и декоративных пленок для изготовления триплекса.</p>",
+          "originalPhoto": "/wp-content/uploads/2026/03/pech-tripleksacii-novaya.png",
+          "photo": {
+            "path": "assets/equipment-triplex-hd.webp",
+            "width": 1586,
+            "height": 992
+          }
+        }
+      ]
+    },
+    {
+      "slug": "o-nas/sertifikaty",
+      "source": "https://priorglass.ru/o-nas/sertifikaty/",
+      "title": "Сертификаты",
+      "documents": [
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/iso-5.jpg",
+          "path": "assets/company/iso-5-88beb6e2d97d.jpg",
+          "bytes": 168017,
+          "width": 650,
+          "height": 924,
+          "title": "Сертификат аудитора: И. В. Перфилова",
+          "description": "Внутренние проверки системы менеджмента качества."
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/iso-4.jpg",
+          "path": "assets/company/iso-4-bf9676eb972d.jpg",
+          "bytes": 166889,
+          "width": 650,
+          "height": 924,
+          "title": "Сертификат аудитора: В. Г. Султанов",
+          "description": "Внутренние проверки системы менеджмента качества."
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/iso-3.jpg",
+          "path": "assets/company/iso-3-af2c30864e5a.jpg",
+          "bytes": 175185,
+          "width": 650,
+          "height": 925,
+          "title": "Разрешение на использование знака соответствия",
+          "description": "Документ системы добровольной сертификации."
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/iso-2.jpg",
+          "path": "assets/company/iso-2-f848f16310a0.jpg",
+          "bytes": 192770,
+          "width": 650,
+          "height": 926,
+          "title": "Область сертификации: приложение № 1",
+          "description": "Перечень работ в области сертификации системы менеджмента качества."
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/iso-1.jpg",
+          "path": "assets/company/iso-1-00558760a268.jpg",
+          "bytes": 178572,
+          "width": 650,
+          "height": 924,
+          "title": "Сертификат ISO 9001:2015",
+          "description": "Система менеджмента качества при выполнении строительных работ."
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/SRO-PRIORGLASS-2.jpg",
+          "path": "assets/company/SRO-PRIORGLASS-2-f2860ffb32f4.jpg",
+          "bytes": 125256,
+          "width": 650,
+          "height": 919,
+          "title": "Свидетельство СРО — приложение",
+          "description": "Оригинальный документ компании."
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/SRO-PRIORGLASS-1.jpg",
+          "path": "assets/company/SRO-PRIORGLASS-1-9841d575db3a.jpg",
+          "bytes": 103218,
+          "width": 650,
+          "height": 919,
+          "title": "Свидетельство СРО",
+          "description": "Оригинальный документ компании."
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/sertifikat-na-steklopakety.png",
+          "path": "assets/company/sertifikat-na-steklopakety-7d81b97155e7.png",
+          "bytes": 374177,
+          "width": 640,
+          "height": 875,
+          "title": "Стеклопакеты",
+          "description": "Сертификат на стеклопакеты."
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/sertifikat-na-tripleks.png",
+          "path": "assets/company/sertifikat-na-tripleks-b7bfb063f236.png",
+          "bytes": 392550,
+          "width": 640,
+          "height": 875,
+          "title": "Триплекс",
+          "description": "Сертификат на многослойное стекло."
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/sertifikat-na-zakalennoe-steklo.png",
+          "path": "assets/company/sertifikat-na-zakalennoe-steklo-c3788c51e057.png",
+          "bytes": 377509,
+          "width": 621,
+          "height": 875,
+          "title": "Закалённое стекло",
+          "description": "Сертификат на закалённое стекло."
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/Sertifikat-na-stemalit.jpg",
+          "path": "assets/company/Sertifikat-na-stemalit-82ad6271ef70.jpg",
+          "bytes": 298207,
+          "width": 1244,
+          "height": 1758,
+          "title": "Стемалит",
+          "description": "Сертификат на эмалированное стекло."
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/sertifikat1-sootvetstvia.jpg",
+          "path": "assets/company/sertifikat1-sootvetstvia-16a90eb534cc.jpg",
+          "bytes": 196388,
+          "width": 654,
+          "height": 926,
+          "title": "Сертификат соответствия",
+          "description": "Оригинальный документ компании."
+        }
+      ]
+    },
+    {
+      "slug": "o-nas/otzyvy-o-kompanii",
+      "source": "https://priorglass.ru/o-nas/otzyvy-o-kompanii/",
+      "title": "Отзывы о компании",
+      "documents": [
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/2021/11/MS_ofispro.jpg",
+          "title": "МС-ОфисПро",
+          "path": "assets/review-letter-01-clean.svg"
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/2021/11/Pismo_v_PRIORGLASS_net.jpg",
+          "title": "Светопрозрачные фасадные конструкции",
+          "path": "assets/review-letter-02-clean.svg"
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/2021/11/Sovremennye_tekhnologii_net.jpg",
+          "title": "Современные технологии",
+          "path": "assets/review-letter-03-clean.svg"
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/2021/11/ZAO_ZAO_net.jpg",
+          "title": "Завод автомобильного оборудования",
+          "path": "assets/review-letter-04-clean.svg"
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/2021/03/angara_st.jpg",
+          "title": "Ангара СТ",
+          "path": "assets/review-letter-05-clean.svg"
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/2021/03/kifato_mk.jpg",
+          "title": "КИФАТО МК",
+          "path": "assets/review-letter-06-clean.svg"
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/2021/03/mediavyveska.jpg",
+          "title": "Медиавывеска",
+          "path": "assets/review-letter-07-clean.svg"
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/2021/03/minsroy.jpg",
+          "title": "Дирекция заказчика капстроительства МО",
+          "path": "assets/review-letter-08-clean.svg"
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/2021/03/online_trade.jpg",
+          "title": "ОНЛАЙН ТРЕЙД",
+          "path": "assets/review-letter-09-clean.svg"
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/2021/03/petromarket.jpg",
+          "title": "Петромаркет",
+          "path": "assets/review-letter-10-clean.svg"
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/2021/03/proffsad.jpg",
+          "title": "Проффасад",
+          "path": "assets/review-letter-11-clean.svg"
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/2021/03/reutov.jpg",
+          "title": "Администрация городского округа Реутов",
+          "path": "assets/review-letter-12-clean.svg"
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/2021/03/sky-engineering.jpg",
+          "title": "Скай-Инжиниринг",
+          "path": "assets/review-letter-13-clean.svg"
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/2021/03/stokmann.jpg",
+          "title": "Стокманн",
+          "path": "assets/review-letter-14-clean.svg"
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/2021/03/sultanov.jpg",
+          "title": "ГМИИ имени А. С. Пушкина",
+          "path": "assets/review-letter-15-clean.svg"
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/2021/03/terra_dok.jpg",
+          "title": "ТЕРРА ДОК",
+          "path": "assets/review-letter-16-clean.svg"
+        }
+      ]
+    },
+    {
+      "slug": "o-nas/vakansii",
+      "source": "https://priorglass.ru/o-nas/vakansii/",
+      "title": "Вакансии",
+      "jobs": [
+        {
+          "title": "Монтажник ограждений из нержавеющей стали",
+          "html": "<p><span style=\"font-weight: bold;\">Требования:</span></p><ul>\n<li>опыт работ по установке ограждений и перил из нержавеющей стали (сварка аргоном с последующей полировкой)</li>\n<li>опыт проектировки ограждений <span style=\"font-style: italic;\">(желательно, но не обязательно)</span></li>\n<li>собственный инструмент <span style=\"font-style: italic;\">(желательно, но не обязательно)</span></li>\n<li>наличие собственного автотранспорта <span style=\"font-style: italic;\">(желательно, но не обязательно)</span></li>\n</ul><p><span style=\"font-weight: bold;\">Обязанности:</span></p><ul>\n<li>выезды на замеры <span style=\"font-style: italic;\">(Москва и ближайшее Подмосковье)</span></li>\n<li>осуществление монтажей</li>\n<li>консультация заказчика</li>\n</ul><p><span style=\"font-weight: bold;\">Условия:</span></p><ul>\n<li>возможность полной или частичной занятости</li>\n<li>сдельная и своевременная оплата труда</li>\n<li>предоставление инструмента при наличии квалификации</li>\n</ul>"
+        },
+        {
+          "title": "Монтажник светопрозрачных конструкций",
+          "html": "<p><span style=\"font-weight: bold;\">Требования:</span></p><ul>\n<li>опыт работы с замером и установкой стеклянных дверей, перегородок, душевых кабин и т. д.</li>\n<li>знание фурнитуры европейских и китайских производителей <span style=\"font-style: italic;\">(«Haideli», «Dorma», «Евротитан» и др.)</span></li>\n<li>опыт проектировки светопрозрачных конструкций <span style=\"font-style: italic;\">(желательно, но не обязательно)</span></li>\n<li>владение собственным инструментом <span style=\"font-style: italic;\">(желательно, но не обязательно)</span></li>\n<li>наличие собственного автотранспорта <span style=\"font-style: italic;\">(желательно, но не обязательно)</span></li>\n</ul><p><span style=\"font-weight: bold;\">Обязанности:</span></p><ul>\n<li>выезды на замеры <span style=\"font-style: italic;\">(Москва и ближайшее Подмосковье)</span></li>\n<li>осуществление монтажей</li>\n<li>консультация заказчика</li>\n</ul><p><span style=\"font-weight: bold;\">Условия:</span></p><ul>\n<li>возможность полной или частичной занятости</li>\n<li>сдельная и своевременная оплата труда</li>\n<li>предоставление инструмента при наличии квалификации</li>\n</ul>"
+        },
+        {
+          "title": "1. Офис-менеджер",
+          "html": "<p class=\"bold\">Обязанности:</p><ul>\n<li>Входящие/исходящие звонки (без «холодных» звонков);</li>\n<li>Заказ воды в офис;</li>\n<li>Контроль курьера, составление маршрута. Привлечение дополнительных курьерских служб;</li>\n<li>Отправка/получение почтовых отправлений (почта России, СДЭК). Подготовка сопроводительных писем, описей, контроль возврата описей и чеков об отправке;</li>\n<li>Архивация документации, контроль архива;</li>\n<li>Контроль уборщицы;</li>\n<li>Встреча гостей (чай/кофе гостям);</li>\n<li>Обязанности хозяйки офиса (контроль кофе-машины, кулеров, холодильника, порядок на кухне);</li>\n<li>Помощь сотрудникам офиса (составление, сканирование писем, договоров и т.д.);</li>\n<li>Помощь бухгалтерии (Акты сверки, заведение счетов, загрузка реализации в 1С и т.д);</li>\n<li>Работа с отделом аренды по заказу пропусков;</li>\n<li>Выполнение личных поручений руководителя;</li>\n<li>Помощь в организации корпоративных мероприятий.</li>\n</ul><p class=\"bold\">Условия:</p><ul>\n<li>официальное трудоустройство;</li>\n<li>график работы 5/2;</li>\n<li>возможность карьерного роста.</li>\n</ul>"
+        },
+        {
+          "title": "2. Менеджер по работе с клиентами",
+          "html": "<p>Компания дает вам возможность заработать любые суммы, которые гарантированно будут вам выплачены. Инструменты для этого есть все, а каких не хватает — приобретаются под вас с общей прибыли компании. Компания показывает рост от +35% до +70% каждый год. Приглашаем вас стать одним из нас и вырасти в этом году.</p><p class=\"bold\">Обязанности:</p><ul>\n<li>работа с клиентами: прием входящих заявок (заявок будет много);</li>\n<li>прямое общение с клиентами (B2B-80%, B2C-20%);</li>\n<li>отправка коммерческих предложений, подготовка договоров, выставление счетов, контроль закупки;</li>\n<li>полное ведение объектов (взаимодействие с монтажным отделом компании), формирование итоговых актов и закрывающих документов (взаимодействие с отделом ПТО и офис-менеджерами), контроль получения доплаты.</li>\n</ul><p class=\"bold\">Требования:</p><p>Если вы умеете продавать и технически подкованы — вы нам подойдёте</p><p>Вкратце общие требования:</p><ul>\n<li>опыт продаж;</li>\n<li>внимательность, ответственность, здоровое чувство юмора;</li>\n<li>желание зарабатывать, но придется поработать над изучением продукта и тонкостями рынка.</li>\n</ul><p class=\"bold\">Условия:</p><ul>\n<li>изучение продукции (все типы внутренних светопрозрачных конструкций и изделий из стекла);</li>\n<li>испытательный срок 1 месяц (но, понять на сколько мы друг другу подходим, можно уже в первую неделю);</li>\n<li>офис на Волгоградском проспекте (5 мин от м. Текстильщики);</li>\n<li>график работы Пн-Пт с 9:00 до 18:00.</li>\n</ul>"
+        },
+        {
+          "title": "3. Сверловщик/помощник сверловщика",
+          "html": "<p>Обучаем рабочим специальностям на рабочем месте, предоставляем работу, гарантируем постоянную занятость, возможность зарабатывать.</p><p class=\"bold\">Обязанности:</p><ul>\n<li>Ручная сверловка стеклоизделий и сверловка на полуавтоматическом столе.</li>\n</ul><p class=\"bold\">Требования:</p><ul>\n<li>опыт работы от 1 года приветствуется, готовы обучать специфике работы со стеклом;</li>\n<li>обучаемость, ответственность;</li>\n<li>готовность работать по сменному графику (есть дневные и ночные смены).</li>\n</ul><p class=\"bold\">Условия:</p><ul>\n<li>график работы 5/2;</li>\n<li>официальное трудоустройство.</li>\n</ul>"
+        }
+      ],
+      "body": [
+        {
+          "job": 0
+        },
+        {
+          "job": 1
+        },
+        {
+          "html": "<p style=\"text-align: center;\"><a href=\"https://priorglass.ru/wp-content/uploads/sout.pdf\">Специальная оценка условий труда 17,01,2019</a></p>"
+        },
+        {
+          "html": "<p>Стекольная компания «Приоргласс» — это многопрофильное профессиональное стекольное производство. Собственные производственные мощности и многолетний опыт работы позволяют изготавливать продукцию различных видов с использованием стекла и зеркал. Свой путь в стекольной сфере мы начали с производства по переработке стекла в 2002 году. Компания имеет постоянный портфель заказов на проектирование и монтаж светопрозрачных конструкций по Москве и Московской области.</p>"
+        },
+        {
+          "html": "<p>По вопросам трудоустройства пишите на почту —  <a href=\"mailto:hr@priorglass.ru\">hr@priorglass.ru</a></p>"
+        },
+        {
+          "job": 2
+        },
+        {
+          "job": 3
+        },
+        {
+          "job": 4
+        }
+      ],
+      "pdf": {
+        "source": "https://priorglass.ru/wp-content/uploads/sout.pdf",
+        "path": "assets/company/sout-b917aea243ac.pdf",
+        "bytes": 9198034
+      }
+    }
+  ]
+}
