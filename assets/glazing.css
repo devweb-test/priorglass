@@ -1,0 +1,65 @@
+/* Glazing-specific content; visual components are shared with the partition page. */
+.glazing-page .hero-visual>img{object-position:center 70%}
+.glazing-page .hero-copy>p{max-width:760px}
+.glazing-page .glazing-hero-more{margin-top:12px;max-width:760px}
+.glazing-page .glazing-hero-more summary{font-size:14px;color:#c4f19e}
+.glazing-page .glazing-hero-more summary:hover{color:#fff}
+.glazing-page .glazing-hero-more .partition-more-copy{margin-top:16px}
+.glazing-page .glazing-hero-more p{font-size:16px;line-height:1.8;color:#e0f6fd}
+.glazing-page .hero-options{max-width:none}
+.glazing-page #glazing-types .section-head{max-width:1250px}
+.glazing-page .partition-type .visual-h3{min-height:4.2em}
+.glazing-page .partition-type-specs b{font-size:24px}
+.glazing-consult{display:flex;align-items:center;justify-content:space-between;gap:30px;margin-top:35px;padding:30px 34px;border-radius:23px;background:#fff}
+.glazing-consult .eyebrow{margin-bottom:10px}
+.glazing-consult .visual-h3{font-size:25px}
+.glazing-page .glazing-consult .button,.glazing-page .glazing-consult .button:hover{color:#fff}
+.glazing-profile-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.glazing-profile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;min-height:185px;padding:27px;border-radius:21px;background:#eefaff;box-shadow:0 4px 15px #12627c03;transition:box-shadow .25s,transform .25s}
+.glazing-profile:hover{transform:translateY(-3px);box-shadow:0 12px 25px #12627c10}
+.glazing-profile img{width:100%;height:75px;object-fit:contain;mix-blend-mode:multiply}
+.glazing-profile>span{font-size:16px;font-weight:600;color:var(--ink)}
+.glazing-related-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.glazing-related-grid>a{display:flex;align-items:center;justify-content:space-between;gap:25px;min-height:115px;padding:27px;border-radius:20px;background:#fff;font-size:21px;font-weight:600;line-height:1.5;transition:box-shadow .25s,transform .25s}
+.glazing-related-grid>a:hover{transform:translateY(-3px);box-shadow:0 12px 25px #12627c10}
+.glazing-related-grid .icon{color:var(--teal)}
+.glazing-system-icons{display:flex;gap:16px;margin-top:28px}
+.glazing-page #glazing-applications .partition-application{background:#fff}
+.glazing-page #glazing-applications .partition-icon{background:#eefaff}
+.glazing-technology-intro{max-width:1200px;margin-bottom:32px}
+.glazing-technology-steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;list-style:none;padding:0;margin:0}
+.glazing-technology-steps>li{padding:27px;border-radius:22px;background:#eefaff}
+.glazing-technology-steps .partition-icon{background:#fff}
+.glazing-technology-steps p{font-size:17px;line-height:1.7;margin-top:22px}
+.glazing-calculator{margin:0;padding:38px;border-radius:27px;background:#fff;display:grid;gap:30px}
+.glazing-calculator fieldset{margin:0;padding:0;border:0;min-width:0}
+.glazing-calculator legend,.glazing-calculator>label,.glazing-calculator-top>label,.glazing-calculator-contact>label{font-size:16px;line-height:1.6;font-weight:600;color:var(--ink)}
+.glazing-calculator legend{margin-bottom:13px}
+.glazing-calculator-top{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:start}
+.glazing-calculator label{margin:0}
+.glazing-calculator input:not([type=radio]):not([type=checkbox]),.glazing-calculator select{width:100%;min-width:0;min-height:58px;background:#eefaff;border:1px solid #cde4ed;border-radius:11px;padding:15px 18px;font:inherit;color:var(--ink)}
+.glazing-calculator select{margin-top:13px;cursor:pointer}
+.glazing-calculator-top>label>input,.glazing-calculator-contact>label>input{margin-top:13px}
+.glazing-choice-row{display:flex;gap:14px}
+.glazing-building-choices{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.glazing-calculator .glazing-choice{position:relative;display:flex;flex:1;align-items:center;justify-content:center;gap:13px;padding:16px 20px;min-height:58px;background:#eefaff;border-radius:13px;cursor:pointer;font-size:16px;font-weight:600;transition:background .2s,box-shadow .2s;color:var(--ink)}
+.glazing-choice .icon{width:27px;height:27px;color:var(--teal)}
+.glazing-choice input{position:absolute;width:1px;height:1px;opacity:0}
+.glazing-choice:has(input:checked){background:#e8f5db;box-shadow:inset 0 0 0 2px #9bd76d}
+.glazing-choice:has(input:focus-visible){outline:3px solid var(--cyan);outline-offset:3px}
+.glazing-choice:hover{background:#e4f4fa}
+.glazing-choice:has(input:checked):hover{background:#e8f5db}
+.glazing-building-choices .glazing-choice{flex-direction:column;min-height:142px;text-align:center;padding:22px 15px}
+.glazing-building-choices .icon{width:36px;height:36px}
+.glazing-calculator-contact{display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px;align-items:end}
+.glazing-page .glazing-calculator .button,.glazing-page .glazing-calculator .button:hover{color:#fff;min-height:58px}
+.glazing-calculator .glazing-consent{display:flex;flex-direction:row;align-items:flex-start;gap:13px;font-size:13px;font-weight:400;line-height:1.8;color:var(--muted)}
+.glazing-consent input{width:18px;height:18px;flex-shrink:0;margin-top:3px;accent-color:var(--green)}
+.glazing-consent a{color:var(--teal);text-decoration:underline;text-underline-offset:3px}
+.glazing-page .partition-copy a{color:var(--teal);text-decoration:underline;text-underline-offset:3px}
+.glazing-page .partition-copy a:hover,.glazing-consent a:hover{color:var(--green)}
+@media(max-width:1250px){.glazing-technology-steps{gap:15px}.glazing-technology-steps>li{padding:23px 20px}.glazing-building-choices .glazing-choice{font-size:14px}.glazing-calculator{padding:30px}.glazing-calculator-contact{gap:18px}}
+@media(max-width:1000px){.glazing-page .partition-type .visual-h3{min-height:2.8em}.glazing-related-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.glazing-technology-steps{grid-template-columns:repeat(3,minmax(0,1fr))}.glazing-calculator-top{gap:25px}.glazing-building-choices{grid-template-columns:repeat(3,minmax(0,1fr))}.glazing-calculator-contact{grid-template-columns:1fr 1fr}.glazing-calculator-contact>.button{grid-column:1/-1}.glazing-profile-grid{gap:17px}.glazing-profile{padding:22px;min-height:165px}.glazing-profile img{height:60px}}
+@media(max-width:760px){.glazing-profile-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.glazing-related-grid>a{font-size:18px;padding:23px}.glazing-technology-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.glazing-calculator-top{grid-template-columns:1fr;gap:25px}.glazing-calculator{padding:28px;gap:27px}.glazing-consult{padding:27px;align-items:flex-start;flex-direction:column;gap:24px}.glazing-consult .button{width:100%}.glazing-page .partition-type .visual-h3{min-height:4.2em}}
+@media(max-width:540px){.glazing-page .partition-type .visual-h3{min-height:0}.glazing-page .partition-type-specs b{font-size:26px}.glazing-related-grid{grid-template-columns:1fr;gap:15px}.glazing-related-grid>a{min-height:90px;font-size:20px}.glazing-technology-steps{grid-template-columns:1fr;gap:15px}.glazing-technology-steps>li{display:flex;align-items:center;gap:20px;padding:22px}.glazing-technology-steps p{margin:0;font-size:16px}.glazing-calculator{padding:25px 22px}.glazing-building-choices{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.glazing-building-choices .glazing-choice{min-height:140px;padding:20px 14px}.glazing-calculator .glazing-choice{font-size:15px}.glazing-choice-row .glazing-choice{padding:16px 12px;gap:9px}.glazing-calculator-contact{grid-template-columns:1fr;gap:21px}.glazing-profile{min-height:155px;padding:22px 18px}.glazing-profile>span{font-size:14px}.glazing-profile img{height:55px}.glazing-consult .visual-h3{font-size:24px}}
+@media(max-width:360px){.glazing-choice-row .icon{width:22px;height:22px}.glazing-calculator .glazing-choice{font-size:14px}.glazing-choice-row{gap:10px}.glazing-profile-grid{gap:13px}.glazing-profile{padding:18px 14px}}

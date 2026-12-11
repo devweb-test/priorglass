@@ -1,0 +1,428 @@
+{
+  "source": "https://priorglass.ru/osteklenie-zdanij/",
+  "verifiedOn": "2026-12-11",
+  "intro": "Остекление зданий сегодня приобрело повсеместную популярность в оформлении дизайна. Еще бы, ведь это не только эстетика, но и своего рода эргономичность, потому что после этого мы получаем более светлые помещения и за счет этого повышается ощущение увеличения внутреннего пространства, от чего выигрывают помещения небольших и средних размеров.",
+  "catalogTitle": "Мы предлагаем следующие виды остекления фасадов здания:",
+  "types": [
+    {
+      "title": "Структурное остекление фасадов",
+      "href": "https://priorglass.ru/osteklenie-zdanij/strukturnoe-osteklenie/",
+      "price": "8500",
+      "originalPhoto": {
+        "path": "assets/strukturnoe_osteklenie_min-17c3925d2211.jpg",
+        "width": 540,
+        "height": 370
+      },
+      "photo": {
+        "path": "assets/Strukturnye-steklopakety-2d5bc813dd22.jpg",
+        "width": 800,
+        "height": 569
+      }
+    },
+    {
+      "title": "Стоечно-ригельное остекление зданий",
+      "href": "https://priorglass.ru/stoechno-rigelnoe-osteklenie/",
+      "price": "7000",
+      "originalPhoto": {
+        "path": "assets/3b_min-171faff3ff2e.jpg",
+        "width": 540,
+        "height": 370
+      },
+      "photo": {
+        "path": "assets/3b_min-171faff3ff2e.jpg",
+        "width": 540,
+        "height": 370
+      }
+    },
+    {
+      "title": "Спайдерное остекление зданий",
+      "href": "https://priorglass.ru/osteklenie-zdanij/spaydernoe-osteklenie/",
+      "price": "13000",
+      "originalPhoto": {
+        "path": "assets/spajdernoe_osteklenie_min-8a5822215078.jpg",
+        "width": 540,
+        "height": 370
+      },
+      "photo": {
+        "path": "assets/Spajdernye-steklopakety-1-15ea893e723a.jpg",
+        "width": 800,
+        "height": 600
+      }
+    },
+    {
+      "title": "Полуструктурное остекление фасадов зданий",
+      "href": "https://priorglass.ru/osteklenie-zdanij/polustrukturnoe-osteklenie-fasadov/",
+      "price": "7100",
+      "originalPhoto": {
+        "path": "assets/polustrukturnoe-osteklenie_min-d680dd31ea42.jpg",
+        "width": 540,
+        "height": 370
+      },
+      "photo": {
+        "path": "assets/polustrukturnoe-osteklenie_min-d680dd31ea42.jpg",
+        "width": 540,
+        "height": 370
+      }
+    },
+    {
+      "title": "Панорамное остекление фасадов",
+      "href": "https://priorglass.ru/osteklenie-zdanij/panoramnoe-osteklenie-fasadov/",
+      "price": "8000",
+      "originalPhoto": {
+        "path": "assets/Panoramnoe-osteklenie_min-2a4e1d9ef1ee.jpg",
+        "width": 540,
+        "height": 370
+      },
+      "photo": {
+        "path": "assets/panoramnoe-osteklenie-1-d652511f272b.jpg",
+        "width": 1024,
+        "height": 819
+      }
+    },
+    {
+      "title": "Остекление фахверковых домов",
+      "href": "https://priorglass.ru/osteklenie-zdanij/osteklenie-fahverkovyh-domov/",
+      "price": null,
+      "originalPhoto": {
+        "path": "assets/1509345890-cf2805497bd1.jpg",
+        "width": 800,
+        "height": 533
+      },
+      "photo": {
+        "path": "assets/1509345890-cf2805497bd1.jpg",
+        "width": 800,
+        "height": 533
+      }
+    },
+    {
+      "title": "Модульное остекление фасадов зданий",
+      "href": "https://priorglass.ru/osteklenie-zdanij/elementnoe-modulnoe-osteklenie/",
+      "price": "12000",
+      "originalPhoto": {
+        "path": "assets/zeppelin_2new-1-0e986ac9baa3.jpg",
+        "width": 800,
+        "height": 600
+      },
+      "photo": {
+        "path": "assets/zeppelin_2new-1-0e986ac9baa3.jpg",
+        "width": 800,
+        "height": 600
+      }
+    },
+    {
+      "title": "Джамбо остекление фасадов зданий",
+      "href": "https://priorglass.ru/osteklenie-zdanij/dzhambo-osteklenie/",
+      "price": "9000",
+      "originalPhoto": {
+        "path": "assets/Osteklenie-dzhambo_min-65eec0ce9c8e.jpg",
+        "width": 540,
+        "height": 370
+      },
+      "photo": {
+        "path": "assets/portfolio/55bdd78e73a5bdf8.webp",
+        "width": 1179,
+        "height": 884
+      }
+    },
+    {
+      "title": "Вантовое (планарное) остекление",
+      "href": "https://priorglass.ru/osteklenie-zdanij/planarnoe-vantovoe-osteklenie/",
+      "price": "15000",
+      "originalPhoto": {
+        "path": "assets/top4_min-592b002aa150.jpg",
+        "width": 540,
+        "height": 370
+      },
+      "photo": {
+        "path": "assets/top4_min-592b002aa150.jpg",
+        "width": 540,
+        "height": 370
+      }
+    },
+    {
+      "title": "Безрамное остекление зданий",
+      "href": "https://priorglass.ru/osteklenie-zdanij/bezramnoe-osteklenie/",
+      "price": "9000",
+      "originalPhoto": {
+        "path": "assets/terraces_min-c5839bf85041.jpg",
+        "width": 540,
+        "height": 370
+      },
+      "photo": {
+        "path": "assets/terraces_min-c5839bf85041.jpg",
+        "width": 540,
+        "height": 370
+      }
+    }
+  ],
+  "prices": {
+    "title": "Цены на остекление фасадов",
+    "html": "<p>Чем обуславливается цена на остекление фасадов зданий за м2? На ее формирование влияет широкий спектр факторов.</p>\n<ul>\n<li>Вид конструкций (стоечно-ригельные, спайдерные, структурные и др.).</li>\n<li>Разработка проекта.</li>\n<li>Стоимость фурнитуры, материалов для каркаса, стеклопакетов.</li>\n<li>Тип профиля.</li>\n<li>Монтажные работы.</li>\n<li>Дополнительные услуги.</li>\n</ul>\n<p>При составлении сметы учитывается сложность проекта, форма конструкции, объем работ и высота здания.</p>"
+  },
+  "profileTitle": "Профильные системы остекления фасадов зданий",
+  "profiles": [
+    {
+      "title": "СИАЛ-Профиль",
+      "photo": {
+        "path": "assets/cial-profile-f78caf5cc266.jpg",
+        "width": 216,
+        "height": 173
+      }
+    },
+    {
+      "title": "RAELIT",
+      "photo": {
+        "path": "assets/raelit-f69424ce3d85.jpg",
+        "width": 216,
+        "height": 173
+      }
+    },
+    {
+      "title": "ALUTECH",
+      "photo": {
+        "path": "assets/alutex-c7f186e13262.jpg",
+        "width": 216,
+        "height": 173
+      }
+    },
+    {
+      "title": "SCHUCO",
+      "photo": {
+        "path": "assets/schuco-4b519a994df8.jpg",
+        "width": 216,
+        "height": 173
+      }
+    },
+    {
+      "title": "REYNAERS",
+      "photo": {
+        "path": "assets/reynaers-76f6e3258826.jpg",
+        "width": 216,
+        "height": 173
+      }
+    },
+    {
+      "title": "АГРИСОВГАЗ",
+      "photo": {
+        "path": "assets/Agrisovgaz-194f6d6c72f8.jpg",
+        "width": 216,
+        "height": 173
+      }
+    },
+    {
+      "title": "ТАТПРОФ",
+      "photo": {
+        "path": "assets/tatprof-b27864f74e54.jpg",
+        "width": 216,
+        "height": 173
+      }
+    },
+    {
+      "title": "provedal",
+      "photo": {
+        "path": "assets/provedal-350a6dde9867.jpg",
+        "width": 216,
+        "height": 173
+      }
+    }
+  ],
+  "relatedTitle": "Алюминиевое остекление и другое",
+  "related": [
+    {
+      "title": "Алюминиевые фасады",
+      "href": "https://priorglass.ru/osteklenie-zdanij/alyuminievye-fasady/"
+    },
+    {
+      "title": "Вентилируемые фасады",
+      "href": "https://priorglass.ru/ventiliruemye-fasady/"
+    },
+    {
+      "title": "Витражное остекление зданий",
+      "href": "https://priorglass.ru/osteklenie-zdanij/vitrazhnoe-osteklenie-zdanij/"
+    },
+    {
+      "title": "Витринное остекление",
+      "href": "https://priorglass.ru/osteklenie-zdanij/vitrinnoe-osteklenie/"
+    },
+    {
+      "title": "Светопрозрачные фасады",
+      "href": "https://priorglass.ru/osteklenie-zdanij/svetoprozrachnye-fasady/"
+    }
+  ],
+  "thermal": {
+    "title": "Теплые и холодные системы остекления фасада",
+    "html": "<p>Мы предлагаем теплое и холодное остекление фасада. Оно надежно защитит от внешнего шума, неблагоприятных погодных явлений, уличной пыли, насекомых, выхлопных газов.</p>\n<p><a href=\"https://priorglass.ru/osteklenie-zdanij/alyuminievoe-osteklenie/holodnoe/\">Холодное остекление</a> предполагает монтаж металлической рамы со стеклом. Чаще всего это системы раздвижного типа. Они используются для оформления лоджий, балконов, производственных площадок, автомобильных боксов, складов. В теплые сезоны в помещении с таким остеклением можно устраивать зону для занятий спортом или отдыха.</p>\n<p><a href=\"https://priorglass.ru/osteklenie-zdanij/alyuminievoe-osteklenie/teploe/\">Теплое остекление</a> — система из металлических профилей, стеклопакетов и полиамидных вставок. Важнейшие элементы конструкции:</p>\n<ul>\n<li>пароизоляция;</li>\n<li>узлы примыкания;</li>\n<li>солнцезащита и др.</li>\n</ul>\n<p>Главное отличие теплого остекления от холодного — наличие терморазрыва в каркасе. Он разделяет внутреннюю и наружную области, создает термомост, позволяет беречь тепло внутри помещения. Обычно используются профили с несколькими камерами. Чем больше камер, тем выше теплоизоляция. Также вставляются многослойные стеклопакеты.</p>"
+  },
+  "applicationTitle": "Где применяется фасадное остекление",
+  "applications": [
+    {
+      "title": "Остекление гостиниц",
+      "href": "https://priorglass.ru/osteklenie-zdanij/osteklenie-gostinic/",
+      "originalPhoto": {
+        "path": "assets/osteklenie_gostin_min-daf811ebe0a9.jpg",
+        "width": 400,
+        "height": 267
+      }
+    },
+    {
+      "title": "Остекление кафе",
+      "href": "https://priorglass.ru/osteklenie-zdanij/osteklenie-kafe/",
+      "originalPhoto": {
+        "path": "assets/2-271_min-51a23ef629c6.jpg",
+        "width": 800,
+        "height": 580
+      }
+    },
+    {
+      "title": "Остекление крыш домов",
+      "href": "https://priorglass.ru/osteklenie-zdanij/osteklenie-krysh/",
+      "originalPhoto": {
+        "path": "assets/U3be8f64ac8684d51a8b51271a1b80bfcD1_min-9d82961b9345.jpg",
+        "width": 800,
+        "height": 624
+      }
+    },
+    {
+      "title": "Остекление ресторанов",
+      "href": "https://priorglass.ru/osteklenie-zdanij/osteklenie-restoranov/",
+      "originalPhoto": {
+        "path": "assets/XXL1_min-4c8a4c00922e.jpg",
+        "width": 800,
+        "height": 533
+      }
+    },
+    {
+      "title": "Остекление атриума",
+      "href": "https://priorglass.ru/osteklenie-zdanij/osteklenie-atriuma/",
+      "originalPhoto": {
+        "path": "assets/X19pZD0xMTU4OTA_min-7a6c32f11fe3.jpg",
+        "width": 800,
+        "height": 592
+      }
+    },
+    {
+      "title": "Остекление входных групп",
+      "href": "https://priorglass.ru/osteklenie-zdanij/osteklenie-vhodnoj-gruppy/",
+      "originalPhoto": {
+        "path": "assets/vhodnye-gruppyi-6-l_min-8822b495b4fd.jpg",
+        "width": 800,
+        "height": 568
+      }
+    },
+    {
+      "title": "Ленточное остекление фасадов зданий",
+      "href": "https://priorglass.ru/osteklenie-zdanij/lentochnoe-osteklenie-promyshlennykh-zdaniy/",
+      "originalPhoto": {
+        "path": "assets/osteklenie-promyshlennyh-zdanij_min-356713bb3562.jpg",
+        "width": 300,
+        "height": 225
+      }
+    },
+    {
+      "title": "Остекление домов и коттеджей под ключ",
+      "href": "https://priorglass.ru/osteklenie-zdanij/osteklenie-domov-i-kottedzhej/",
+      "originalPhoto": {
+        "path": "assets/ograjdeniya-iz-stekla-zakalennogo_min-1b66026da211.jpg",
+        "width": 300,
+        "height": 225
+      }
+    },
+    {
+      "title": "Остекление бассейнов",
+      "href": "https://priorglass.ru/osteklenie-zdanij/osteklenie-bassejnov/",
+      "originalPhoto": {
+        "path": "assets/osteklenie-basseynov_min-361d08a9e646.jpg",
+        "width": 300,
+        "height": 225
+      }
+    },
+    {
+      "title": "Остекление автосалонов",
+      "href": "https://priorglass.ru/osteklenie-zdanij/osteklenie-avtosalonov/",
+      "originalPhoto": {
+        "path": "assets/osteklenye-avtosalonov_min-9e2e3ac8b85b.jpg",
+        "width": 300,
+        "height": 225
+      }
+    },
+    {
+      "title": "Противопожарное остекление",
+      "href": "https://priorglass.ru/osteklenie-zdanij/protivopozharnoe-osteklenie/",
+      "originalPhoto": {
+        "path": "assets/ogneupornoe-steklo_min-d772803316f1.jpg",
+        "width": 300,
+        "height": 225
+      }
+    },
+    {
+      "title": "Остекление бизнес центра",
+      "href": "https://priorglass.ru/osteklenie-zdanij/osteklenie-biznes-centra/",
+      "originalPhoto": {
+        "path": "assets/FV4A24901_min-d2caf800c9a3.jpg",
+        "width": 800,
+        "height": 533
+      }
+    },
+    {
+      "title": "Остекление зданий",
+      "href": "index.html",
+      "originalPhoto": {
+        "path": "assets/Panoramnoe-osteklenie-sovremennogo-zdaniya-1_min-70aaf2502a01.jpg",
+        "width": 300,
+        "height": 225
+      }
+    },
+    {
+      "title": "Остекление помещений",
+      "href": "https://priorglass.ru/osteklenie-zdanij/osteklenie-pomeshhenij/",
+      "originalPhoto": {
+        "path": "assets/peregorodki-dlya-garderobnoj3_min-5693299f51fd.jpg",
+        "width": 300,
+        "height": 225
+      }
+    },
+    {
+      "title": "Остекление магазинов",
+      "href": "https://priorglass.ru/osteklenie-zdanij/osteklenie-magazinov/",
+      "originalPhoto": {
+        "path": "assets/osteklenie_magazinov_2_min-7efccf8c0583.jpg",
+        "width": 300,
+        "height": 225
+      }
+    },
+    {
+      "title": "Остекление лифтовых шахт",
+      "href": "https://priorglass.ru/osteklenie-zdanij/osteklenie-liftovykh-shakht/",
+      "originalPhoto": {
+        "path": "assets/osteklenie-liftovykh-shakht_min-86270419fd61.jpg",
+        "width": 300,
+        "height": 225
+      }
+    },
+    {
+      "title": "Безрамное остекление веранды",
+      "href": "https://priorglass.ru/osteklenie-zdanij/bezramnoe-osteklenie/bezramnoe-osteklenie-verandy/",
+      "originalPhoto": {
+        "path": "assets/Dekorativnye-steklyannye-peregorodki_1_min-a089d43e38a0.jpg",
+        "width": 300,
+        "height": 225
+      }
+    }
+  ],
+  "technology": {
+    "title": "Технология остекления зданий и сооружений",
+    "html": "<p>Технологии современного остекления зданий и сооружений подразумевают использование прочного, но легкого каркаса. Фасадные системы крепятся на опорные конструкции, а затем заполняются стеклопакетами. Часто используется крупноблочный монтаж. Он предполагает сбор модульных элементов на стройплощадке.</p>\n<p>Этапы работы по остеклению:</p>\n<ul>\n<li>создание проекта, применение 3D-визуализации и геодезической съемки;</li>\n<li>согласование проекта с заказчиком;</li>\n<li>поставка готовых комплектующих на объект;</li>\n<li>монтажные работы;</li>\n<li>сдача-приемка.</li>\n</ul>"
+  },
+  "projects": [
+    "cheremushkinskij-rynok",
+    "zhk-beregovoj-glavstroj",
+    "sberbank",
+    "detskij-sad-na-dmitrovskom-shosse",
+    "tri-zhilyh-kompleksa-v-himkah",
+    "dinamovskaya-vl-1a",
+    "tts-veshnyaki",
+    "nak-im-chkalova",
+    "otel-peresvet",
+    "trts-groznyj-moll"
+  ]
+}
