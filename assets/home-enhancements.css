@@ -223,3 +223,13 @@
 #certificates .document-validity{margin-top:auto;padding-top:12px}
 #certificates .document-preview{position:relative}
 #certificates .document-preview>img{position:absolute;inset:10px;width:calc(100% - 20px);height:calc(100% - 20px)}
+/* The homepage retains the compact certificate layout from before scan alignment. */
+#certificates.certificates-compact .document-track{align-items:flex-start}
+#certificates.certificates-compact .document-card{align-self:auto}
+#certificates.certificates-compact .document-open{flex:none}
+#certificates.certificates-compact .document-preview{aspect-ratio:auto;background:#fff;padding:0;position:static}
+#certificates.certificates-compact .document-preview>img{width:100%;height:auto;object-fit:initial;position:static;inset:auto;clip-path:none}
+#certificates.certificates-compact .document-details{display:block;height:auto}
+#certificates.certificates-compact .document-details h3,#certificates.certificates-compact .document-details p{min-height:initial}
+#certificates.certificates-compact .document-validity{margin-top:12px;padding-top:0}
+#certificates.certificates-compact .document-open:hover{border-color:var(--green)}
