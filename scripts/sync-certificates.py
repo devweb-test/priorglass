@@ -25,7 +25,7 @@ def local_url(value, source, destination):
 def sync_certificates():
     home = BeautifulSoup((ROOT / 'index.html').read_text(), 'html.parser')
     source = home.select_one('#certificates')
-    for heading in source.select('h2,h3'):
+    for heading in source.select('h2,h3,.visual-h2,.visual-h3'):
         heading['class'] = list(dict.fromkeys(heading.get('class', []) + ['document-heading']))
     source.select_one('.eyebrow')['class'] = ['eyebrow', 'document-eyebrow']
     versions = {name: hashlib.sha256((ROOT / 'assets' / name).read_bytes()).hexdigest()[:12]
@@ -54,12 +54,12 @@ def sync_certificates():
                     section['aria-labelledby'] = heading['id']
             for original in archives:
                 title = original.get('data-caption') or original.img.get('alt', '')
-                card = BeautifulSoup('<article class="document-card" data-archived-certificate=""><a class="document-open" data-gallery="certificates"><span class="document-preview"></span><div class="document-caption"><div class="document-details"><h3 class="document-heading"></h3><span class="document-kind">Документ из портфолио</span></div></div></a></article>', 'html.parser').article
+                card = BeautifulSoup('<article class="document-card" data-archived-certificate=""><a class="document-open" data-gallery="certificates"><span class="document-preview"></span><div class="document-caption"><div class="document-details"><div class="document-heading visual-h3"></div><span class="document-kind">Документ из портфолио</span></div></div></a></article>', 'html.parser').article
                 link = card.a
                 link['href'] = original['href']
                 link['data-caption'] = title
                 link['aria-label'] = 'Увеличить: ' + title
-                card.h3.string = title
+                card.select_one('.visual-h3').string = title
                 card.select_one('.document-preview').append(deepcopy(original.img))
                 card.select_one('.document-caption').append(deepcopy(source.select_one('.document-caption>.icon')))
                 section.select_one('.document-track').append(card)

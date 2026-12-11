@@ -8,7 +8,7 @@ import re
 from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parents[1]
-ICON = '<svg aria-hidden="true" focusable="false" class="icon menu-contacts-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="2"/><path d="M5.5 17v-1a3 3 0 0 1 6 0v1M14 8.5h4M14 12h4m-4 3.5h3"/></svg>'
+ICON = '<svg aria-hidden="true" focusable="false" class="icon menu-contacts-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg>'
 
 
 def sync_menu():
@@ -23,11 +23,13 @@ def sync_menu():
             if anchor.get_text(' ', strip=True) != 'Контакты':
                 continue
             links += 1
-            if anchor.select_one('.menu-contacts-icon'):
-                continue
             node = deepcopy(anchor)
+            for existing in node.select('.menu-contacts-icon'):
+                existing.decompose()
             node['class'] = list(dict.fromkeys(node.get('class', []) + ['menu-contacts-link']))
             node.insert(0, BeautifulSoup(ICON, 'html.parser').svg)
+            if str(node) == str(anchor):
+                continue
             start = sum(map(len, lines[:anchor.sourceline - 1])) + anchor.sourcepos
             end = text.index('</a>', start) + len('</a>')
             assert str(BeautifulSoup(text[start:end], 'html.parser').a) == str(anchor), path
