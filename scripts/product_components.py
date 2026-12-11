@@ -108,7 +108,8 @@ def gallery(rows, group, gallery_id='', layout=''):
 
 
 def contacts(topic):
-    return '<div class="product-contact-actions"><a class="product-contact-phone" href="tel:+74957773354">+7 (495) 777 33 54</a><button type="button" class="button" data-inquiry="' + e(topic) + '">Заказать звонок' + ARROW + '</button><button type="button" class="button" data-mail>Написать письмо' + ARROW + '</button></div>'
+    phone_icon = '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3H4a1 1 0 0 0-1 1c0 10 7 17 17 17a1 1 0 0 0 1-1v-3l-5-2-2 2c-4-1-6-3-7-7l2-2Z"/></svg>'
+    return '<div class="product-contact-actions"><div class="product-contact-copy"><span class="product-contact-icon">' + phone_icon + '</span><div class="product-contact-info"><span class="product-contact-label">Обсудим ваш проект</span><a class="product-contact-phone" href="tel:+74957773354">+7 (495) 777 33 54</a></div></div><div class="product-contact-buttons"><button type="button" class="button product-contact-callback" data-inquiry="' + e(topic) + '">Заказать звонок' + ARROW + '</button><button type="button" class="button product-contact-mail" data-mail>Написать письмо' + ARROW + '</button></div></div>'
 
 
 def table(html, title_id, three=False):
