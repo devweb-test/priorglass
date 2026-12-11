@@ -1,5 +1,8 @@
 /* Imported tempered-glass content, styled within the shared homepage design. */
 .tempered-page .hero-visual>img{object-position:center}
+.tempered-page .eyebrow{text-transform:uppercase}
+.tempered-page #types .media-card{background:#eefaff}
+.tempered-page #types .media-card:nth-child(3n+2){background:#f0f7e9}
 .tempered-page .tempered-breadcrumb-parent{color:var(--muted)}
 .tempered-page .tempered-breadcrumb-parent::before{content:'/';margin-right:12px;color:#a6c4ce}
 .tempered-production-badge{margin-top:22px;padding-top:20px;border-top:1px solid #e0edf3;font-size:14px;line-height:1.75;color:var(--ink)}
@@ -28,14 +31,25 @@
 .tempered-page #products .media-card{background:#eefaff}
 .tempered-page #products .media-card .card-image-link{height:230px}
 .tempered-page #products .media-card__body .visual-h3{font-size:23px}
-.price-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
-.price-card{display:flex;flex-direction:column;min-width:0;padding:27px;background:#fff;border-radius:22px}
-.price-card__thickness{font-size:32px;font-weight:700;letter-spacing:-.7px;line-height:1.3}
-.price-card__label{font-size:15px;line-height:1.75;color:var(--muted);margin-top:9px}
-.price-card__price{font-size:25px;font-weight:700;line-height:1.5;margin:20px 0 25px}
-.price-card__price small{font-size:17px;font-weight:500;white-space:nowrap}
-.price-card .button{width:100%;margin-top:auto;font-size:15px}
+/* Thickness cards follow the source page: pale section, cyan prices and a glass-sheet detail. */
+.tempered-page #prices{background:#eefaff}
+.price-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.price-card{position:relative;display:flex;flex-direction:column;min-width:0;min-height:190px;padding:27px 24px;background:#fff;border:1px solid #cfe5ed;border-radius:20px;overflow:hidden;box-shadow:0 4px 15px #12627c03;transition:box-shadow .25s,transform .25s}
+.price-card:after{content:'';position:absolute;right:-24px;bottom:-38px;width:132px;height:94px;border:2px solid #23b5c83d;background:#23b5c80f;transform:rotate(-12deg) skewY(-7deg);pointer-events:none}
+.price-card__thickness{position:relative;z-index:1;font-size:28px;font-weight:700;letter-spacing:-.7px;line-height:1.3;color:var(--ink)}
+.price-card__label{font-size:14px;line-height:1.75;color:var(--muted);margin-top:7px}
+.price-card__price{position:relative;z-index:1;font-size:27px;font-weight:700;line-height:1.5;margin:25px 0 0;color:var(--teal)}
+.price-card__price small{font-size:15px;font-weight:400;white-space:nowrap;color:var(--muted)}
+.tempered-price-select{position:absolute;inset:0;z-index:2;width:100%;height:100%;background:transparent;border:0;border-radius:inherit;padding:0;outline:0}
+.tempered-price-select>span{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.price-card:has(.tempered-price-select:focus-visible){outline:3px solid var(--teal);outline-offset:3px}
+.price-card:hover{box-shadow:0 12px 25px #12627c10;transform:translateY(-3px)}
 .tempered-page #prices>.container>p{font-size:15px;line-height:1.75;margin-top:22px}
+.tempered-price-table-wrap{margin-top:30px;overflow:hidden;border:1px solid #cfe5ed;border-radius:20px}
+.tempered-price-table{width:100%;table-layout:fixed;border-collapse:collapse;background:#fff;font-size:16px;line-height:1.75;color:var(--ink)}
+.tempered-price-table th,.tempered-price-table td{padding:18px 22px;text-align:left;border-bottom:1px solid #dfeaf0;vertical-align:top;overflow-wrap:anywhere}
+.tempered-price-table th{color:var(--ink);background:#f7fafb;font-weight:700}
+.tempered-price-table tr:last-child td{border-bottom:0}
 .calculator{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:30px;align-items:start}
 .calculator__form{padding:34px;background:#eefaff;border-radius:25px;margin:0;min-width:0}
 .form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:23px}
@@ -80,14 +94,6 @@
 .temperature-visual__temp--hot{grid-area:hot;background:#ffeddb;color:#a75d18}
 .temperature-visual__temp--cold{grid-area:cold;background:#d6f1f8;color:#0788a5}
 .temperature-visual__caption{grid-area:caption;text-align:center;font-size:16px;line-height:1.9;color:var(--muted)}
-.tempered-equipment-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-.tempered-equipment-card{display:flex;flex-direction:column;min-width:0;background:#eefaff;border:0;border-radius:24px;overflow:hidden}
-.tempered-equipment-card__visual{height:280px;background:#fff}
-.tempered-equipment-card__visual img{width:100%;height:100%;object-fit:cover}
-.tempered-equipment-card__body{padding:27px}
-.tempered-equipment-card__body .visual-h3{font-size:25px;line-height:1.4;margin-bottom:18px}
-.tempered-equipment-card__body p{font-size:17px;line-height:1.85}
-.tempered-equipment-card__fact{font-size:14px;line-height:1.8;margin:0 22px 22px;padding:20px;background:#ffffffd6;border:0;border-radius:15px;margin-top:auto}
 .tempered-page .benefits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .tempered-benefit{padding:29px;background:#fff;border-radius:22px}
 .tempered-benefit__icon{display:grid;place-items:center;width:64px;height:64px;border-radius:17px;background:#eefaff;margin-bottom:24px}
@@ -115,8 +121,11 @@
 .tempered-review-author img{width:57px;height:57px;border-radius:50%;object-fit:cover}
 .tempered-review-author strong{font-size:17px;line-height:1.6}
 .tempered-page #process .tempered-work-description{display:block;width:auto;height:auto;background:none;border:0;border-radius:0;font:inherit;color:var(--muted);font-weight:400;padding:0;margin:10px 0 0}
-@media(max-width:1250px){.media-card__body{padding:23px}.media-card__body .visual-h3{font-size:23px}.tempered-page #products .media-card__body .visual-h3{font-size:21px}.price-card{padding:23px}.price-card__price{font-size:23px}.calculator__summary{padding:27px}.calculator__form{padding:28px}.tempered-page .text-image{gap:35px}.tempered-equipment-card__body{padding:23px}.tempered-equipment-card__body .visual-h3{font-size:23px}.tempered-equipment-card__visual{height:240px}}
-@media(max-width:1000px){.tempered-page .cards--4,.price-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tempered-page .cards--3,.tempered-equipment-grid,.tempered-page .benefits,.processing-grid,.application-list{grid-template-columns:repeat(2,minmax(0,1fr))}.calculator{grid-template-columns:1fr}.calculator__summary{position:static}.tempered-page .text-image{grid-template-columns:1fr}.temperature-visual{max-width:800px;margin-inline:auto;width:100%}.hero__fact{padding:25px}.hero__fact strong{font-size:28px}.tempered-review{padding:28px}.tempered-review>p{font-size:17px}}
-@media(max-width:760px){.tempered-section-head{margin-bottom:28px}.tempered-section-head .eyebrow{font-size:11px}.tempered-section-head p,.section__lead{font-size:16px}.tempered-facts{grid-template-columns:1fr;gap:15px;padding-block:25px}.hero__fact{display:flex;align-items:center;justify-content:space-between;gap:22px}.hero__fact strong{font-size:29px}.hero__fact span{margin:0;max-width:150px;text-align:right;font-size:14px}.tempered-page .cards{gap:20px}.media-card .card-image-link{height:230px}.calculator__form{padding:26px}.tempered-equipment-card__body p,.tempered-benefit p,.processing-card__body p{font-size:16px}.tempered-benefit,.application{padding:25px}.tempered-benefit .visual-h3,.application strong{font-size:22px}.tempered-review{flex-basis:87%;padding:27px}.tempered-review>p{font-size:16px}.tempered-page #reviews .section-head{padding-right:105px;position:relative}.tempered-page #reviews .project-controls{position:absolute;bottom:0;right:0}.tempered-page #reviews h2{font-size:32px}.tempered-page .partition-breadcrumbs{font-size:12px;gap:9px}}
-@media(max-width:540px){.tempered-page .cards--3,.tempered-page .cards--4,.tempered-equipment-grid,.tempered-page .benefits,.processing-grid,.application-list{grid-template-columns:1fr}.media-card__body{padding:26px}.media-card__body .visual-h3,.tempered-page #products .media-card__body .visual-h3{font-size:26px}.media-card .card-image-link,.tempered-page #products .media-card .card-image-link{height:250px}.media-card__body p{font-size:16px}.price-grid{gap:16px}.price-card{padding:23px 20px}.price-card__thickness{font-size:28px}.price-card__label{font-size:13px}.price-card__price{font-size:21px;margin:17px 0 22px}.price-card__price small{font-size:14px}.price-card .button{font-size:13px;padding:13px;gap:10px}.form-grid{grid-template-columns:1fr;gap:21px}.calculator__form{padding:26px 22px}.calculator__summary{padding:27px}.calculator__form .check-grid{gap:14px}.calculator__form .check{font-size:14px}.calculator__form .filebox{padding:22px}.text-image__copy>p{font-size:16px}.tempered-technology-steps>li{font-size:16px;padding:22px;gap:18px}.temperature-visual{padding:30px 22px;gap:23px;min-height:380px}.temperature-visual__glass{height:140px}.temperature-visual__temp{font-size:15px;padding:12px 9px}.temperature-visual__caption{font-size:14px}.tempered-equipment-card__visual{height:260px}.tempered-equipment-card__body{padding:26px}.tempered-equipment-card__body .visual-h3{font-size:25px}.tempered-benefit .visual-h3,.processing-card__body .visual-h3,.application strong{font-size:24px}.tempered-benefit__icon{margin-bottom:22px}.application>span:not(.partition-icon){font-size:16px}.tempered-page #reviews h2{font-size:30px}.tempered-review{flex-basis:92%}.tempered-review-author strong{font-size:16px}}
-@media(max-width:360px){.hero__fact{padding:23px;gap:15px}.hero__fact strong{font-size:24px;letter-spacing:-.5px}.hero__fact span{font-size:13px;max-width:120px}.price-grid{grid-template-columns:1fr}.price-card{padding:26px}.price-card__thickness{font-size:31px}.price-card__price{font-size:25px}.price-card .button{font-size:15px}.calculator__form{padding:24px 20px}.calculator__form .check-grid{grid-template-columns:1fr}.calculator__summary{padding:24px}.summary-row{gap:15px}.summary-row dd{font-size:15px}.tempered-technology-steps>li{padding:20px;font-size:15px}.temperature-visual{padding:26px 20px}.temperature-visual__temp{font-size:14px}.tempered-page #reviews h2{font-size:26px}.tempered-review{padding:25px 22px}.tempered-review>p{font-size:15px}}
+@media(max-width:1250px){.media-card__body{padding:23px}.media-card__body .visual-h3{font-size:23px}.tempered-page #products .media-card__body .visual-h3{font-size:21px}.calculator__summary{padding:27px}.calculator__form{padding:28px}.tempered-page .text-image{gap:35px}}
+@media(max-width:1000px){.tempered-page .cards--4,.tempered-page .cards--3,.tempered-page .benefits,.processing-grid,.application-list{grid-template-columns:repeat(2,minmax(0,1fr))}.calculator{grid-template-columns:1fr}.calculator__summary{position:static}.tempered-page .text-image{grid-template-columns:1fr}.temperature-visual{max-width:800px;margin-inline:auto;width:100%}.hero__fact{padding:25px}.hero__fact strong{font-size:28px}.tempered-review{padding:28px}.tempered-review>p{font-size:17px}}
+@media(max-width:760px){.tempered-section-head{margin-bottom:28px}.tempered-section-head .eyebrow{font-size:11px}.tempered-section-head p,.section__lead{font-size:16px}.tempered-facts{grid-template-columns:1fr;gap:15px;padding-block:25px}.hero__fact{display:flex;align-items:center;justify-content:space-between;gap:22px}.hero__fact strong{font-size:29px}.hero__fact span{margin:0;max-width:150px;text-align:right;font-size:14px}.tempered-page .cards{gap:20px}.media-card .card-image-link{height:230px}.calculator__form{padding:26px}.tempered-benefit p,.processing-card__body p{font-size:16px}.tempered-benefit,.application{padding:25px}.tempered-benefit .visual-h3,.application strong{font-size:22px}.tempered-review{flex-basis:87%;padding:27px}.tempered-review>p{font-size:16px}.tempered-page #reviews .section-head{padding-right:105px;position:relative}.tempered-page #reviews .project-controls{position:absolute;bottom:0;right:0}.tempered-page #reviews h2{font-size:32px}.tempered-page .partition-breadcrumbs{font-size:12px;gap:9px}}
+@media(max-width:540px){.tempered-page .cards--3,.tempered-page .cards--4,.tempered-page .benefits,.processing-grid,.application-list{grid-template-columns:1fr}.media-card__body{padding:26px}.media-card__body .visual-h3,.tempered-page #products .media-card__body .visual-h3{font-size:26px}.media-card .card-image-link,.tempered-page #products .media-card .card-image-link{height:250px}.media-card__body p{font-size:16px}.form-grid{grid-template-columns:1fr;gap:21px}.calculator__form{padding:26px 22px}.calculator__summary{padding:27px}.calculator__form .check-grid{gap:14px}.calculator__form .check{font-size:14px}.calculator__form .filebox{padding:22px}.text-image__copy>p{font-size:16px}.tempered-technology-steps>li{font-size:16px;padding:22px;gap:18px}.temperature-visual{padding:30px 22px;gap:23px;min-height:380px}.temperature-visual__glass{height:140px}.temperature-visual__temp{font-size:15px;padding:12px 9px}.temperature-visual__caption{font-size:14px}.tempered-benefit .visual-h3,.processing-card__body .visual-h3,.application strong{font-size:24px}.tempered-benefit__icon{margin-bottom:22px}.application>span:not(.partition-icon){font-size:16px}.tempered-page #reviews h2{font-size:30px}.tempered-review{flex-basis:92%}.tempered-review-author strong{font-size:16px}}
+@media(max-width:360px){.hero__fact{padding:23px;gap:15px}.hero__fact strong{font-size:24px;letter-spacing:-.5px}.hero__fact span{font-size:13px;max-width:120px}.calculator__form{padding:24px 20px}.calculator__form .check-grid{grid-template-columns:1fr}.calculator__summary{padding:24px}.summary-row{gap:15px}.summary-row dd{font-size:15px}.tempered-technology-steps>li{padding:20px;font-size:15px}.temperature-visual{padding:26px 20px}.temperature-visual__temp{font-size:14px}.tempered-page #reviews h2{font-size:26px}.tempered-review{padding:25px 22px}.tempered-review>p{font-size:15px}}
+@media(max-width:1100px){.price-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.price-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.price-card{min-height:180px;padding:23px 20px}.price-card__thickness{font-size:26px}.price-card__price{font-size:24px}.price-card__price small{font-size:13px}.tempered-price-table{font-size:14px}.tempered-price-table th,.tempered-price-table td{padding:16px 15px}}
+@media(max-width:400px){.price-grid{grid-template-columns:1fr}.price-card{min-height:175px}.price-card__thickness{font-size:29px}.price-card__price{font-size:27px}}

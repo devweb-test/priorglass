@@ -5,6 +5,13 @@ import json
 from product_components import ARROW, HOME, PARTITIONS, ROOT, contacts, e, fragment, hero, icon, local, projects, write_page
 
 data = json.loads((ROOT / 'assets/tempered-content.json').read_text())
+visuals = json.loads((ROOT / 'assets/tempered-visuals.json').read_text())
+
+def update_photos(section, group):
+    for photo, replacement in zip(section.select('img'), visuals[group]):
+        photo.attrs.update({'src': '../' + replacement['path'], 'width': replacement['width'], 'height': replacement['height']})
+        photo.attrs.pop('srcset', None)
+        photo.attrs.pop('sizes', None)
 source = fragment(data['sourceMainHtml']).main
 sections = source.find_all('section', recursive=False)
 
@@ -36,7 +43,9 @@ def styled(node):
             anchor['class'] = ['button', 'tempered-type-calculate']
             anchor.append(fragment(ARROW))
     for heading in node.select('h2'):
-        heading['id'] = heading.get('id') or 'tempered-heading-' + str(sections.index(next(s for s in sections if s.h2 and s.h2.get_text() == heading.get_text()))) if not heading.get('id') else heading['id']
+        if not heading.get('id'):
+            original = next(section for section in sections if section.h2 and section.h2.get_text() == heading.get_text())
+            heading['id'] = 'tempered-heading-' + str(sections.index(original))
     return node
 
 
@@ -63,15 +72,17 @@ badge['class'] = ['tempered-production-badge']
 start.select_one('.hero-aside').append(badge)
 
 types = styled(sections[1])
+update_photos(types, 'types')
 for row, value in zip(types.select('.tempered-type-calculate'), ['Прозрачное', 'Optiwhite', 'Матовое']):
     row['data-tempered-type'] = value
 products = styled(sections[2])
+update_photos(products, 'products')
 prices = styled(sections[3])
-prices.select_one('table')['class'] = ['product-price-table']
-prices.select_one('.price-table-wrap')['class'] = ['product-price-table-wrap']
+prices.select_one('table')['class'] = ['tempered-price-table']
+prices.select_one('.price-table-wrap')['class'] = ['tempered-price-table-wrap']
 for card in prices.select('.price-card'):
     thickness = card.select_one('.price-card__thickness').get_text(' ', strip=True)
-    card.append(fragment('<button type="button" class="button" data-tempered-thickness="' + e(thickness) + '">Рассчитать' + ARROW + '</button>'))
+    card.append(fragment('<button type="button" class="tempered-price-select" data-tempered-thickness="' + e(thickness) + '" aria-label="Рассчитать стекло толщиной ' + e(thickness) + '"><span>Рассчитать</span></button>'))
 calculator = styled(sections[4])
 form = calculator.form
 form['action'] = '#'
@@ -86,9 +97,13 @@ technology = styled(sections[5])
 technology.select_one('.process-steps')['class'] = ['tempered-technology-steps']
 for li, key in zip(technology.select('li'), ['cut', 'fire', 'wash']):
     li.span.replace_with(fragment('<span class="partition-icon">' + icon(key) + '</span>'))
-equipment = styled(sections[6])
+equipment_source = styled(sections[6])
+equipment = fragment('<section class="section equipment-section" id="equipment"><div class="container"><div class="section-head"><div>' + str(equipment_source.select_one('.eyebrow')) + str(equipment_source.h2) + '</div><div class="section-aside">' + str(equipment_source.select_one('.section__lead')) + '</div></div><div class="equipment-grid"></div></div></section>')
+for original in equipment_source.select('.tempered-equipment-card'):
+    equipment.select_one('.equipment-grid').append(fragment('<article class="equipment-card"><div class="equipment-photo">' + str(original.img) + '</div><div class="equipment-copy">' + str(original.select_one('.visual-h3')) + str(original.p) + '<span class="equipment-fact">' + e(original.select_one('.tempered-equipment-card__fact').get_text(' ', strip=True)) + '</span></div></article>'))
 benefits = styled(sections[7])
 processing = styled(sections[8])
+update_photos(processing, 'processing')
 applications = styled(sections[9])
 for row, key in zip(applications.select('.application'), ['facade', 'home', 'furniture', 'frame', 'car', 'shield']):
     row.insert(0, fragment('<span class="partition-icon">' + icon(key) + '</span>'))
@@ -145,6 +160,9 @@ main = str(start) + str(facts) + str(types) + str(products) + str(prices) + '<di
 write_page('zakalennoe-steklo', 'tempered', 'Закалённое стекло: изготовление, цены за м² — Приоргласс', 'Закалённое стекло на заказ: виды, толщины, цены за м², обработка и расчёт площади заготовок. Оборудование, примеры работ, отзывы и сертификаты.', main, extra_styles=('tempered.css',), extra_scripts=('tempered.js',))
 path = ROOT / 'zakalennoe-steklo/index.html'
 page = fragment(path.read_text())
+for label in page.select('.eyebrow'):
+    text = label.get_text(' ', strip=True)
+    label.string = text[:1].upper() + text[1:].lower()
 for button in page.select('.hero [data-inquiry],.floating-calculator,.footer-project [data-inquiry]'):
     button.attrs.pop('data-inquiry', None)
     button['data-tempered-calculator'] = ''

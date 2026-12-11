@@ -26,6 +26,6 @@ photo_paragraph.extract()
 first = buy_content.find('p').extract()
 buy = '<section class="section pale-section" id="triplex-supplier"><div class="container">' + heading(data['buy']['title'], 'СОБСТВЕННОЕ ПРОИЗВОДСТВО') + '<div class="product-story-grid">' + str(photo_paragraph) + '<div class="partition-copy">' + str(first) + more(str(buy_content)) + '</div></div></div></section>'
 common, ending = shared('triplex', 'Поможем выбрать состав и толщину триплекса, обсудим размеры и обработку.', data['processTitle'])
-main = start + cards + cost + services + lead + technology + features + applications + buy + projects(data['projects'], 'Портфолио') + common + ending
+main = start + cost + cards + services + lead + technology + features + applications + buy + projects(data['projects'], 'Портфолио') + common + ending
 write_page('tripleks-steklo', 'triplex', 'Закаленное стекло триплекс: изготовление, цены за м² — Приоргласс', 'Стекло триплекс от производителя: цены по толщине и виду стекла, технологии изготовления, свойства и применение. Обработка, портфолио и расчёт заказа.', main)
 print('Built triplex page: 4 products with deadlines, 4 price rows, 5 services, 2 methods, 6 properties, 5 application areas and 7 original portfolio objects.')
