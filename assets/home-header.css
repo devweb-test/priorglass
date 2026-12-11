@@ -20,6 +20,8 @@ html{scroll-padding-top:185px}
 .header-navigation .nav-level-0>.nav-item>.nav-row>.nav-category.submenu-toggle:hover{background:transparent}
 .header-navigation .nav-level-0>.nav-item.is-open>.nav-row>a,.header-navigation .nav-level-0>.nav-item.is-open>.nav-row>.nav-category{color:#cbf3ac}
 .header-navigation .nav-level-0>.nav-item>.nav-row>a:after{background:#b0e383;bottom:-9px}
+.header-v4 .nav-row>a.menu-contacts-link{display:inline-flex;align-items:center;gap:8px}
+.header-v4 .menu-contacts-icon{width:18px;height:18px;flex-shrink:0;color:inherit}
 .header-navigation .nav-dropdown{left:0;border-top:3px solid #79b34e}
 .header-navigation .nav-dropdown .nav-dropdown{left:100%;border-top:1px solid #d5eaf1}
 .header-navigation .nav-dropdown .nav-dropdown.align-left{left:auto;right:100%}
