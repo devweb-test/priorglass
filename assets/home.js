@@ -110,19 +110,21 @@
 
   const track = document.querySelector('.projects-track');
   const arrows = [...document.querySelectorAll('[data-scroll]')];
-  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const updateArrows = () => {
-    arrows[0].disabled = track.scrollLeft <= 2;
-    arrows[1].disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
-  };
-  arrows.forEach(arrow => arrow.addEventListener('click', () => {
-    const card = track.querySelector('.project-card');
-    const gap = parseFloat(getComputedStyle(track).gap) || 0;
-    track.scrollBy({left: Number(arrow.dataset.scroll) * (card.offsetWidth + gap), behavior: reducedMotion.matches ? 'instant' : 'smooth'});
-  }));
-  track.addEventListener('scroll', updateArrows, {passive: true});
-  window.addEventListener('resize', updateArrows, {passive: true});
-  updateArrows();
+  if (track && arrows.length >= 2) {
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const updateArrows = () => {
+      arrows[0].disabled = track.scrollLeft <= 2;
+      arrows[1].disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
+    };
+    arrows.forEach(arrow => arrow.addEventListener('click', () => {
+      const card = track.querySelector('.project-card');
+      const gap = parseFloat(getComputedStyle(track).gap) || 0;
+      track.scrollBy({left: Number(arrow.dataset.scroll) * (card.offsetWidth + gap), behavior: reducedMotion.matches ? 'instant' : 'smooth'});
+    }));
+    track.addEventListener('scroll', updateArrows, {passive: true});
+    window.addEventListener('resize', updateArrows, {passive: true});
+    updateArrows();
+  }
 
   const dialog = document.querySelector('#inquiry-dialog');
   const form = document.querySelector('#inquiry-form');

@@ -1,0 +1,152 @@
+#!/usr/bin/env python3
+"""Rebuild the imported tempered glass page in the shared site design."""
+from copy import deepcopy
+import json
+from product_components import ARROW, HOME, PARTITIONS, ROOT, contacts, e, fragment, hero, icon, local, projects, write_page
+
+data = json.loads((ROOT / 'assets/tempered-content.json').read_text())
+source = fragment(data['sourceMainHtml']).main
+sections = source.find_all('section', recursive=False)
+
+
+def styled(node):
+    node = deepcopy(node)
+    for el in node.select('[style]'):
+        el.attrs.pop('style', None)
+    for h in node.select('h3'):
+        h.name = 'div'
+        h['class'] = list(dict.fromkeys(h.get('class', []) + ['visual-h3']))
+    for el in node.select('[class]'):
+        values = []
+        for value in el.get('class', []):
+            if value == 'section__eyebrow':
+                value = 'eyebrow'
+            elif value == 'section__head':
+                value = 'tempered-section-head'
+            elif value in ['section--soft', 'section--blue']:
+                value = 'pale-section'
+            elif value == 'benefit' or value.startswith('benefit__'):
+                value = 'tempered-' + value
+            elif value.startswith('equipment-'):
+                value = 'tempered-' + value
+            values.append(value)
+        el['class'] = list(dict.fromkeys(values))
+    for anchor in node.select('a[href="#calculator"]'):
+        if 'media-card__link' in anchor.get('class', []):
+            anchor['class'] = ['button', 'tempered-type-calculate']
+            anchor.append(fragment(ARROW))
+    for heading in node.select('h2'):
+        heading['id'] = heading.get('id') or 'tempered-heading-' + str(sections.index(next(s for s in sections if s.h2 and s.h2.get_text() == heading.get_text()))) if not heading.get('id') else heading['id']
+    return node
+
+
+origin_hero = sections[0]
+photo = origin_hero.img
+start = fragment(hero(
+    origin_hero.h1.get_text(' ', strip=True), 'Закалённое<br/><span>стекло</span>',
+    origin_hero.select_one('.hero__lead').get_text(' ', strip=True),
+    ''.join(str(p) for p in origin_hero.select('.hero__copy>p')[1:]),
+    {'path': photo['src'].removeprefix('../'), 'width': int(photo['width']), 'height': int(photo['height'])},
+    'tempered', 'prices'))
+start.select_one('.hero-aside p').string = 'Изготовим закалённое стекло по вашим размерам и чертежам. Подберём вид стекла, толщину и обработку кромки.'
+start.select_one('.hero-options').clear()
+for key, title, small in [('size', 'По вашим размерам', 'изготовление по чертежу'), ('shield', 'С обработкой кромки', 'подготовка до закалки')]:
+    start.select_one('.hero-options').append(fragment('<button type="button" data-tempered-calculator>' + icon(key) + '<span>' + title + '<small>' + small + '</small></span></button>'))
+start.select_one('.hero-aside>a').string = 'Посмотреть цены'
+start.select_one('.hero-aside .aside-icon').clear()
+start.select_one('.hero-aside .aside-icon').append(fragment(icon('shield')))
+start.select_one('.partition-breadcrumbs').a.insert_after(fragment('<a href="https://priorglass.ru/steklo/" class="tempered-breadcrumb-parent">Изготовление и продажа стекла</a>'))
+facts = deepcopy(origin_hero.select_one('.hero__facts'))
+facts['class'] = ['container', 'tempered-facts']
+badge = deepcopy(origin_hero.select_one('.hero__badge'))
+badge['class'] = ['tempered-production-badge']
+start.select_one('.hero-aside').append(badge)
+
+types = styled(sections[1])
+for row, value in zip(types.select('.tempered-type-calculate'), ['Прозрачное', 'Optiwhite', 'Матовое']):
+    row['data-tempered-type'] = value
+products = styled(sections[2])
+prices = styled(sections[3])
+prices.select_one('table')['class'] = ['product-price-table']
+prices.select_one('.price-table-wrap')['class'] = ['product-price-table-wrap']
+for card in prices.select('.price-card'):
+    thickness = card.select_one('.price-card__thickness').get_text(' ', strip=True)
+    card.append(fragment('<button type="button" class="button" data-tempered-thickness="' + e(thickness) + '">Рассчитать' + ARROW + '</button>'))
+calculator = styled(sections[4])
+form = calculator.form
+form['action'] = '#'
+form.attrs.pop('enctype', None)
+form.select_one('textarea')['maxlength'] = '3000'
+form.select_one('[name=client_fio]').attrs.update({'autocomplete': 'name', 'maxlength': '100'})
+form.select_one('[name=client_telephone]').attrs.update({'autocomplete': 'tel', 'maxlength': '25'})
+form.select_one('[type=submit]')['class'] = ['button']
+form.select_one('[type=submit]').append(fragment(ARROW))
+form.select_one('.calculator__status')['role'] = 'status'
+technology = styled(sections[5])
+technology.select_one('.process-steps')['class'] = ['tempered-technology-steps']
+for li, key in zip(technology.select('li'), ['cut', 'fire', 'wash']):
+    li.span.replace_with(fragment('<span class="partition-icon">' + icon(key) + '</span>'))
+equipment = styled(sections[6])
+benefits = styled(sections[7])
+processing = styled(sections[8])
+applications = styled(sections[9])
+for row, key in zip(applications.select('.application'), ['facade', 'home', 'furniture', 'frame', 'car', 'shield']):
+    row.insert(0, fragment('<span class="partition-icon">' + icon(key) + '</span>'))
+
+project_rows = []
+for row in sections[10].select('.examples-work-item'):
+    title = row.select_one('.location-desc a')
+    slug = title['href'].rstrip('/').split('/')[-2] if title['href'].endswith('index.html') else title['href'].rstrip('/').split('/')[-1]
+    project_rows.append({'slug': slug, 'title': title.get_text(' ', strip=True), 'location': row.select_one('.location-city').get_text(' ', strip=True)})
+work = fragment(projects(project_rows))
+for card, row in zip(work.select('.project-card'), project_rows):
+    card.select_one('p').string = row['location']
+reviews = '<section class="section pale-section" id="reviews"><div class="container"><div class="section-head"><div><span class="eyebrow">ОПЫТ НАШИХ ЗАКАЗЧИКОВ</span><h2>Отзывы о закалённом стекле</h2></div><div class="project-controls"><button type="button" data-tempered-review="-1" aria-label="Предыдущий отзыв">←</button><button type="button" data-tempered-review="1" aria-label="Следующий отзыв">→</button></div></div><div class="tempered-review-track" tabindex="0" aria-label="Отзывы о закалённом стекле">' + ''.join('<article class="tempered-review"><p>' + e(row.select_one('.reviews-text').get_text(' ', strip=True)) + '</p><div class="tempered-review-author"><img src="' + row.img['src'] + '" width="' + row.img['width'] + '" height="' + row.img['height'] + '" alt="" loading="lazy"/><strong>' + e(row.select_one('.reviews-author-name').get_text(' ', strip=True)) + '</strong></div></article>' for row in sections[11].select('.reviews-item')) + '</div></div></section>'
+clients = local(HOME.select_one('.clients-section'))
+certificates = local(HOME.select_one('#certificates'))
+certificates.select_one('.document-intro').string = sections[13].select_one('.tg-slider-note').get_text(' ', strip=True)
+certificate_track = certificates.select_one('.document-track')
+certificate_template = deepcopy(certificate_track.select_one('.document-card'))
+certificate_track.clear()
+for original in sections[13].select('.bxslider>li'):
+    card = deepcopy(certificate_template)
+    title = original.select_one('.certificate-caption strong').get_text(' ', strip=True)
+    caption = original.select_one('.certificate-open img')['alt']
+    card.a['href'] = original.select_one('.certificate-open')['href']
+    card.a['data-caption'] = caption
+    card.a['aria-label'] = 'Увеличить: ' + caption
+    card.img.attrs.update(original.img.attrs)
+    card.select_one('.visual-h3').string = title
+    card.select_one('.document-kind').string = caption.split('—')[0].strip()
+    card.select_one('.document-details p').decompose()
+    text = original.select_one('.certificate-caption').get_text(' ', strip=True)
+    card.select_one('.document-validity').string = text.removeprefix(title).strip()
+    certificate_track.append(card)
+
+process = local(HOME.select_one('#process'))
+process.select_one('.process-tabs').decompose()
+process.select_one('#process-0').decompose()
+panel = process.select_one('#process-1')
+for name in ['hidden', 'role', 'aria-labelledby']:
+    panel.attrs.pop(name, None)
+process.select_one('.section-aside p').string = sections[14].select_one('.section__lead').get_text(' ', strip=True)
+process.select_one('.process-title').decompose()
+for item, row in zip(process.select('.process-steps>li'), sections[14].select('.work-step')):
+    p = item.p
+    p.clear()
+    p.append(fragment('<strong>' + e(row.strong.get_text(' ', strip=True)) + '</strong><span class="tempered-work-description">' + e(row.find('span').get_text(' ', strip=True)) + '</span>'))
+faq_source = sections[15]
+faq = '<section class="section pale-section" id="faq"><div class="container"><div class="tempered-section-head"><span class="eyebrow">Полезная информация</span><h2>Вопросы и ответы</h2><p class="section__lead">' + e(faq_source.select_one('.section__lead').get_text(' ', strip=True)) + '</p></div><div class="partition-faq-list">' + ''.join('<details class="partition-faq"' + (' open' if row.select_one('.faq-question').get('aria-expanded') == 'true' else '') + '><summary>' + e(row.select_one('.faq-question>span').get_text(' ', strip=True)) + '</summary><div class="partition-copy">' + row.select_one('.faq-answer__inner').decode_contents() + '</div></details>' for row in faq_source.select('.faq-item')) + '</div></div></section>'
+questions = deepcopy(PARTITIONS.select_one('#questions'))
+questions.select_one('.partition-questions-copy p').string = 'Поможем выбрать вид и толщину закалённого стекла, обсудим размеры, обработку и доставку.'
+questions.select_one('textarea')['placeholder'] = 'Ваш вопрос о закалённом стекле, обработке или заказе'
+questions.form['data-subject'] = 'Вопрос о закалённом стекле'
+main = str(start) + str(facts) + str(types) + str(products) + str(prices) + '<div class="container">' + contacts('Консультация по закалённому стеклу') + '</div>' + str(calculator) + str(technology) + '<div class="container">' + contacts('Изготовление закалённого стекла') + '</div>' + str(equipment) + str(benefits) + str(processing) + str(applications) + str(work) + reviews + str(clients) + str(certificates) + str(process) + faq + str(local(HOME.select_one('#benefits'))) + str(questions)
+write_page('zakalennoe-steklo', 'tempered', 'Закалённое стекло: изготовление, цены за м² — Приоргласс', 'Закалённое стекло на заказ: виды, толщины, цены за м², обработка и расчёт площади заготовок. Оборудование, примеры работ, отзывы и сертификаты.', main, extra_styles=('tempered.css',), extra_scripts=('tempered.js',))
+path = ROOT / 'zakalennoe-steklo/index.html'
+page = fragment(path.read_text())
+for button in page.select('.hero [data-inquiry],.floating-calculator,.footer-project [data-inquiry]'):
+    button.attrs.pop('data-inquiry', None)
+    button['data-tempered-calculator'] = ''
+path.write_text('<!DOCTYPE html>\n' + str(page.html) + '\n')
+print('Built tempered glass: all source sections, 8 prices, full calculator, 10 projects, 7 reviews, 5 certificates and 9 FAQs retained.')

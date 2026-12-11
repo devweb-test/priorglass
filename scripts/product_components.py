@@ -158,7 +158,7 @@ def shared(product, question_text, process_title='Для изделий без �
     return ''.join(str(local(HOME.select_one(sel))) for sel in ['#certificates', '#reviews']) + str(process) + str(local(HOME.select_one('#benefits'))), str(local(HOME.select_one('.clients-section'))) + str(question)
 
 
-def write_page(slug, product, title, description, main):
+def write_page(slug, product, title, description, main, extra_styles=(), extra_scripts=()):
     head = deepcopy(HOME.head)
     head.title.string = title
     head.select_one('meta[name=description]')['content'] = description
@@ -166,7 +166,7 @@ def write_page(slug, product, title, description, main):
         script.decompose()
     for tag in head.select('link[href]'):
         tag['href'] = '../' + tag['href']
-    for name in ['partitions.css', 'product-pages.css']:
+    for name in ['partitions.css', 'product-pages.css', *extra_styles]:
         version = hashlib.sha256((ROOT / 'assets' / name).read_bytes()).hexdigest()[:12]
         head.append(fragment('<link rel="stylesheet" href="../assets/' + name + '?v=' + version + '"/>'))
     body = []
@@ -177,7 +177,8 @@ def write_page(slug, product, title, description, main):
             body.append('<main id="main" data-page="' + slug + '">' + main + '</main>')
         elif child.name != 'script':
             body.append(str(local(child)))
-    for name in ['home.js', 'home-enhancements.js', 'product-pages.js']:
+    for name in ['home.js', 'home-enhancements.js', 'product-pages.js', *extra_scripts]:
         version = hashlib.sha256((ROOT / 'assets' / name).read_bytes()).hexdigest()[:12]
         body.append('<script defer src="../assets/' + name + '?v=' + version + '"></script>')
+    (ROOT / slug).mkdir(parents=True, exist_ok=True)
     (ROOT / slug / 'index.html').write_text('<!DOCTYPE html>\n<html lang="ru">' + str(head) + '<body class="bright-design partitions-page product-page ' + product + '-page">\n' + '\n'.join(body) + '\n</body></html>\n')
