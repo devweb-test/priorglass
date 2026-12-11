@@ -339,10 +339,6 @@
     });
   });
   root.querySelectorAll('form').forEach(form => {
-    const note = document.createElement('p');
-    note.className = 'form-delivery-note';
-    note.textContent = 'Заявка откроется в вашей почтовой программе. Чертежи можно приложить к письму перед отправкой.';
-    form.appendChild(note);
     form.addEventListener('submit', event => {
       event.preventDefault();
       let result = form.querySelector('.form-result');
