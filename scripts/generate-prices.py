@@ -6,7 +6,7 @@ import re
 from copy import deepcopy
 from urllib.parse import urlsplit
 from bs4 import BeautifulSoup
-from product_components import ROOT, HOME, PARTITIONS, ARROW, e, write_page
+from product_components import ROOT, HOME, PARTITIONS, ARROW, e, local, write_page
 from site_layout import standard_hero
 
 data = json.loads((ROOT / 'assets/prices-content.json').read_text())
@@ -55,6 +55,10 @@ def questions():
     return str(node)
 
 
+def closing(prefix):
+    return str(local(HOME.select_one('#benefits'), prefix)) + questions()
+
+
 def card(item, prefix, consultation=False):
     link = href(item['href'], prefix)
     price = e(item['price']).replace('м 2', 'м<sup>2</sup>')
@@ -65,7 +69,7 @@ hub = data['hub']
 prefix = '../../'
 main = intro(hub, data['without']['sections'][0]['photo'], prefix)
 choice_photos = [data['with']['facades'][1]['photo'], data['without']['sections'][3]['photo']]
-main += '<section class="container price-choice-grid" aria-label="Выбор раздела">' + ''.join('<a class="price-choice" href="' + e(href(c['href'], prefix)) + '">' + image(photo, c['title'], prefix) + '<span>' + e(c['title']) + ARROW + '</span></a>' for c, photo in zip(hub['choices'], choice_photos)) + '</section>' + questions()
+main += '<section class="container price-choice-grid" aria-label="Выбор раздела">' + ''.join('<a class="price-choice" href="' + e(href(c['href'], prefix)) + '">' + image(photo, c['title'], prefix) + '<span>' + e(c['title']) + ARROW + '</span></a>' for c, photo in zip(hub['choices'], choice_photos)) + '</section>' + closing(prefix)
 write_page(hub['slug'], 'prices', 'Прайс-лист на производство стекла с монтажом и без — Приоргласс', hub['intro'], main, extra_styles=('prices.css',))
 
 page = data['without']
@@ -76,7 +80,7 @@ for i, section in enumerate(page['sections']):
     table = '<table aria-labelledby="price-table-title-' + str(i) + '"><thead><tr>' + ''.join('<th scope="col">' + e(n) + '</th>' for n in section['headers']) + '</tr></thead><tbody>'
     table += ''.join('<tr><th scope="row">' + e(row[0]) + '</th><td>' + e(row[1]) + '</td></tr>' for row in section['rows']) + '</tbody></table>'
     main += '<section class="container price-table-section"><div class="price-table-visual">' + image(section['photo'], section['title'], prefix) + '</div><div class="price-table-content">' + head + table + '</div></section>'
-main += questions()
+main += closing(prefix)
 write_page(page['slug'], 'prices', page['title'] + ' — Приоргласс', page['intro'], main, extra_styles=('prices.css',))
 
 page = data['with']
@@ -92,7 +96,7 @@ main += '<p class="container price-important">' + e(page['note']) + '</p>'
 for group in page['groups']:
     title = '<a href="' + e(href(group['href'], prefix)) + '">' + e(group['title']) + '</a>' if group['href'] else e(group['title'])
     main += '<section class="container price-catalog"><div class="section-head"><h2>' + title + '</h2></div><div class="price-product-grid">' + ''.join(card(item, prefix, True) for item in group['cards']) + '</div></section>'
-main += questions()
+main += closing(prefix)
 write_page(page['slug'], 'prices', page['title'] + ' — Приоргласс', page['intro'], main, extra_styles=('prices.css',))
 
 # Rewrite only the three imported URLs; keep all existing page content intact.
