@@ -1,0 +1,330 @@
+{
+  "pages": [
+    {
+      "slug": "presentations-en",
+      "lang": "en",
+      "label": "English",
+      "source": "https://priorglass.ru/presentations-en/",
+      "title": "PRESENTATIONS EN",
+      "intro": [
+        "PRIORGLASS is one of the largest production companies for the processing of sheet glass. The multi-profile production complex allows performing work of different levels of complexity.",
+        "The company’s main activities are: producing glass products, designing glass and aluminum structures, installing translucent structures.",
+        "All glass products are manufactured to meet the requirements of state and international standards in the glass industry and building regulations.",
+        "PRIORGLASS means modern production technologies, the latest equipment, high-quality products and an individual approach to each customer.",
+        "The large number of segments in the glass industry covered by the company allows providing a wide range of services and meet the most complex and unusual requests.",
+        "So, the general list of services provided by us includes:"
+      ],
+      "groups": [
+        {
+          "title": "Manufacturing glass products:",
+          "items": [
+            "glass tempering up to 6000х3210 mm",
+            "triplex glass (laminated) up to 6000х3210 mm;",
+            "multifunctional and common double-glazed windows up to 6000х3210 mm;",
+            "matting (sand blasting);",
+            "ultraviolet printing;",
+            "curved glass",
+            "stemalite glass (glass with burnt enamel)",
+            "chemically tempered glass",
+            "painted glass",
+            "fire resistant glass",
+            "bulletproof glass",
+            "electrically heated glass",
+            "Lacobel glass, Matelac glass",
+            "mirrors of all kinds",
+            "optiwhite and tinted glass",
+            "glass for the transport and aircraft industry"
+          ]
+        },
+        {
+          "title": "Designing structures",
+          "items": [
+            "all-glass structures",
+            "aluminum structures and stained-glass windows",
+            "structures using ferrous metal and stainless steel"
+          ]
+        },
+        {
+          "title": "Installing glass structures",
+          "items": [
+            "glass doors",
+            "glass partitions",
+            "aluminum office partitions",
+            "glass visors",
+            "glass railings",
+            "stainless steel railings",
+            "glass floors",
+            "wall coverings with mirrors",
+            "elevator shaft glazing",
+            "installing shower cabins"
+          ]
+        },
+        {
+          "title": "Installing aluminum structures",
+          "items": [
+            "mullion-transom glazing",
+            "spider glazing (planar glazing)",
+            "structural glazing",
+            "aluminum windows and doors",
+            "wooden windows and doors",
+            "automatic doors",
+            "revolving doors",
+            "skylights",
+            "winter gardens",
+            "greenhouse complex glazing"
+          ]
+        }
+      ],
+      "closing": [
+        "At the moment, PRIORGLASS successfully sells its products and provides services not only on the market of the Russian Federation and the CIS countries, but also is active in entering the global arena.",
+        "You will find all the necessary information about realized projects, services, products and completed objects on our website. You can send all your questions, technical specifications and requests to the following email address: info@priorglass.ru.",
+        "With respect to you and your business, PRIORGLASS."
+      ]
+    },
+    {
+      "slug": "presentation-turkish",
+      "lang": "tr",
+      "label": "Türkçe",
+      "source": "https://priorglass.ru/presentation-turkish/",
+      "title": "PRESENTATION Turkish",
+      "intro": [
+        "«PRİORGLASS» LTD. ŞTİ, cam levha işleme konusunda en büyük üretim şirketlerinden biridir. Çok yönlü üretim tesisi, çeşitli zorluk seviyesinde olan işlerin yapılmasını sağlamaktadır. Şirket, toplam 5 bin m²’den fazla üretim ve depo tesislerine sahiptir.",
+        "Şirketin ana faaliyetleri şunlardır: cam ürünleri üretimi, cam ve alüminyum yapıların tasarımı, yarı saydam yapıların montajı.",
+        "Tüm cam ürünleri, cam endüstrisi ve yapı yönetmelikleri alanında devlet ve uluslararası standartların gerekliliklerine uygun olarak üretilmektedir.",
+        "«PRİORGLASS» LTD. ŞTİ, modern üretim teknolojileri, en yeni donatım, yüksek kaliteli ürün ve her müşteriye özel yaklaşımdır.",
+        "Cam endüstrisinde şirket tarafından kapsanan çok sayıda segment, geniş bir hizmet yelpazesi sunmamıza ve en karmaşık ve sıra dışı talepleri karşılamamıza olanak tanır.",
+        "Böylece verdiğimiz hizmet listesi aşağıdaki gibidir:"
+      ],
+      "groups": [
+        {
+          "title": "Cam ürünleri imalatı:",
+          "items": [
+            "6000х3210 mm’ye kadar cam tavlama",
+            "6000х3210 mm’ye kadar tripleks cam (lamine);",
+            "6000х3210 mm’ye kadar çok fonksiyonlu ve geleneksel çift camlar;",
+            "paspaslama/buzlama (kumlama);",
+            "UV kaplama;",
+            "bükülmüş (kavisli) cam",
+            "stemalit cam (yanmış emayeli cam)",
+            "kimyasal yoluyla tavlanmış cam",
+            "boyalı cam",
+            "yanmaz cam",
+            "kurşun geçirmez cam",
+            "elektrikle ısıtılmış cam",
+            "Lacobel cam, Matelac cam",
+            "her tip cam",
+            "açık ve renkli cam",
+            "ulaşım ve havacılık endüstrisi için cam"
+          ]
+        },
+        {
+          "title": "Yapısal tasarım",
+          "items": [
+            "tek parça cam yapıları",
+            "alüminyum yapılar ve vitray ürünler",
+            "demir ve paslanmaz çelik kullanımıyla yapılan yapılar"
+          ]
+        },
+        {
+          "title": "Cam yapıların montajı",
+          "items": [
+            "cam kapılar",
+            "cam bölmeler",
+            "alüminyum ofis bölmeleri",
+            "cam siperlik",
+            "cam korkuluklar",
+            "paslanmaz çelik korkuluklar",
+            "cam tabanlar/zeminler",
+            "aynalı duvar kaplaması",
+            "asansör boşluğu (dış çevre) cam kaplaması",
+            "duşakabin montajı"
+          ]
+        },
+        {
+          "title": "Alüminyum yapıların montajı",
+          "items": [
+            "boyuna kiriş kaplama",
+            "örümcek cam (düzlemsel cam)",
+            "yapı kaplaması",
+            "alüminyum pencereler ve kapılar",
+            "ahşap pencereler ve kapılar",
+            "otomatik kapılar",
+            "döner kapılar",
+            "çatı ışıklığı (cam kaplı tavan)",
+            "kış bahçeleri",
+            "seraların cam kaplaması"
+          ]
+        }
+      ],
+      "closing": [
+        "Şu anda «PRİORGLASS» LTD. ŞTİ, ürünlerini başarıyla satmakta ve yalnızca Rusya Federasyonu ve BDT ülkeleri pazarında değil, aynı zamanda uluslararası arenaya girmek için aktif olarak çalışmaktadır.",
+        "Sitemizde gerçekleştirdiğimiz proje, hizmetimiz, ürünlerimiz ve tamamladığımız yapılar hakkında ayrıntılı bilgi alabilirsiniz. Tüm sorularınızı, teknik özellikleri ve isteklerinizi info@priorglass.rue-posta adresine gönderebilirsiniz.",
+        "Size ve işinize saygılarımızla, «PRİORGLASS» LTD. ŞTİ."
+      ]
+    },
+    {
+      "slug": "presentation-deutch",
+      "lang": "de",
+      "label": "Deutsch",
+      "source": "https://priorglass.ru/presentation-deutch/",
+      "title": "PRESENTATION Deutch",
+      "intro": [
+        "PRIORGLASS ist eines der größten Produktionsunternehmen für die Verarbeitung von Flachglas. Der multidisziplinäre Produktionskomplex ermöglicht es, Arbeiten unterschiedlicher Komplexität auszuführen.",
+        "Das Unternehmen verfügt über eigene Produktions- und Lagerräume mit einer Gesamtfläche von über 5.000 m².",
+        "Die wichtigsten Tätigkeitsfelder des Unternehmens sind die Herstellung von Glaserzeugnissen, der Entwurf von Glas- und Aluminiumkonstruktionen sowie die Installation lichtdurchlässiger Strukturen.",
+        "Die gesamte Glasproduktion erfolgt nach den Vorgaben der staatlichen und internationalen Standards der Glasindustrie und der Bauvorschriften.",
+        "PRIORGLASS steht für moderne Produktionstechnologien, neuste Ausrüstung, qualitativ hochwertige Erzeugnisse und individuellen Umgang mit jedem Kunden.",
+        "Da das Unternehmen viele Bereiche der Glasindustrie abdeckt, könen wir eine breite Palette von Dienstleistungen anbieten, um die komplexesten und außergewöhnlichsten Anforderungen zu erfüllen.",
+        "Insbesondere umfassen unsere Dienstleistungen:"
+      ],
+      "groups": [
+        {
+          "title": "Herstellung von Glasprodukten:",
+          "items": [
+            "Härtung von Glasscheiben bis zu einer Größe von 6000 x 3210 mm",
+            "Triplexglas (Verbundglas) bis zu einer Größe von 6000 x 3210 mm",
+            "Multifunktionales und gewöhnliches Verbundglas bis zu einer Größe von 6000 x 3210 mm",
+            "Mattieren der Oberfläche (Sandstrahlen)",
+            "UV-Druck",
+            "Gebogenes (gekrümmtes) Glas",
+            "Emailliertes Glas",
+            "chemisch gehärtetes Glas",
+            "lackbeschichtetes Glas",
+            "feuerfestes Glas",
+            "kugelsicheres Glas",
+            "elektrisch beheizbares Glas",
+            "Lacobel-Glas, Matelac-Glas",
+            "Spiegel aller Arten",
+            "Weißglas und getöntes Glas",
+            "Glas für die Transport- und Luftfahrtindustrie"
+          ]
+        },
+        {
+          "title": "Entwurf von Konstruktionen",
+          "items": [
+            "Ganzglaskonstruktionen",
+            "Aluminiumkonstruktionen und Glasfenster",
+            "Konstruktionen aus Eisenmetall und Edelstahl"
+          ]
+        },
+        {
+          "title": "Installation von Glaskonstruktionen",
+          "items": [
+            "Glastüren",
+            "Glastrennwände",
+            "Aluminiumtrennwände für Büroräume",
+            "Glasvordächer",
+            "Glasgeländer",
+            "Geländer aus Edelstahl",
+            "Bodenbeläge aus Glas",
+            "Wandverkleidung mit Spiegeln",
+            "Verglasung von Aufzugsschächten",
+            "Installation von Duschkabinen"
+          ]
+        },
+        {
+          "title": "Installation von Aluminiumkonstruktionen",
+          "items": [
+            "Pfosten-Riegel-Verglasungen",
+            "Punktgehaltene Verglasung (Flächenverglasung)",
+            "SG-Fassden",
+            "Fenster und Türen aus Aluminium",
+            "Fenster und Türen aus Holz",
+            "Automatische Türen",
+            "Drehtüren",
+            "Oberlichter",
+            "Wintergärten",
+            "Verglasung von Gewächshäusern"
+          ]
+        }
+      ],
+      "closing": [
+        "PRIORGLASS vermarktet seine Produkte und Dienstleistungen nicht nur erfolgreich in der Russischen Föderation und den GUS-Ländern, sondern ist zunehmend auch auf dem international Markt aktiv.",
+        "Auf unserer Webseite finden Sie alle wichtigen Informationen über Projekte, Dienstleistungen, Produkte und vollendete Bauvorhaben finden können. Senden Sie Ihre Fragen, technischen Anforderungen und Anfragen per E-Mail an info@priorglass.ru.",
+        "Mit freundlichen Grüßen und besten Wünschen, PRIORGLASS."
+      ]
+    },
+    {
+      "slug": "presentation_china",
+      "lang": "zh-Hans",
+      "label": "中文",
+      "source": "https://priorglass.ru/presentation_china/",
+      "title": "PRESENTATION 中文",
+      "intro": [
+        "PRIORGLASS有限公司是最大的平板玻璃加工生产公司之一。多种类综合性的生产设备可以执行各种复杂程度的作业。",
+        "本公司拥有自主的生产和仓储设施，总面积超过5千平方米。",
+        "公司的主要业务方向：玻璃产品的生产、玻璃及铝结构产品的设计、半透明结构产品的安装。",
+        "所有的玻璃产品均按照国家和国际玻璃工业的标准以及相关建筑法规生产的。",
+        "PRIORGLASS有限公司代表着现代化的生产技术、最前沿的设备、高质量的产品以及对每位客户提供的个性化服务。",
+        "公司业务所涵盖了玻璃行业中的大量细分市场，而这使得我们能够提供广泛的服务，并满足最复杂和最特殊的需求。",
+        "例如，我们提供的服务通常包括："
+      ],
+      "groups": [
+        {
+          "title": "玻璃产品的制造：",
+          "items": [
+            "对尺寸高达6000×3210毫米的玻璃进行钢化",
+            "制造尺寸为6000×3210毫米的三层（夹层）玻璃；",
+            "制造尺寸6000×3210毫米的多功能以及传统玻璃产品；",
+            "磨砂（喷砂）；",
+            "UV打印；",
+            "弧形玻璃",
+            "宝石玻璃",
+            "化学硬化玻璃",
+            "彩色玻璃",
+            "防火玻璃",
+            "防弹玻璃",
+            "电加温玻璃",
+            "Lacobel玻璃、Matelac玻璃",
+            "各种类型的镜子",
+            "透明和有色玻璃",
+            "用于运输业和航空业的特种玻璃"
+          ]
+        },
+        {
+          "title": "结构设计",
+          "items": [
+            "全玻璃结构设计",
+            "铝制结构设计和彩色玻璃窗",
+            "使用黑色金属和不锈钢的结构设计"
+          ]
+        },
+        {
+          "title": "玻璃结构的安装",
+          "items": [
+            "玻璃门",
+            "玻璃隔断",
+            "铝制办公室隔断",
+            "玻璃遮雨板",
+            "玻璃围栏",
+            "不锈钢围栏",
+            "玻璃地板",
+            "墙面装饰玻璃",
+            "电梯井玻璃安装",
+            "淋浴房安装"
+          ]
+        },
+        {
+          "title": "铝制结构的安装",
+          "items": [
+            "桁架式玻璃",
+            "蛛网状玻璃（平面玻璃）",
+            "结构玻璃",
+            "铝制门窗",
+            "木制门窗",
+            "自动门",
+            "旋转门",
+            "天窗",
+            "宅内越冬花室",
+            "温室综合体的玻璃安装"
+          ]
+        }
+      ],
+      "closing": [
+        "目前，PRIORGLASS有限公司不仅在俄罗斯联邦和独联体国家的市场上成功地进行销售产品和提供服务，而且还在积极的进入国际舞台。",
+        "在我们的网站上，您可以找到所有您需要的关于项目、服务、产品和已完成项目的信息。所有相关问题、技术规格和询盘均可发送至 info@priorglass.ru。",
+        "此致敬礼，PRIORGLASS有限公司敬上。"
+      ]
+    }
+  ]
+}

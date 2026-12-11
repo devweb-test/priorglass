@@ -7,7 +7,7 @@ import re
 from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parents[1]
-STANDARD_SLUGS = {'o-nas', 'kontakty', 'nashi-obekty'}
+STANDARD_SLUGS = {'o-nas', 'kontakty', 'nashi-obekty', 'presentations-en', 'presentation-turkish', 'presentation-deutch', 'presentation_china'}
 
 
 def breadcrumbs(items, container=False):

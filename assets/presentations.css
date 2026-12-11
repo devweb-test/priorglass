@@ -1,0 +1,26 @@
+/* Presentation-only content; typography, hero, breadcrumbs and chrome are shared. */
+.presentation-languages{display:flex;flex-wrap:wrap;gap:8px}
+.presentation-languages a{display:inline-flex;align-items:center;gap:9px;padding:10px 14px;border:1px solid #cfe3e9;border-radius:12px;background:#fff;color:var(--ink);font-size:15px;line-height:1.4;transition:background .2s,box-shadow .2s}
+.presentation-languages a:is(:hover,[aria-current=page]){background:#f0f7e7;box-shadow:0 6px 20px #0788a514;border-color:#9bd76d}
+.presentation-languages a:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.presentation-languages .country-flag{width:26px;height:18px;flex-shrink:0;border-radius:3px}
+.presentation-intro{columns:2;column-gap:60px;margin-block:0 55px}
+.presentation-intro p{break-inside:avoid;margin:0 0 22px;color:var(--muted)}
+.presentation-services{display:grid;gap:28px;margin-bottom:55px}
+.presentation-service{display:grid;grid-template-columns:2fr 3fr;overflow:hidden;background:#eefaff;border-radius:26px;min-width:0}
+.presentation-service:nth-child(even){grid-template-columns:3fr 2fr}
+.presentation-service:nth-child(even)>img{order:1}
+.presentation-service>img{display:block;width:100%;height:100%;min-height:320px;object-fit:cover}
+.presentation-service-copy{padding:32px}
+body.standard-page #main .presentation-service h2{margin:0 0 25px;overflow-wrap:anywhere}
+.presentation-service ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 22px}
+.presentation-service li{position:relative;padding-left:23px;margin:0;color:var(--muted)}
+.presentation-service li:before{content:'';position:absolute;top:.7em;left:0;width:7px;height:7px;border-radius:50%;background:#9bd76d}
+.presentation-closing{padding:36px 40px;border-radius:26px;background:#f0f7e7;margin-bottom:70px;color:var(--muted)}
+.presentation-closing p{margin:0 0 18px;max-width:1100px}
+.presentation-closing p:last-child{margin-bottom:0;color:var(--ink);font-weight:600}
+.presentations-page #main a[href^="mailto:"]{color:var(--teal);text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+.presentations-page #main a[href^="mailto:"]:hover{color:var(--ink)}
+@media(max-width:1100px){.presentation-service-copy{padding:26px}.presentation-service ul{grid-template-columns:1fr}}
+@media(max-width:760px){.presentation-intro{columns:1;margin-bottom:30px}.presentation-services{gap:22px;margin-bottom:30px}.presentation-service,.presentation-service:nth-child(even){grid-template-columns:1fr}.presentation-service:nth-child(even)>img{order:0}.presentation-service>img{height:250px;min-height:0}.presentation-service-copy{padding:25px}.presentation-closing{padding:26px;margin-bottom:45px}.presentation-languages a{font-size:14px;padding:9px 11px}}
+@media(max-width:360px){.presentation-service-copy{padding:22px}.presentation-service>img{height:210px}}
