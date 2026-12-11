@@ -13,7 +13,31 @@ clock = '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
 mail = '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>'
 hero = standard_hero('Контакты', '<p>Обсудим ваш проект, подберём стекло и поможем оформить заказ.</p>', '<img src="../assets/factory-glass-production-hd.webp" width="1448" height="1086" alt="Собственное производство стекла «Приоргласс»" loading="eager" fetchpriority="high"/>', eyebrow='Приоргласс — на связи', actions_html='<a class="contacts-main-phone" href="tel:+74957773354">' + phone + '+7 (495) 777-33-54</a><button class="button" type="button" data-mail>Написать письмо' + mail + '</button><button class="button" type="button" data-inquiry="Заказать звонок">Заказать звонок' + ARROW + '</button>')
 tabs = '<div class="contacts-tabs" role="tablist" aria-label="Контактная информация">' + ''.join('<button type="button" role="tab" id="contact-tab-' + str(i) + '" aria-controls="' + row['id'] + '" aria-selected="' + ('true' if i == 0 else 'false') + '" tabindex="' + ('0' if i == 0 else '-1') + '">' + e(row['title']) + '</button>' for i, row in enumerate(data['tabs'])) + '</div>'
-primary = '<div class="contact-card-grid">' + ''.join('<article class="contact-card"><span class="contact-card-icon">' + glyph + '</span><div>' + text + '</div></article>' for glyph, text in zip([pin, phone, clock, clock, mail], data['primaryHtml'])) + '</div>'
+primary_cards = []
+card_titles = ['Адрес офиса', 'Телефон / факс', 'Время работы производства', 'Время работы офиса', 'Электронная почта']
+card_kinds = ['address', 'phone', 'production', 'office', 'email']
+for i, (glyph, text) in enumerate(zip([pin, phone, clock, clock, mail], data['primaryHtml'])):
+    content = fragment(text)
+    content.select_one('.title').decompose()
+    for tag in reversed(content.select('span,p')):
+        if not tag.get_text(strip=True) and not tag.select('a,img,svg'):
+            tag.decompose()
+    if i == 1:
+        body = '<ul class="contact-phone-list">' + ''.join('<li>' + str(anchor) + ('<span class="contact-phone-note">(многоканальный)</span>' if j == 0 else '') + '</li>' for j, anchor in enumerate(content.select('a[href^="tel:"]'))) + '</ul>'
+    elif i == 4:
+        body = '<div class="contact-email-row">' + str(content.select_one('a[href^="mailto:"]')) + '<button class="button" type="button" data-mail>Написать письмо' + ARROW + '</button></div>'
+    elif i == 2:
+        body = str(content).replace('с 09:00 до 18:00', '<strong class="contact-hours">с 09:00 до 18:00</strong>')
+    elif i == 3:
+        hours = content.select_one('.workhours').extract().get_text(' ', strip=True)
+        for br in content.select('br'):
+            br.decompose()
+        body = '<p>' + e(hours).replace('с 08:00 до 22:00.', '<strong class="contact-hours">с 08:00 до 22:00.</strong>') + '</p><p class="contact-visit-note">' + e(content.get_text(' ', strip=True)) + '</p>'
+    else:
+        body = str(content)
+    primary_cards.append('<article class="contact-card contact-card--' + card_kinds[i] + '"><div class="contact-card-heading"><span class="contact-card-icon">' + glyph + '</span><div class="visual-h3 contact-card-title">' + card_titles[i] + '</div></div><div class="contact-card-body">' + body + '</div></article>')
+primary = '<div class="contact-card-grid">' + ''.join(primary_cards) + '</div>'
+
 regional_items = []
 for text in data['regionalContactsHtml']:
     contact = fragment(text)
