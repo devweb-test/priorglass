@@ -21,11 +21,10 @@ features = '<section class="section pale-section" id="triplex-features"><div cla
 applications = '<section class="section container" id="triplex-applications">' + heading(data['applicationTitle'], 'ДЛЯ ЖИЗНИ И БИЗНЕСА') + '<div class="partition-copy"><p>' + e(data['applicationIntro']) + '</p></div><div class="product-application-grid">' + ''.join('<article class="product-application">' + image(row['photo'], row['title']) + '<div class="product-application-copy"><div class="visual-h3">' + e(row['title']) + '</div><p>' + e(row['text']) + '</p></div></article>' for row in data['applications']) + '</div></section>'
 buy_content = fragment(data['buy']['html'])
 photo_paragraph = buy_content.select_one('p:has(img)')
-photo_paragraph['class'] = ['product-story-photo']
-photo_paragraph.extract()
+photo_paragraph.decompose()
 first = buy_content.find('p').extract()
-buy = '<section class="section pale-section" id="triplex-supplier"><div class="container">' + heading(data['buy']['title'], 'СОБСТВЕННОЕ ПРОИЗВОДСТВО') + '<div class="product-story-grid">' + str(photo_paragraph) + '<div class="partition-copy">' + str(first) + more(str(buy_content)) + '</div></div></div></section>'
+buy = '<section class="section pale-section" id="triplex-supplier"><div class="container">' + heading(data['buy']['title'], 'СОБСТВЕННОЕ ПРОИЗВОДСТВО') + '<div class="partition-copy product-supplier-copy">' + str(first) + more(str(buy_content)) + '</div></div></section>'
 common, ending = shared('triplex', 'Поможем выбрать состав и толщину триплекса, обсудим размеры и обработку.', data['processTitle'])
-main = start + cost + cards + services + lead + technology + features + applications + buy + projects(data['projects'], 'Портфолио') + common + ending
-write_page('tripleks-steklo', 'triplex', 'Закаленное стекло триплекс: изготовление, цены за м² — Приоргласс', 'Стекло триплекс от производителя: цены по толщине и виду стекла, технологии изготовления, свойства и применение. Обработка, портфолио и расчёт заказа.', main)
+main = start + cost + cards + services + lead + technology + features + applications + buy + projects(data['projects'], 'Примеры работ') + common + ending
+write_page('tripleks-steklo', 'triplex', 'Закаленное стекло триплекс: изготовление, цены за м² — Приоргласс', 'Стекло триплекс от производителя: цены по толщине и виду стекла, технологии изготовления, свойства и применение. Обработка, примеры работ и расчёт заказа.', main, extra_styles=('triplex.css',))
 print('Built triplex page: 4 products with deadlines, 4 price rows, 5 services, 2 methods, 6 properties, 5 application areas and 7 original portfolio objects.')

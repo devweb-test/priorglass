@@ -29,6 +29,13 @@
       "price": 1100,
       "deadline": "от 3 рабочих дней",
       "photo": {
+        "path": "assets/triplex/stratobel-hd.webp",
+        "width": 1536,
+        "height": 1024,
+        "origin": "imagegen built-in",
+        "bytes": 174292
+      },
+      "originalPhoto": {
         "path": "assets/tripleks-stratobel-e1ca1b9ab297.jpg",
         "width": 1280,
         "height": 720
@@ -40,6 +47,13 @@
       "price": 2500,
       "deadline": "от 3 рабочих дней",
       "photo": {
+        "path": "assets/triplex/sentryglas-hd.webp",
+        "width": 1536,
+        "height": 1024,
+        "origin": "imagegen built-in",
+        "bytes": 188942
+      },
+      "originalPhoto": {
         "path": "assets/tripleks-Sentryglas-b352d4c17f99.jpg",
         "width": 850,
         "height": 850
@@ -51,6 +65,13 @@
       "price": 2500,
       "deadline": "от 3 рабочих дней",
       "photo": {
+        "path": "assets/triplex/stratophone-hd.webp",
+        "width": 1536,
+        "height": 1024,
+        "origin": "imagegen built-in",
+        "bytes": 144700
+      },
+      "originalPhoto": {
         "path": "assets/tripleks-Stratophone-2f4516e299dd.jpg",
         "width": 350,
         "height": 198
@@ -62,6 +83,13 @@
       "price": 2200,
       "deadline": "от 3 рабочих дней",
       "photo": {
+        "path": "assets/triplex/black-triplex-hd.webp",
+        "width": 1536,
+        "height": 1024,
+        "origin": "imagegen built-in",
+        "bytes": 100172
+      },
+      "originalPhoto": {
         "path": "assets/tripleks-black-05aa0208be06.jpg",
         "width": 565,
         "height": 424
@@ -74,6 +102,13 @@
       "title": "Сборка стеклопакетов с триплексом",
       "href": "https://priorglass.ru/stat-i/steklopakety-s-tripleksom/",
       "photo": {
+        "path": "assets/equipment-glazing-line-hd.webp",
+        "width": 1586,
+        "height": 992,
+        "origin": "Existing high resolution site image",
+        "bytes": 234378
+      },
+      "originalPhoto": {
         "path": "assets/service_1-226c6feff2c4.jpg",
         "width": 800,
         "height": 600
@@ -83,6 +118,13 @@
       "title": "Сверление отверстий в триплексе",
       "href": "https://priorglass.ru/uslugi-obrabotki-stekla/otverstiya-v-stekle/",
       "photo": {
+        "path": "assets/tempered/processing-drilling-hd.webp",
+        "width": 1536,
+        "height": 1024,
+        "origin": "Existing high resolution site image",
+        "bytes": 410202
+      },
+      "originalPhoto": {
         "path": "assets/service_2-22c4b70d3a77.jpg",
         "width": 422,
         "height": 316
@@ -92,6 +134,13 @@
       "title": "Полировка кромки триплекса",
       "href": "https://priorglass.ru/uslugi-obrabotki-stekla/obrabotka-kromki-stekla/",
       "photo": {
+        "path": "assets/tempered/processing-polishing-hd.webp",
+        "width": 1536,
+        "height": 1024,
+        "origin": "Existing high resolution site image",
+        "bytes": 205352
+      },
+      "originalPhoto": {
         "path": "assets/service_3-b2a3805c41e9.jpg",
         "width": 447,
         "height": 297
@@ -101,6 +150,13 @@
       "title": "Пескоструй",
       "href": "https://priorglass.ru/stat-i/peskostrujnaya-obrabotka-stekla/",
       "photo": {
+        "path": "assets/triplex/service-sandblasting-hd.webp",
+        "width": 1536,
+        "height": 1024,
+        "origin": "imagegen built-in",
+        "bytes": 313598
+      },
+      "originalPhoto": {
         "path": "assets/service_4-916eca7118f1.jpg",
         "width": 421,
         "height": 248
@@ -110,6 +166,13 @@
       "title": "Закалка стекла",
       "href": "https://priorglass.ru/stat-i/zakalivanie-stekla/",
       "photo": {
+        "path": "assets/equipment-keraglass-hd.webp",
+        "width": 1586,
+        "height": 992,
+        "origin": "Existing high resolution site image",
+        "bytes": 331836
+      },
+      "originalPhoto": {
         "path": "assets/service_5-7feda5bde0bd.jpg",
         "width": 473,
         "height": 255
@@ -201,17 +264,32 @@
   "applications": [
     {
       "title": "Строительство",
-      "text": "Повышенная прочность и гибкость материала позволяют реализовать конструкционно сложные проекты: зеркальные фасады, воздушные полы, стильные межкомнатные двери, солнцезащитные козырьки, хрупкие на вид, но надежные лестницы и перегородки. Триплексные стеклопакеты превосходят обычные окна по уровню защиты от проникновения, шума и погодных явлений.",
+      "text": "Триплекс применяют в фасадах, полах, лестницах, козырьках и перегородках, сочетая прочность и безопасность.",
       "photo": {
+        "path": "assets/triplex/application-construction-hd.webp",
+        "width": 1536,
+        "height": 1024,
+        "origin": "imagegen built-in",
+        "bytes": 562410
+      },
+      "originalPhoto": {
         "path": "assets/area1-be47588ce515.jpg",
         "width": 388,
         "height": 290
-      }
+      },
+      "originalText": "Повышенная прочность и гибкость материала позволяют реализовать конструкционно сложные проекты: зеркальные фасады, воздушные полы, стильные межкомнатные двери, солнцезащитные козырьки, хрупкие на вид, но надежные лестницы и перегородки. Триплексные стеклопакеты превосходят обычные окна по уровню защиты от проникновения, шума и погодных явлений."
     },
     {
       "title": "Производство мебели",
       "text": "Стильные дверцы шкафов, стеклянные стеллажи, оригинальные небьющиеся столешницы — находки для мебельной индустрии.",
       "photo": {
+        "path": "assets/triplex/application-furniture-hd.webp",
+        "width": 1536,
+        "height": 1024,
+        "origin": "imagegen built-in",
+        "bytes": 521980
+      },
+      "originalPhoto": {
         "path": "assets/area2-47cd101ca295.jpg",
         "width": 430,
         "height": 340
@@ -221,6 +299,13 @@
       "title": "Машиностроение",
       "text": "Производители транспортных средств имеют возможность купить триплекс, которому нет равных в области прозрачных безопасных материалов.",
       "photo": {
+        "path": "assets/triplex/application-transport-hd.webp",
+        "width": 1536,
+        "height": 1024,
+        "origin": "imagegen built-in",
+        "bytes": 324734
+      },
+      "originalPhoto": {
         "path": "assets/area3-e56c0e6537a2.jpg",
         "width": 450,
         "height": 253
@@ -230,6 +315,13 @@
       "title": "Дизайн",
       "text": "Ассортимент пленок и способов финишного декорирования помогает оформителям воплощать в жизнь интересные проекты.",
       "photo": {
+        "path": "assets/triplex/application-design-hd.webp",
+        "width": 1536,
+        "height": 1024,
+        "origin": "imagegen built-in",
+        "bytes": 290568
+      },
+      "originalPhoto": {
         "path": "assets/area4-3ed81259b884.jpg",
         "width": 426,
         "height": 283
@@ -239,6 +331,13 @@
       "title": "Бытовая и санитарная техника",
       "text": "Triplex используют для дверец духовых шкафов, полок морозилок и холодильников, варочных поверхностей, душевых кабин.",
       "photo": {
+        "path": "assets/triplex/application-appliances-hd.webp",
+        "width": 1536,
+        "height": 1024,
+        "origin": "imagegen built-in",
+        "bytes": 290348
+      },
+      "originalPhoto": {
         "path": "assets/area5-331846f16088.jpg",
         "width": 450,
         "height": 253
@@ -253,33 +352,48 @@
   "projects": [
     {
       "slug": "gnutaya-peregorodka",
-      "title": "Гнутая перегородка"
+      "title": "Гнутая перегородка",
+      "originalTitle": "Гнутая перегородка"
     },
     {
       "slug": "oao-belagroprombank",
-      "title": "ОАО «БЕЛАГРОПРОМБАНК»"
+      "title": "ОАО «Белагропромбанк»",
+      "originalTitle": "ОАО «БЕЛАГРОПРОМБАНК»"
     },
     {
       "slug": "bps-bank",
-      "title": "«БПС-БАНК»"
+      "title": "«БПС-Банк»",
+      "originalTitle": "«БПС-БАНК»"
     },
     {
       "slug": "dom-kultury",
-      "title": "ДОМ КУЛЬТУРЫ"
+      "title": "Дом культуры",
+      "originalTitle": "ДОМ КУЛЬТУРЫ"
     },
     {
       "slug": "detskij-sad-na-dmitrovskom-shosse",
-      "title": "ДЕТСКИЙ САД НА ДМИТРОВСКОМ ШОССЕ"
+      "title": "Детский сад на Дмитровском шоссе",
+      "originalTitle": "ДЕТСКИЙ САД НА ДМИТРОВСКОМ ШОССЕ"
     },
     {
       "slug": "magazin-vesta",
-      "title": "МАГАЗИН «ВЕСТА»"
+      "title": "Магазин «Веста»",
+      "originalTitle": "МАГАЗИН «ВЕСТА»"
     },
     {
       "slug": "tselnosteklyannye-i-karkasnye-peregorodki",
-      "title": "ЦЕЛЬНОСТЕКЛЯННЫЕ И КАРКАСНЫЕ ПЕРЕГОРОДКИ"
+      "title": "Цельностеклянные и каркасные перегородки",
+      "originalTitle": "ЦЕЛЬНОСТЕКЛЯННЫЕ И КАРКАСНЫЕ ПЕРЕГОРОДКИ"
     },
-    "tripleks-chasovnya-valaam",
-    "steklyannye-poly-tripleks"
-  ]
+    {
+      "slug": "tripleks-chasovnya-valaam",
+      "title": "Триплекс — часовня на Валааме"
+    },
+    {
+      "slug": "steklyannye-poly-tripleks",
+      "title": "Стеклянные полы триплекс"
+    }
+  ],
+  "imagesUpdatedOn": "2026-12-11",
+  "imageReport": "docs-triplex-images.md"
 }

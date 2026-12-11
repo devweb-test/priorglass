@@ -1,0 +1,8 @@
+/* Page-specific adjustments; the projects slider uses the homepage component unchanged. */
+.triplex-page .product-application-grid{grid-auto-rows:1fr}
+.triplex-page .product-application{display:flex;flex-direction:column}
+.triplex-page .product-application-copy{flex:1}
+.triplex-page .product-application-copy .visual-h3{min-height:2.8em}
+.triplex-page .product-supplier-copy{max-width:1180px}
+.triplex-page #projects .visual-h3{text-transform:none}
+@media(max-width:540px){.triplex-page .product-application-grid{grid-auto-rows:auto}.triplex-page .product-application-copy .visual-h3{min-height:0}}
