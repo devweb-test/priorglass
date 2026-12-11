@@ -19,8 +19,8 @@ def icon(paths):return '<svg class="icon" viewBox="0 0 32 32" fill="none" stroke
 ICONS={
 'pane': '<rect x="5" y="4" width="22" height="24" rx="2"/><path d="M16 4v24M20 15v4M9 10l3-3M9 15l8-8"/>',
 'frame':'<rect x="4" y="4" width="24" height="24" rx="2"/><path d="M4 13h24M16 4v24M21 19v4M8 9l2-2"/>',
-'price':'<path d="M10 26V6h7a6 6 0 0 1 0 12H7m0 5h13"/>',
-'calendar':'<rect x="4" y="6" width="24" height="23" rx="3"/><path d="M10 3v6m12-6v6M4 13h24m-18 6h3m6 0h3m-12 5h3m6 0h3"/>',
+'price':'<path d="M25 10V5H7a4 4 0 0 0 0 8h20v14H7a4 4 0 0 1-4-4V9"/><path d="M29 17h-8v6h8z"/><circle cx="24" cy="20" r=".8" fill="currentColor" stroke="none"/>',
+'time':'<circle cx="16" cy="18" r="11"/><path d="M12 2h8m-4 0v5m9 3 2-2M16 11v7l4 3"/>',
 'care':'<path d="M8 7h15v4H8zM15 11v17M6 17l-2 2 2 2m20-5 2 2-2 2M21 3l1-2m4 5 2-1"/>',
 'install':'<rect x="3" y="4" width="14" height="23" rx="2"/><path d="m23 14-9 10 3 3 9-10M21 7a6 6 0 0 0 7 7l-4-4 3-3-4-4a6 6 0 0 0-2 4M7 9h6"/>',
 'life':'<circle cx="16" cy="16" r="12"/><path d="M16 8v9l6 3M5 5l3 2M27 5l-3 2"/>',
@@ -51,9 +51,10 @@ def section_head(title,eyebrow=''):
  return '<div class="section-head"><div>'+('<span class="eyebrow">'+e(eyebrow)+'</span>' if eyebrow else '')+'<h2>'+e(title)+'</h2></div></div>'
 
 hero=local(HOME.select_one('.hero'))
-hero.select_one('.hero-intro>p').clear();hero.select_one('.hero-intro>p').append(fragment('<span>Перегородки</span> для ваших идей.'))
+hero.select_one('.hero-intro').decompose()
 hero.select_one('.hero-visual img').attrs.update({'src':'../assets/partitions/type-08.webp','width':'2240','height':'1500','alt':'Каркасные стеклянные перегородки в офисном пространстве'})
-hero.h1.clear();hero.h1.append(fragment('Стеклянные<br/>перегородки <span>в Москве</span>'))
+hero.h1.clear();hero.h1.append(fragment('Стеклянные<br/><span>перегородки</span>'))
+hero.select_one('.hero-actions .video-link').decompose()
 hero.select_one('.hero-copy>p').string=DATA['intro']
 hero.select_one('.hero-actions [data-inquiry]')['data-inquiry']='Расчёт стоимости стеклянных перегородок'
 hero.select_one('.hero-options').clear()
@@ -67,7 +68,7 @@ intro='''<section class="section container"><div class="partition-intro-grid">''
 price_paras=fragment(DATA['sections'][0]['html']).find_all('p',recursive=False)
 cards=[]
 for row in DATA['types']:
- im=row['photo'];cards.append(f'''<article class="partition-type"><a class="partition-type-photo" href="{e(row['href'])}"><img src="../{im['path']}" width="{im['width']}" height="{im['height']}" alt="{e(row['title'])}" loading="lazy" decoding="async"/></a><div class="partition-type-copy"><h3><a href="{e(row['href'])}">{e(row['title'])}</a></h3><div class="partition-type-specs"><div>{ico('price')}<p>{row['priceHtml']}</p></div><div>{ico('calendar')}<p>{e(row['deadline'])}</p></div></div><button class="button" type="button" data-inquiry="{e('Заказать: '+row['title'])}">Заказать</button></div></article>''')
+ im=row['photo'];cards.append(f'''<article class="partition-type"><a class="partition-type-photo" href="{e(row['href'])}"><img src="../{im['path']}" width="{im['width']}" height="{im['height']}" alt="{e(row['title'])}" loading="lazy" decoding="async"/></a><div class="partition-type-copy"><h3><a href="{e(row['href'])}">{e(row['title'])}</a></h3><div class="partition-type-specs"><div>{ico('price')}<p>{row['priceHtml']}</p></div><div>{ico('time')}<p>{e(row['deadline'])}</p></div></div><button class="button" type="button" data-inquiry="{e('Заказать: '+row['title'])}">Заказать</button></div></article>''')
 prices='<section class="section pale-section" id="partition-prices"><div class="container">'+section_head(DATA['sections'][0]['title'],'ВЫБЕРИТЕ СВОЁ РЕШЕНИЕ')+'<div class="partition-copy partition-price-intro">'+str(price_paras[0])+'</div><div class="partition-type-grid">'+''.join(cards)+'</div><div class="partition-copy partition-price-notes">'+''.join(str(p) for p in price_paras[1:])+'</div></div></section>'
 editorial=[]
 for i,row in enumerate(DATA['sections'][1:]):
@@ -84,7 +85,11 @@ certificates=local(HOME.select_one('#certificates'));reviews=local(HOME.select_o
 review_template=reviews.select_one('.document-card')
 for row in DATA['reviews']:
  card=deepcopy(review_template);a=card.select_one('a');a['href']='../'+row['path'];a['data-caption']=row['title'];a['aria-label']='Увеличить отзыв: '+row['title'];card.h3.string=row['title'];im=card.select_one('img');im.attrs.update({'src':'../'+row['path'],'alt':row['alt'],'width':'1654','height':'2338'});reviews.select_one('.document-track').append(card)
-advantages='<section class="section pale-section" id="partition-advantages"><div class="container">'+section_head('Преимущества использования перегородок','ПРОДУМАНО ДЛЯ ВАШЕГО ПРОСТРАНСТВА')+'<p class="partition-feature-intro">У перегородок, как цельностеклянных, так и каркасных, есть множество преимуществ:</p><div class="partition-feature-grid">'+''.join(f'<article class="partition-feature">{boxed(key)}<h3>{e(label)}</h3></article>' for key,label in zip(['price','care','install','life','light','shield','design','function'],DATA['advantages']))+'</div></div></section>'
+advantage_cards=[]
+for row in DATA['advantageIcons']:
+ svg=(ROOT/row['path']).read_text()
+ advantage_cards.append('<article class="partition-feature"><span class="partition-icon">'+svg+'</span><h3>'+e(row['title'])+'</h3></article>')
+advantages='<section class="section pale-section" id="partition-advantages"><div class="container">'+section_head('Преимущества использования перегородок','ПРОДУМАНО ДЛЯ ВАШЕГО ПРОСТРАНСТВА')+'<p class="partition-feature-intro">У перегородок, как цельностеклянных, так и каркасных, есть множество преимуществ:</p><div class="partition-feature-grid">'+''.join(advantage_cards)+'</div></div></section>'
 process=local(HOME.select_one('#process'));process.select_one('.process-tabs').decompose();process.select_one('#process-1').decompose();panel=process.select_one('#process-0');panel.attrs.pop('aria-labelledby',None);panel.attrs.pop('role',None);process.select_one('.section-aside p').clear();process.select_one('.section-aside p').append(fragment('От первого звонка до готовой перегородки.<br/>Производство, доставка и монтаж.'))
 why=local(HOME.select_one('#benefits'))
 applications='<section class="section container" id="partition-applications">'+section_head('Сферы применения перегородок из стекла','ДЛЯ ЖИЗНИ И БИЗНЕСА')+'<div class="partition-applications">'+''.join(f'<article class="partition-application">{boxed(key)}<h3>{e(label)}</h3></article>' for key,label in zip(['admin','airport','bank','hotel','office','beauty','health','education','mfc'],DATA['applications']))+'</div></section>'
@@ -92,7 +97,7 @@ faq='<section class="section container" id="partition-faq">'+section_head('Во�
 clients=local(HOME.select_one('.clients-section'))
 form=deepcopy(HOME.select_one('#inquiry-form'));form['id']='questions-form';form.select_one('.form-status')['class']=['questions-status'];form.select_one('textarea')['placeholder']='Ваш вопрос о перегородках, размерах или монтаже'
 questions='<section class="partition-questions" id="questions"><div class="container partition-questions-grid"><div class="partition-questions-copy"><span class="eyebrow">МЫ НА СВЯЗИ</span><h2>Остались вопросы?</h2><p>Задайте их нашему специалисту! Поможем выбрать перегородки, обсудим размеры и монтаж, подготовим расчёт.</p><a href="tel:+74957773354">+7 (495) 777-33-54</a></div><div class="partition-questions-form">'+str(form)+'</div></div></section>'
-main='<main id="main" data-page="steklyannye-peregorodki"><nav class="container partition-breadcrumbs" aria-label="Хлебные крошки"><a href="../index.html">Главная</a><span aria-current="page">Стеклянные перегородки</span></nav>'+str(hero)+intro+prices+''.join(editorial)+str(projects)+str(certificates)+str(reviews)+advantages+str(process)+str(why)+applications+faq+str(clients)+questions+'</main>'
+main='<main id="main" data-page="steklyannye-peregorodki"><nav class="container partition-breadcrumbs" aria-label="Хлебные крошки"><a href="../index.html">Главная</a><span aria-current="page">Стеклянные перегородки</span></nav>'+str(hero)+prices+intro+''.join(editorial)+str(projects)+str(certificates)+str(reviews)+advantages+str(process)+str(why)+applications+faq+str(clients)+questions+'</main>'
 head=deepcopy(HOME.head)
 for script in head.select('script'):script.decompose()
 head.title.string='Стеклянные перегородки в Москве — изготовление и монтаж | Приоргласс'

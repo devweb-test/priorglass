@@ -32,10 +32,15 @@
         "index": 0,
         "title": "Цельностеклянные перегородки",
         "source": "https://priorglass.ru/wp-content/uploads/TSelnosteklyannye-peregorodki.jpg",
-        "path": "assets/partitions/type-01.webp",
-        "width": 800,
-        "height": 640,
-        "bytes": 122764
+        "path": "assets/partitions/type-01-clean.webp",
+        "width": 1402,
+        "height": 1122,
+        "bytes": 122764,
+        "originalPath": "assets/partitions/type-01.webp",
+        "originalWidth": 800,
+        "originalHeight": 640,
+        "editedWith": "imagegen (built-in)",
+        "editReport": "docs-partitions-images.md"
       }
     },
     {
@@ -167,10 +172,15 @@
         "index": 9,
         "title": "Перегородки OPEN SPACE",
         "source": "https://priorglass.ru/wp-content/uploads/Mobilnye-peregorodki-4.jpg",
-        "path": "assets/partitions/type-10.webp",
-        "width": 800,
-        "height": 603,
-        "bytes": 100522
+        "path": "assets/partitions/type-10-clean.webp",
+        "width": 1445,
+        "height": 1088,
+        "bytes": 100522,
+        "originalPath": "assets/partitions/type-10.webp",
+        "originalWidth": 800,
+        "originalHeight": 603,
+        "editedWith": "imagegen (built-in)",
+        "editReport": "docs-partitions-images.md"
       }
     },
     {
@@ -197,10 +207,15 @@
         "index": 11,
         "title": "Стеклянные ограждения",
         "source": "https://priorglass.ru/wp-content/uploads/2015/05/stekljannye_ograzhdenija_1.jpg",
-        "path": "assets/partitions/type-12.webp",
-        "width": 800,
-        "height": 600,
-        "bytes": 101292
+        "path": "assets/partitions/type-12-clean.webp",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 101292,
+        "originalPath": "assets/partitions/type-12.webp",
+        "originalWidth": 800,
+        "originalHeight": 600,
+        "editedWith": "imagegen (built-in)",
+        "editReport": "docs-partitions-images.md"
       }
     },
     {
@@ -317,10 +332,15 @@
         "index": 19,
         "title": "Каркасные перегородки",
         "source": "https://priorglass.ru/wp-content/uploads/Steklyannye-peregorodki-s-plenkoj.jpg",
-        "path": "assets/partitions/type-20.webp",
-        "width": 800,
-        "height": 534,
-        "bytes": 76646
+        "path": "assets/partitions/type-20-clean.webp",
+        "width": 1535,
+        "height": 1024,
+        "bytes": 76646,
+        "originalPath": "assets/partitions/type-20.webp",
+        "originalWidth": 800,
+        "originalHeight": 534,
+        "editedWith": "imagegen (built-in)",
+        "editReport": "docs-partitions-images.md"
       }
     },
     {
@@ -780,5 +800,47 @@
     }
   ],
   "source": "https://priorglass.ru/steklyannye-peregorodki/",
-  "importedAt": "2026-12-10"
+  "importedAt": "2026-12-10",
+  "advantageIcons": [
+    {
+      "title": "Выгодная цена",
+      "path": "assets/partitions/advantages/vygodnaya-cena.svg",
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/img/advantages/vygodnaya-cena.png"
+    },
+    {
+      "title": "Удобство эксплуатации и ухода",
+      "path": "assets/partitions/advantages/udobstvo.svg",
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/img/advantages/udobstvo.png"
+    },
+    {
+      "title": "Легкость установки",
+      "path": "assets/partitions/advantages/legkost-ustanovki.svg",
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/img/advantages/legkost-ustanovki.png"
+    },
+    {
+      "title": "Долговечность",
+      "path": "assets/partitions/advantages/dolgovechnost.svg",
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/img/advantages/dolgovechnost.png"
+    },
+    {
+      "title": "Сравнительно легкий вес",
+      "path": "assets/partitions/advantages/sravnitelno-legkij-ves.svg",
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/img/advantages/sravnitelno-legkij-ves.png"
+    },
+    {
+      "title": "Безопасность, надежность, прочность",
+      "path": "assets/partitions/advantages/bezopasnost-nadezhnost-prochnost.svg",
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/img/advantages/bezopasnost-nadezhnost-prochnost.png"
+    },
+    {
+      "title": "Большой дизайнерский потенциал",
+      "path": "assets/partitions/advantages/bolshoj-dizajnerskij-potencial.svg",
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/img/advantages/bolshoj-dizajnerskij-potencial.png"
+    },
+    {
+      "title": "Функциональность",
+      "path": "assets/partitions/advantages/funkcionalnost.svg",
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/img/advantages/funkcionalnost.png"
+    }
+  ]
 }
