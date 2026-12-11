@@ -115,4 +115,7 @@ for child in HOME.body.children:
 for name in ['home.js','home-enhancements.js','partitions.js']:
  version=hashlib.sha256((ROOT/'assets'/name).read_bytes()).hexdigest()[:12];body.append(f'<script defer src="../assets/{name}?v={version}"></script>')
 (ROOT/'steklyannye-peregorodki/index.html').write_text('<!DOCTYPE html>\n<html lang="ru">'+str(head)+'<body class="bright-design partitions-page">\n'+'\n'.join(body)+'\n</body></html>\n')
+from site_layout import sync_page_layout
+sync_page_layout(ROOT / 'steklyannye-peregorodki/index.html')
+
 print('Built partition page: 26 product types, 10 partition projects, 21 reviews, 5 certificates, 33 clients.')

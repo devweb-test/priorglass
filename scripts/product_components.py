@@ -182,3 +182,5 @@ def write_page(slug, product, title, description, main, extra_styles=(), extra_s
         body.append('<script defer src="../assets/' + name + '?v=' + version + '"></script>')
     (ROOT / slug).mkdir(parents=True, exist_ok=True)
     (ROOT / slug / 'index.html').write_text('<!DOCTYPE html>\n<html lang="ru">' + str(head) + '<body class="bright-design partitions-page product-page ' + product + '-page">\n' + '\n'.join(body) + '\n</body></html>\n')
+    from site_layout import sync_page_layout
+    sync_page_layout(ROOT / slug / 'index.html')

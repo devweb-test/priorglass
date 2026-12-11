@@ -173,4 +173,7 @@ for name in ['home.js', 'home-enhancements.js', 'glazing.js']:
     version = hashlib.sha256((ROOT / 'assets' / name).read_bytes()).hexdigest()[:12]
     body.append('<script defer src="../assets/' + name + '?v=' + version + '"></script>')
 (ROOT / 'osteklenie-zdanij/index.html').write_text('<!DOCTYPE html>\n<html lang="ru">' + str(head) + '<body class="bright-design partitions-page glazing-page">\n' + '\n'.join(body) + '\n</body></html>\n')
+from site_layout import sync_page_layout
+sync_page_layout(ROOT / 'osteklenie-zdanij/index.html')
+
 print('Built glazing page: 10 types, 8 profile systems, 17 applications, 10 projects, shared documents, process, benefits, clients and source calculator options.')

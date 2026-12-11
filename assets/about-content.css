@@ -1,36 +1,39 @@
-/* Only the company content below the existing first screen is changed. */
-body.interior-page #main #page-7 .about-heading{font-size:48px;line-height:1.15;letter-spacing:-1.6px;margin:65px 0 36px}
-body.interior-page #main #page-7 .interior-about-projects{gap:24px;margin-bottom:0}
-body.interior-page #main #page-7 .about-sector{padding:32px;border-radius:24px;background:#eefaff;box-shadow:0 4px 15px #12627c03;transition:box-shadow .25s,transform .25s}
-body.interior-page #main #page-7 .about-sector:nth-child(4n+2),body.interior-page #main #page-7 .about-sector:nth-child(4n+3){background:#f0f7e7}
-body.interior-page #main #page-7 .about-sector:hover{transform:translateY(-3px);box-shadow:0 12px 25px #12627c10}
-body.interior-page #main #page-7 .about-sector-heading{display:flex;align-items:center;gap:22px;margin-bottom:23px}
-body.interior-page #main #page-7 .about-sector-icon{display:grid;place-items:center;flex-shrink:0;width:64px;height:64px;border-radius:17px;background:#fff;color:#0788a5}
-body.interior-page #main #page-7 .about-sector-icon .icon{width:35px;height:35px}
-body.interior-page #main #page-7 .about-sector .visual-h3,body.interior-page #main #page-7 .about-history-card .visual-h3{font-size:25px;line-height:1.4;margin:0;letter-spacing:-.6px}
-body.interior-page #main #page-7 .about-sector>p{font-size:17px;line-height:1.85;margin:0}
-body.interior-page #main #page-7 .interior-about-story{columns:auto;max-width:none;margin:0}
-body.interior-page #main #page-7 .about-production-intro{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
-body.interior-page #main #page-7 .about-production-intro>p{margin:0}
-body.interior-page #main #page-7 .about-production-photo img{width:100%;height:auto;max-height:550px;object-fit:cover;border-radius:25px}
-body.interior-page #main #page-7 .about-history-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:35px}
-body.interior-page #main #page-7 .about-history-card{padding:32px;border-radius:24px;background:#eefaff}
-body.interior-page #main #page-7 .about-history-card .visual-h3{margin-bottom:20px}
-body.interior-page #main #page-7 .about-history-card>p{margin:0}
-body.interior-page #main #page-7 .about-quality{padding:0 0 30px;max-width:1180px}
-body.interior-page #main #page-7 .about-quality>p{font-size:18px;line-height:1.9}
-body.interior-page #main #page-7 .about-more summary{display:inline-flex;align-items:center;gap:12px;list-style:none;cursor:pointer;font-size:16px;font-weight:700;line-height:1.6;color:#0788a5;margin-bottom:22px}
-body.interior-page #main #page-7 .about-more summary::-webkit-details-marker{display:none}
-body.interior-page #main #page-7 .about-more summary:hover{color:#79b34e}
-body.interior-page #main #page-7 .about-more summary>.icon{width:24px;height:24px}
-body.interior-page #main #page-7 .about-more[open] summary>.icon{transform:rotate(180deg)}
-body.interior-page #main #page-7 .about-more[open] summary>span{transform:none}
-body.interior-page #main #page-7 .about-more .more-open,body.interior-page #main #page-7 .about-more[open] .more-closed{display:none}
-body.interior-page #main #page-7 .about-more[open] .more-open{display:inline}
-body.interior-page #main #page-7 :is(.about-history-card,.about-production-intro,.about-more) a{color:#0788a5;text-decoration:underline;text-underline-offset:3px}
-@media(max-width:1200px){body.interior-page #main #page-7 .about-heading{font-size:40px}body.interior-page #main #page-7 .about-sector{padding:27px}body.interior-page #main #page-7 .about-sector .visual-h3{font-size:23px}body.interior-page #main #page-7 .about-production-intro{gap:30px}}
-@media(max-width:1000px){body.interior-page #main #page-7 .about-production-intro{grid-template-columns:1fr}body.interior-page #main #page-7 .about-production-photo img{max-height:480px}body.interior-page #main #page-7 .about-sector-heading{gap:17px}body.interior-page #main #page-7 .about-sector-icon{width:55px;height:55px}body.interior-page #main #page-7 .about-history-grid{grid-template-columns:1fr}}
-@media(max-width:760px){body.interior-page #main #page-7 .about-heading{font-size:36px;margin:45px 0 27px;letter-spacing:-1.2px}body.interior-page #main #page-7 .interior-about-projects{grid-template-columns:1fr;gap:20px}body.interior-page #main #page-7 .about-sector{padding:26px}body.interior-page #main #page-7 .about-sector>p{font-size:16px}body.interior-page #main #page-7 .about-history-card{padding:26px}body.interior-page #main #page-7 .about-quality>p{font-size:16px}body.interior-page #main #page-7 .about-production-intro>p,body.interior-page #main #page-7 .about-history-card>p{font-size:16px}}
-@media(max-width:460px){body.interior-page #main #page-7 .about-heading{font-size:32px;letter-spacing:-1.1px}body.interior-page #main #page-7 .about-sector .visual-h3{font-size:22px}body.interior-page #main #page-7 .about-sector-icon{width:50px;height:50px}body.interior-page #main #page-7 .about-sector-icon .icon{width:29px;height:29px}body.interior-page #main #page-7 .about-production-photo img{border-radius:20px}}
-@media(max-width:360px){body.interior-page #main #page-7 .about-heading{font-size:29px}body.interior-page #main #page-7 .about-sector{padding:23px}body.interior-page #main #page-7 .about-sector-heading{gap:14px}body.interior-page #main #page-7 .about-sector .visual-h3{font-size:19px}}
-@media(prefers-reduced-motion:reduce){body.interior-page #main #page-7 .about-sector{transition:none}}
+.about-page .interior-about-projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+/* Company content uses the standard-page typography; shared blocks keep site styles. */
+.about-page #main .about-content .about-heading{font-size:var(--standard-h2);line-height:1.15;letter-spacing:var(--standard-h2-spacing);margin:65px 0 36px}
+.about-page #main .about-content .interior-about-projects{gap:24px;margin-bottom:0}
+.about-page #main .about-content .about-sector{padding:32px;border-radius:24px;background:#eefaff;box-shadow:0 4px 15px #12627c03;transition:box-shadow .25s,transform .25s}
+.about-page #main .about-content .about-sector:nth-child(4n+2),.about-page #main .about-content .about-sector:nth-child(4n+3){background:#f0f7e7}
+.about-page #main .about-content .about-sector:hover{transform:translateY(-3px);box-shadow:0 12px 25px #12627c10}
+.about-page #main .about-content .about-sector-heading{display:flex;align-items:center;gap:22px;margin-bottom:23px}
+.about-page #main .about-content .about-sector-icon{display:grid;place-items:center;flex-shrink:0;width:64px;height:64px;border-radius:17px;background:#fff;color:#0788a5}
+.about-page #main .about-content .about-sector-icon .icon{width:35px;height:35px}
+.about-page #main .about-content .about-sector .visual-h3,.about-page #main .about-content .about-history-card .visual-h3{font-size:var(--standard-card-title);line-height:1.4;margin:0;letter-spacing:-.6px}
+.about-page #main .about-content .about-sector>p{font-size:17px;line-height:1.85;margin:0}
+.about-page #main .about-content .interior-about-story{columns:auto;max-width:none;margin:0}
+.about-page #main .about-content .about-production-intro{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.about-page #main .about-content .about-production-intro>p{margin:0}
+.about-page #main .about-content .about-production-photo img{width:100%;height:auto;max-height:550px;object-fit:cover;border-radius:25px}
+.about-page #main .about-content .about-history-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:35px}
+.about-page #main .about-content .about-history-card{padding:32px;border-radius:24px;background:#eefaff}
+.about-page #main .about-content .about-history-card .visual-h3{margin-bottom:20px}
+.about-page #main .about-content .about-history-card>p{margin:0}
+.about-page #main .about-content .about-quality{padding:0 0 30px;max-width:1180px}
+.about-page #main .about-content .about-quality>p{font-size:18px;line-height:1.9}
+.about-page #main .about-content .about-more summary{display:inline-flex;align-items:center;gap:12px;list-style:none;cursor:pointer;font-size:16px;font-weight:700;line-height:1.6;color:#0788a5;margin-bottom:22px}
+.about-page #main .about-content .about-more summary::-webkit-details-marker{display:none}
+.about-page #main .about-content .about-more summary:hover{color:#79b34e}
+.about-page #main .about-content .about-more summary>.icon{width:24px;height:24px}
+.about-page #main .about-content .about-more[open] summary>.icon{transform:rotate(180deg)}
+.about-page #main .about-content .about-more[open] summary>span{transform:none}
+.about-page #main .about-content .about-more .more-open,.about-page #main .about-content .about-more[open] .more-closed{display:none}
+.about-page #main .about-content .about-more[open] .more-open{display:inline}
+.about-page #main .about-content :is(.about-history-card,.about-production-intro,.about-more) a{color:#0788a5;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:1200px){.about-page #main .about-content .about-heading{font-size:var(--standard-h2)}.about-page #main .about-content .about-sector{padding:27px}.about-page #main .about-content .about-sector .visual-h3{font-size:var(--standard-card-title)}.about-page #main .about-content .about-production-intro{gap:30px}}
+@media(max-width:1000px){.about-page #main .about-content .about-production-intro{grid-template-columns:1fr}.about-page #main .about-content .about-production-photo img{max-height:480px}.about-page #main .about-content .about-sector-heading{gap:17px}.about-page #main .about-content .about-sector-icon{width:55px;height:55px}.about-page #main .about-content .about-history-grid{grid-template-columns:1fr}}
+@media(max-width:760px){.about-page #main .about-content .about-heading{font-size:var(--standard-h2);margin:45px 0 27px;letter-spacing:var(--standard-h2-spacing)}.about-page #main .about-content .interior-about-projects{grid-template-columns:1fr;gap:20px}.about-page #main .about-content .about-sector{padding:26px}.about-page #main .about-content .about-sector>p{font-size:16px}.about-page #main .about-content .about-history-card{padding:26px}.about-page #main .about-content .about-quality>p{font-size:16px}.about-page #main .about-content .about-production-intro>p,.about-page #main .about-content .about-history-card>p{font-size:16px}}
+@media(max-width:460px){.about-page #main .about-content .about-heading{font-size:var(--standard-h2);letter-spacing:var(--standard-h2-spacing)}.about-page #main .about-content .about-sector .visual-h3{font-size:var(--standard-card-title)}.about-page #main .about-content .about-sector-icon{width:50px;height:50px}.about-page #main .about-content .about-sector-icon .icon{width:29px;height:29px}.about-page #main .about-content .about-production-photo img{border-radius:20px}}
+@media(max-width:360px){.about-page #main .about-content .about-heading{font-size:var(--standard-h2)}.about-page #main .about-content .about-sector{padding:23px}.about-page #main .about-content .about-sector-heading{gap:14px}.about-page #main .about-content .about-sector .visual-h3{font-size:var(--standard-card-title)}}
+@media(prefers-reduced-motion:reduce){.about-page #main .about-content .about-sector{transition:none}}
+
+.about-page .about-more p+p{margin-top:22px}
