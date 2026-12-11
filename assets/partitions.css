@@ -33,6 +33,7 @@
 .partition-type-specs p{font-size:15px;line-height:1.6;color:var(--muted)}
 .partition-type-specs b{font-size:22px;display:block;color:var(--ink);font-weight:700;line-height:1.5;margin-top:4px}
 .partition-type .button{width:100%;margin-top:1px;min-height:51px;justify-content:center;font-size:16px}
+.partitions-page .partition-type .button,.partitions-page .partition-type .button:hover{color:#fff;justify-content:space-between}
 .partition-price-notes{margin-top:35px;padding:28px 32px;border-radius:20px;background:#fff}
 .partition-price-notes p{font-size:16px}
 .partition-editorial{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.65fr);gap:65px;align-items:start}

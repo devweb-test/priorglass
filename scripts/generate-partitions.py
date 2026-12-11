@@ -11,6 +11,7 @@ from bs4 import BeautifulSoup
 ROOT=Path(__file__).resolve().parents[1]
 DATA=json.loads((ROOT/'assets/partitions-content.json').read_text())
 HOME=BeautifulSoup((ROOT/'index.html').read_text(),'html.parser')
+CTA_ARROW=str(HOME.select_one('.hero-actions .button .icon'))
 PROJECTS=json.loads((ROOT/'assets/portfolio-projects.json').read_text())['projects']
 BY_SLUG={p['slug']:p for p in PROJECTS}
 def e(t):return escape(str(t),quote=True)
@@ -69,7 +70,7 @@ intro='''<section class="section container"><div class="partition-intro-grid">''
 price_paras=fragment(DATA['sections'][0]['html']).find_all('p',recursive=False)
 cards=[]
 for row in DATA['types']:
- im=row['photo'];cards.append(f'''<article class="partition-type"><a class="partition-type-photo" href="{e(row['href'])}"><img src="../{im['path']}" width="{im['width']}" height="{im['height']}" alt="{e(row['title'])}" loading="lazy" decoding="async"/></a><div class="partition-type-copy"><h3><a href="{e(row['href'])}">{e(row['title'])}</a></h3><div class="partition-type-specs"><div>{ico('price')}<p>{row['priceHtml']}</p></div><div>{ico('time')}<p>{e(row['deadline'])}</p></div></div><button class="button" type="button" data-inquiry="{e('Заказать: '+row['title'])}">Заказать</button></div></article>''')
+ im=row['photo'];cards.append(f'''<article class="partition-type"><a class="partition-type-photo" href="{e(row['href'])}"><img src="../{im['path']}" width="{im['width']}" height="{im['height']}" alt="{e(row['title'])}" loading="lazy" decoding="async"/></a><div class="partition-type-copy"><h3><a href="{e(row['href'])}">{e(row['title'])}</a></h3><div class="partition-type-specs"><div>{ico('price')}<p>{row['priceHtml']}</p></div><div>{ico('time')}<p>{e(row['deadline'])}</p></div></div><button class="button" type="button" data-inquiry="{e('Заказать: '+row['title'])}">Заказать{CTA_ARROW}</button></div></article>''')
 prices='<section class="section pale-section" id="partition-prices"><div class="container">'+section_head(DATA['sections'][0]['title'],'ВЫБЕРИТЕ СВОЁ РЕШЕНИЕ')+'<div class="partition-copy partition-price-intro">'+str(price_paras[0])+'</div><div class="partition-type-grid">'+''.join(cards)+'</div><div class="partition-copy partition-price-notes">'+''.join(str(p) for p in price_paras[1:])+'</div></div></section>'
 editorial=[]
 for i,row in enumerate(DATA['sections'][1:]):

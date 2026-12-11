@@ -81,6 +81,7 @@
     button.className = 'page-hero-action';
     button.dataset.inquiry = document.querySelector('h1').textContent.trim();
     button.textContent = 'Рассчитать стоимость';
+    button.insertAdjacentHTML('beforeend', '<svg aria-hidden="true" class="icon" fill="none" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg>');
     hero.appendChild(button);
   }
   const headings = [...document.querySelectorAll('#main h2')].filter(h => !h.closest('dialog'));
