@@ -1,0 +1,2 @@
+/* A request-only price is secondary information, distinct from numerical prices. */
+.units-page #units-catalog .partition-type-specs .price-on-request{font-size:16px;font-weight:400;line-height:1.6;color:var(--muted)}
