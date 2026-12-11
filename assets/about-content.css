@@ -24,6 +24,7 @@ body.interior-page #main #page-7 .about-more summary::-webkit-details-marker{dis
 body.interior-page #main #page-7 .about-more summary:hover{color:#79b34e}
 body.interior-page #main #page-7 .about-more summary>.icon{width:24px;height:24px}
 body.interior-page #main #page-7 .about-more[open] summary>.icon{transform:rotate(180deg)}
+body.interior-page #main #page-7 .about-more[open] summary>span{transform:none}
 body.interior-page #main #page-7 .about-more .more-open,body.interior-page #main #page-7 .about-more[open] .more-closed{display:none}
 body.interior-page #main #page-7 .about-more[open] .more-open{display:inline}
 body.interior-page #main #page-7 :is(.about-history-card,.about-production-intro,.about-more) a{color:#0788a5;text-decoration:underline;text-underline-offset:3px}
