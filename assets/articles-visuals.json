@@ -1,0 +1,38 @@
+[
+  {
+    "key": "articles-hero",
+    "prompt": "Use case: product-mockup. Asset type: highest native resolution landscape 3:2 hero photograph for an architectural glass knowledge library. A refined material-study still life of several real architectural glass samples on a pale cool blue-grey studio table: clear thin glass sheets with polished green edges, one subtle frosted panel, a small laminated glass edge sample and a slim aluminium window profile beside them. A softly blurred light-filled modern glazed interior in the background. Crisp micro-detail, physically believable transparency, elegant bright natural side lighting, restrained teal and silver palette. Samples occupy most of the photograph, simple calm composition. Premium photorealistic material photography. Full bleed; no book covers, text, letters, logos, UI, diagrams, watermark, collage or white borders.",
+    "path": "assets/articles/articles-hero-hd.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 374754,
+    "origin": "imagegen built-in"
+  },
+  {
+    "key": "topic-windows",
+    "prompt": "Use case: photorealistic-natural. Asset type: highest native resolution landscape 3:2 thematic image about insulated glazing and windows for an architectural glass article catalogue. A close professional architectural photograph of a premium modern panoramic window with a slim dark aluminium frame in a calm bright residential interior. Foreground reveals a partially opened casement and clean layered glass edge without an exploded diagram. Soft daylight, greenery and pale blue sky visible outside, crisp believable seals, reflections and metal details. Realistic glazing engineering, clean straight lines, neutral warm interior and teal-blue reflections. No people, text, logos, labels, icons, watermark, collage or white margins.",
+    "path": "assets/articles/topic-windows-hd.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 504270,
+    "origin": "imagegen built-in"
+  },
+  {
+    "key": "topic-mirrors",
+    "prompt": "Use case: photorealistic-natural. Asset type: highest native resolution landscape 3:2 thematic photograph about architectural mirrors and interior design. A refined contemporary interior with a large clean wall mirror and a slender rounded mirror next to a pale stone console. The mirrors reflect a coherent bright room with a large window and subtle plants. Precise physically plausible reflections, no repeated impossible rooms, soft natural daylight, crisp polished edges, warm ivory stone balanced with cool blue glass tones. Calm high-end architectural photography. No people, text, logos, watermark, UI, collage or white borders.",
+    "path": "assets/articles/topic-mirrors-hd.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 466348,
+    "origin": "imagegen built-in"
+  },
+  {
+    "key": "topic-structures",
+    "prompt": "Use case: photorealistic-natural. Asset type: highest native resolution landscape 3:2 thematic architectural photograph about glass railings and structural glass. A clean modern interior staircase of pale stone with an elegant transparent laminated glass balustrade, minimal stainless steel handrail and precisely placed metal base fixings. Realistically thick clear glass with polished green edges, straight safe geometry, soft natural daylight through a large glazed facade, subtle blue reflections. Crisp detail and premium photorealistic architecture photography. Full bleed single photograph; no people, text, logos, labels, watermark, collage or white margins.",
+    "path": "assets/articles/topic-structures-hd.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 562330,
+    "origin": "imagegen built-in"
+  }
+]

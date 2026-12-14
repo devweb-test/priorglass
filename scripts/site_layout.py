@@ -9,6 +9,7 @@ from bs4 import BeautifulSoup
 ROOT = Path(__file__).resolve().parents[1]
 STANDARD_SLUGS = {'o-nas', 'kontakty', 'nashi-obekty', 'presentations-en', 'presentation-turkish', 'presentation-deutch', 'presentation_china', 'o-nas/prays-list', 'stoimost-izdelij-bez-montazha', 'stoimost-izdelij-s-montazhom'}
 STANDARD_SLUGS.update({'dostavka', 'partneram', 'o-nas/proizvodstvo', 'o-nas/sertifikaty', 'o-nas/otzyvy-o-kompanii', 'o-nas/vakansii'})
+STANDARD_SLUGS.add('stat-i')
 
 
 def breadcrumbs(items, container=False):
