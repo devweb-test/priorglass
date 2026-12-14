@@ -12,6 +12,6 @@ questions = deepcopy(PARTITIONS.select_one('#questions'))
 questions.select_one('.partition-questions-copy p').string = 'Расскажите о вашем проекте. Ответим на вопросы о компании, производстве стекла, доставке и монтаже.'
 questions.select_one('textarea')['placeholder'] = 'Ваш вопрос о компании, производстве или проекте'
 questions.form['data-subject'] = 'Вопрос о компании «Приоргласс»'
-main = hero + '<section class="container about-content">' + data['bodyHtml'] + '</section>' + str(local(HOME.select_one('#benefits'))) + str(questions)
+main = hero + '<section class="container about-content">' + data['bodyHtml'] + '</section>' + str(local(HOME.select_one('#benefits'))) + str(local(HOME.select_one('.clients-section'))) + str(questions)
 write_page('o-nas', 'about', 'О компании «Приоргласс» — производство и монтаж стеклянных конструкций', 'О компании «Приоргласс»: собственное производство стекла, опыт с 2002 года, выполненные проекты и контроль качества.', main, extra_styles=('about-content.css',))
-print('Built About: all company content, 8 sectors, history, production and quality; shared hero, benefits, questions and footer.')
+print('Built About: all company content, 8 sectors, history, production and quality; shared hero, benefits, 33 client logos, questions and footer.')
