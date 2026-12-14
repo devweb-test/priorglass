@@ -12,6 +12,7 @@
 .glass-thickness-nav a:hover,.glass-thickness-nav a[aria-current=page]{background:#e8f4df;color:var(--ink);box-shadow:0 6px 16px #12627c0b}
 .glass-content-section{padding-block:65px}
 .glass-copy{display:flow-root}
+.glass-content-intro{margin-bottom:32px}
 .glass-copy>p{max-width:1180px}
 .glass-copy>p+p{margin-top:20px}
 .glass-copy>ul,.glass-copy>ol:not(.glass-production-steps){display:block;max-width:1180px;margin-block:25px}

@@ -11,6 +11,7 @@ pages = json.loads((ROOT / 'assets/glass-thickness-content.json').read_text())['
 visuals = json.loads((ROOT / 'assets/glass-thickness-visuals.json').read_text())
 seo = json.loads((ROOT / 'assets/source-seo.json').read_text())['pages']
 WEIGHT = '<svg class="icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="7" r="4"/><path d="M9 12h14l5 16H4Z"/></svg>'
+INTRO_IN_CONTENT = {8, 12, 15, 19}
 
 
 def photo_tag(photo, alt, eager=False):
@@ -24,8 +25,34 @@ def body_html(html, page):
     for table in body.select('table'):
         table['class'] = ['product-price-table']
         table['aria-label'] = 'Цены: ' + page['title']
-        for th in table.select('thead th'):
-            th['scope'] = 'col'
+        for old_head in table.select('thead'):
+            old_head.decompose()
+        first_row = table.find('tr')
+        if first_row and first_row.find('td') and first_row.find('td').get_text(' ', strip=True).lower().startswith('форма продажи'):
+            first_row.decompose()
+        table.insert(0, fragment('<thead><tr><th scope="col">Форма продажи материала</th><th scope="col">Цена за м.кв.</th></tr></thead>').thead)
+        for material in table.select('tr>td:first-of-type'):
+            label = material.get_text(' ', strip=True).lower()
+            if 'нарезк' in label:
+                normalized = 'В нарезку' + (', матовое стекло' if 'матов' in label else '')
+            elif 'закал' in label:
+                normalized = 'Закалённое стекло'
+            elif 'ящик' in label:
+                normalized = 'Ящиками'
+            elif 'лист' in label:
+                normalized = 'Листами'
+            else:
+                continue
+            material.clear()
+            material.string = normalized
+        for price in table.select('tr>td:nth-of-type(2)'):
+            text = price.get_text(' ', strip=True)
+            value = re.search(r'(?i)(от\s*)?(\d[\d\s]*)\s*(?:руб\.|р\.|₽)', text)
+            if value:
+                amount = int(re.sub(r'\s+', '', value[2]))
+                formatted = format(amount, ',').replace(',', '\u00a0')
+                price.clear()
+                price.string = ('от ' if value[1] else '') + formatted + ' руб.'
         for td in table.select('td'):
             if 'менеджер' in td.get_text().lower():
                 td['class'] = ['glass-price-request']
@@ -58,7 +85,9 @@ for page in pages:
     intro_text = re.sub(r'\s+', ' ', intro_node.get_text()).strip()
     if len(intro_text) > 320:
         lead = re.split(r'(?<=[.!?])\s+(?=[А-ЯЁA-Z])', intro_text)[0]
-        intro = '<p>' + e(lead) + '</p>' + more(page['leadHtml'], 'Подробнее о стекле')
+        intro = '<p>' + e(lead) + '</p>'
+        if n not in INTRO_IN_CONTENT:
+            intro += more(page['leadHtml'], 'Подробнее о стекле')
     else:
         intro = page['leadHtml']
     facts = '<ul class="glass-thickness-facts"><li>' + icon('size') + '<span><span class="glass-fact-value">' + str(n) + ' мм</span><small>Толщина стекла</small></span></li><li>' + WEIGHT + '<span><span class="glass-fact-value">' + e(page['weight']) + ' кг/м²</span><small>Вес стекла</small></span></li></ul>'
@@ -67,7 +96,14 @@ for page in pages:
     navigation = '<nav class="container glass-thickness-nav" aria-label="Толщина стекла"><span>Толщина стекла</span><div>' + ''.join('<a href="../' + e(Path(other['slug']).name) + '/index.html"' + (' aria-current="page"' if other['thickness'] == n else '') + '>' + str(other['thickness']) + ' мм</a>' for other in pages) + '</div></nav>'
     sections = []
     for i, group in enumerate(page['groups']):
-        sections.append('<section class="section glass-content-section' + (' pale-section' if i % 2 else '') + '"' + (' id="glass-content"' if i == 0 else '') + '><div class="container">' + (heading(group['heading']) if group['heading'] else '') + '<div class="partition-copy glass-copy">' + body_html(group['html'], page) + '</div></div></section>')
+        content = group['html']
+        introduction = ''
+        if i == 0 and n in INTRO_IN_CONTENT:
+            if group['heading']:
+                introduction = '<div class="partition-copy glass-copy glass-content-intro">' + body_html(page['leadHtml'], page) + '</div>'
+            else:
+                content = page['leadHtml'] + content
+        sections.append('<section class="section glass-content-section' + (' pale-section' if i % 2 else '') + '"' + (' id="glass-content"' if i == 0 else '') + '><div class="container">' + introduction + (heading(group['heading']) if group['heading'] else '') + '<div class="partition-copy glass-copy">' + body_html(content, page) + '</div></div></section>')
     if not page['contactStrips']:
         sections.append('<section class="container glass-discuss" aria-label="Обсудим ваш проект">' + contacts('Расчёт стоимости: ' + page['title']) + '</section>')
     why = str(local(HOME.select_one('#benefits'), '../../'))
