@@ -1,0 +1,43 @@
+/* Transparent glass uses the same hero, typography, contact strip and forms as units/triplex. */
+.clear-page .eyebrow{text-transform:uppercase}
+.clear-page .clear-use-grid{margin-top:30px}
+.clear-page .clear-processing{margin-top:32px}
+.clear-page .clear-processing .partition-more{margin-top:20px}
+.clear-page .clear-price-table th:first-child{width:24%}
+.clear-page .clear-price-table th:nth-child(2){width:21%}
+.clear-page .clear-price-table th:nth-child(3){width:12%}
+.clear-page .clear-price-table th:last-child{width:43%}
+.clear-page .clear-price-table td{padding:24px;vertical-align:middle}
+.clear-page .clear-name>a{font-size:21px;font-weight:600;line-height:1.45;text-decoration:none}
+.clear-page .clear-order{display:flex;align-items:center;justify-content:space-between;gap:15px;max-width:215px;min-height:48px;margin-top:20px;padding:12px 18px;font-size:15px;color:#fff}
+.clear-page .clear-order:hover{color:#fff}
+.clear-page .clear-sample{position:relative;display:block;overflow:hidden;border-radius:16px;background:#eefaff}
+.clear-page .clear-sample img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;transition:opacity .2s}
+.clear-page .clear-sample:hover img{opacity:.85}
+.clear-page .clear-thickness{position:absolute;bottom:10px;left:10px;padding:5px 10px;border-radius:8px;background:#ffffffd6;color:var(--ink);font-size:14px;font-weight:600}
+.clear-page .clear-weight{font-size:22px;font-weight:600}
+.clear-page .clear-price-table .clear-prices{font-size:16px;line-height:1.75;font-weight:400}
+.clear-page .clear-prices p{margin:0}
+.clear-page .clear-prices p+p{margin-top:7px}
+.clear-page .clear-price-request{color:var(--muted);font-size:15px}
+@media(max-width:1100px){.clear-page .clear-price-table td,.clear-page .clear-price-table th{padding:20px 16px}.clear-page .clear-name>a{font-size:18px}.clear-page .clear-price-table .clear-prices{font-size:15px}.clear-page .clear-thickness{bottom:7px;left:7px;padding:3px 7px;font-size:12px}}
+/* Preserve the real table semantics while arranging complete price rows as cards on narrow screens. */
+@media(max-width:800px){
+ .clear-page .clear-table-wrap{overflow:visible;border:0;border-radius:0}
+ .clear-page .clear-price-table{display:block}
+ .clear-page .clear-price-table thead{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .clear-page .clear-price-table tbody{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+ .clear-page .clear-price-table tr{display:grid;grid-template-columns:minmax(0,1fr) auto;align-content:start;gap:20px;padding:25px;border-radius:22px;background:#eefaff;box-shadow:0 4px 15px #12627c03;transition:box-shadow .25s}
+ .clear-page .clear-price-table tr:hover{box-shadow:0 12px 25px #12627c10}
+ .clear-page .clear-price-table td{display:block;padding:0;border:0;min-width:0}
+ .clear-page .clear-name{grid-column:1/-1}
+ .clear-page .clear-name>a{font-size:23px}
+ .clear-page .clear-order{max-width:none;width:100%}
+ .clear-page .clear-photo-cell{grid-column:1;align-self:center}
+ .clear-page .clear-weight{align-self:center;font-size:23px;text-align:right}
+ .clear-page [data-label]::before{content:attr(data-label);display:block;margin-bottom:8px;font-size:13px;font-weight:500;line-height:1.4;color:var(--muted)}
+ .clear-page .clear-prices{grid-column:1/-1}
+ .clear-page .clear-price-table .clear-prices{font-size:16px}
+}
+@media(max-width:600px){.clear-page .clear-price-table tbody{grid-template-columns:1fr;gap:20px}.clear-page .clear-price-table tr{padding:25px}.clear-page .clear-name>a{font-size:25px}.clear-page .clear-photo-cell{max-width:260px}}
+@media(prefers-reduced-motion:reduce){.clear-page .clear-price-table tr,.clear-page .clear-sample img{transition:none}}

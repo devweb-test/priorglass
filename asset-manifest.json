@@ -21,7 +21,8 @@
     "https://priorglass.ru/o-nas/sertifikaty/": "o-nas/sertifikaty/index.html",
     "https://priorglass.ru/o-nas/otzyvy-o-kompanii/": "o-nas/otzyvy-o-kompanii/index.html",
     "https://priorglass.ru/o-nas/vakansii/": "o-nas/vakansii/index.html",
-    "https://priorglass.ru/stat-i/": "stat-i/index.html"
+    "https://priorglass.ru/stat-i/": "stat-i/index.html",
+    "https://priorglass.ru/prozrachnoe-steklo/": "prozrachnoe-steklo/index.html"
   },
   "assets": {
     "https://priorglass.ru/wp-content/themes/priorglass/favicon.ico": "assets/favicon-4661da6deeb2.ico",
@@ -711,7 +712,18 @@
     "https://priorglass.ru/wp-content/uploads/bezramniifasad.jpg": "assets/articles/2c2c5cf9653669a7.webp",
     "https://priorglass.ru/wp-content/uploads/mollirovannoe_glass.jpg": "assets/articles/809d46443fd32c24.webp",
     "https://priorglass.ru/wp-content/uploads/Article_Svetoprozrachnye_fasady_3.jpg": "assets/articles/80af0c521dfea2ee.webp",
-    "https://priorglass.ru/wp-content/uploads/priorglass.ru_06_Strukturnoe-osteklenie.jpg": "assets/articles/36ab58e00fc58f34.webp"
+    "https://priorglass.ru/wp-content/uploads/priorglass.ru_06_Strukturnoe-osteklenie.jpg": "assets/articles/36ab58e00fc58f34.webp",
+    "https://priorglass.ru/wp-content/uploads/Prozrachnoe-steklo-1.jpg": "assets/clear/clear-glass-hero-hd.webp",
+    "https://priorglass.ru/wp-content/uploads/2015/05/2_mm_steklo.jpg": "assets/clear/clear-glass-sample-hd.webp",
+    "https://priorglass.ru/wp-content/uploads/2015/05/3_mm_steklo.jpg": "assets/clear/clear-glass-sample-hd.webp",
+    "https://priorglass.ru/wp-content/uploads/2015/05/4_mm_steklo.jpg": "assets/clear/clear-glass-sample-hd.webp",
+    "https://priorglass.ru/wp-content/uploads/2015/05/5_mm_steklo.jpg": "assets/clear/clear-glass-sample-hd.webp",
+    "https://priorglass.ru/wp-content/uploads/2015/05/6_mm_steklo.jpg": "assets/clear/clear-glass-sample-hd.webp",
+    "https://priorglass.ru/wp-content/uploads/2015/05/8_mm_steklo.jpg": "assets/clear/clear-glass-sample-hd.webp",
+    "https://priorglass.ru/wp-content/uploads/2015/05/10_mm_steklo.jpg": "assets/clear/clear-glass-sample-hd.webp",
+    "https://priorglass.ru/wp-content/uploads/2015/05/12_mm_steklo.jpg": "assets/clear/clear-glass-sample-hd.webp",
+    "https://priorglass.ru/wp-content/uploads/2015/05/15_mm_steklo.jpg": "assets/clear/clear-glass-sample-hd.webp",
+    "https://priorglass.ru/wp-content/uploads/2015/05/19_mm_steklo.jpg": "assets/clear/clear-glass-sample-hd.webp"
   },
   "failed": {
     "https://priorglass.ru/wp-content/themes/priorglass/images/arrow-right-double.png": "404 Client Error: Not Found for url: https://priorglass.ru/wp-content/themes/priorglass/images/arrow-right-double.png",
