@@ -66,10 +66,15 @@ def sync_page_layout(path):
         classes = body[1].split()
         if 'standard-page' not in classes:
             text = text[:body.start(1)] + ' '.join(classes + ['standard-page']) + text[body.end(1):]
-    text = re.sub(r'<link\b(?=[^>]*href=["\'][^"\']*assets/site-layout\.css(?:\?[^"\']*)?["\'])[^>]*>\s*', '', text)
-    version = hashlib.sha256((ROOT / 'assets/site-layout.css').read_bytes()).hexdigest()[:12]
-    href = os.path.relpath(ROOT / 'assets/site-layout.css', path.parent).replace(os.sep, '/')
-    text = text.replace('</head>', '<link rel="stylesheet" href="' + href + '?v=' + version + '"/></head>', 1)
+    text = re.sub(r'<link\b(?=[^>]*href=["\'][^"\']*assets/(?:site-layout|content-lists)\.css(?:\?[^"\']*)?["\'])[^>]*>\s*', '', text)
+    styles = ['site-layout.css']
+    text_list_selector = ','.join(context + ' ' + tag + suffix for context in ['.company-rich', '.partition-copy', '.long-copy'] for tag in ['ul', 'ol'] for suffix in [':not([class])', '[class=""]'])
+    if soup.select_one(text_list_selector):
+        styles.append('content-lists.css')
+    for name in styles:
+        version = hashlib.sha256((ROOT / 'assets' / name).read_bytes()).hexdigest()[:12]
+        href = os.path.relpath(ROOT / 'assets' / name, path.parent).replace(os.sep, '/')
+        text = text.replace('</head>', '<link rel="stylesheet" href="' + href + '?v=' + version + '"/></head>', 1)
     if text != path.read_text():
         path.write_text(text)
         return True
