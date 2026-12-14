@@ -1,0 +1,40 @@
+/* Thickness pages share the canonical standard hero, footer, price table and enquiry controls. */
+.glass-thickness-page .standard-hero-intro .partition-more{margin-top:16px}
+.glass-thickness-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;list-style:none;padding:0;margin:25px 0 0}
+.glass-thickness-facts li{display:flex;align-items:center;gap:13px;min-width:0}
+.glass-thickness-facts .icon{width:29px;height:29px;flex-shrink:0;color:var(--teal)}
+.glass-fact-value{display:block;color:var(--ink);font-size:20px;line-height:1.5;font-weight:600}
+.glass-thickness-facts small{display:block;color:var(--muted);font-size:12px;line-height:1.6}
+.glass-thickness-nav{display:flex;align-items:center;gap:28px;padding-block:0 10px}
+.glass-thickness-nav>span{font-size:16px;font-weight:600;color:var(--ink);flex-shrink:0}
+.glass-thickness-nav>div{display:flex;flex-wrap:wrap;gap:10px}
+.glass-thickness-nav a{display:inline-flex;justify-content:center;align-items:center;padding:11px 16px;min-width:62px;border:0;border-radius:11px;background:#eefaff;color:var(--teal);font-size:15px;line-height:1.5;transition:background .2s,color .2s,box-shadow .2s}
+.glass-thickness-nav a:hover,.glass-thickness-nav a[aria-current=page]{background:#e8f4df;color:var(--ink);box-shadow:0 6px 16px #12627c0b}
+.glass-content-section{padding-block:65px}
+.glass-copy{display:flow-root}
+.glass-copy>p{max-width:1180px}
+.glass-copy>p+p{margin-top:20px}
+.glass-copy>ul,.glass-copy>ol:not(.glass-production-steps){display:block;max-width:1180px;margin-block:25px}
+.glass-copy>ul{padding:0;list-style:none}
+.glass-copy>ul li{padding-left:26px;margin-block:12px}
+.glass-copy>ol:not(.glass-production-steps){padding-left:24px;list-style:decimal}
+.glass-copy>ol:not(.glass-production-steps) li{padding-left:6px;margin-block:12px}
+.glass-copy>ol:not(.glass-production-steps) li::before,.glass-production-steps>li::before{content:none}
+.glass-copy>ol:not(.glass-production-steps) li::marker{color:var(--teal);font-weight:600}
+.glass-copy .product-contact-actions{max-width:none}
+.glass-copy .product-contact-actions a{text-decoration:none}
+.glass-copy .glass-detail-photo{display:block;max-width:760px;margin:32px auto;border-radius:24px;background:#eefaff;overflow:hidden}
+.glass-detail-photo img{display:block;width:100%;height:auto;transition:opacity .2s}
+.glass-detail-photo:hover img{opacity:.9}
+.glass-production-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;list-style:none;margin:30px 0;padding:0}
+.glass-production-steps>li{min-width:0;padding:28px;background:#fff;border-radius:22px;box-shadow:0 4px 15px #12627c03;transition:box-shadow .25s,transform .25s}
+.glass-production-steps>li:hover{box-shadow:0 12px 25px #12627c10;transform:translateY(-3px)}
+.glass-content-section:not(.pale-section) .glass-production-steps>li{background:#eefaff}
+.glass-step-copy{margin-top:22px;font-size:17px;line-height:1.85}
+.glass-thickness-page .product-price-table .glass-price-request{color:var(--muted);font-size:16px;font-weight:400}
+.glass-discuss{padding-bottom:30px}
+@media(max-width:1100px){.glass-fact-value{font-size:18px}.glass-thickness-facts{gap:16px}.glass-thickness-facts li{gap:10px}.glass-thickness-nav{align-items:flex-start;flex-direction:column;gap:15px}}
+@media(max-width:760px){.glass-content-section{padding-block:48px}.glass-thickness-facts{margin-top:22px}.glass-fact-value{font-size:18px}.glass-production-steps{gap:18px}.glass-production-steps>li{padding:24px}.glass-step-copy{font-size:16px}.glass-thickness-nav a{font-size:14px;padding:10px 14px;min-width:58px}.glass-copy .glass-detail-photo{border-radius:20px}.glass-thickness-nav{padding-bottom:0}}
+@media(max-width:540px){.glass-production-steps{grid-template-columns:1fr}.glass-thickness-facts .icon{width:25px;height:25px}.glass-thickness-facts{gap:12px}.glass-fact-value{font-size:17px}.glass-copy>ol:not(.glass-production-steps){padding-left:20px}.glass-thickness-nav>div{gap:8px}.glass-thickness-nav a{padding:9px 13px}.glass-copy>p+p{margin-top:18px}}
+@media(max-width:360px){.glass-thickness-facts li{gap:8px}.glass-thickness-facts .icon{width:22px;height:22px}.glass-fact-value{font-size:15px}.glass-thickness-facts small{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.glass-thickness-nav a,.glass-detail-photo img,.glass-production-steps>li{transition:none}}

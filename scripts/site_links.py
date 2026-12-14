@@ -6,6 +6,7 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 COMPANY_SLUGS = ('dostavka', 'partneram', 'o-nas/proizvodstvo', 'o-nas/sertifikaty', 'o-nas/otzyvy-o-kompanii', 'o-nas/vakansii', 'stat-i', 'prozrachnoe-steklo')
+GLASS_THICKNESS_SLUGS = tuple('prozrachnoe-steklo/' + slug for slug in ('steklo-2-mm', 'steklo-3-mm', 'steklo-4mm', 'steklo-5mm', 'steklo-6mm', 'steklo-8mm', 'steklo-10mm', 'steklo-12-mm', 'steklo-15-mm', 'steklo-19-mm'))
 FOOTER_ANCHORS = {'factory': 'o-nas/proizvodstvo', 'certificates': 'o-nas/sertifikaty', 'reviews': 'o-nas/otzyvy-o-kompanii', 'articles': 'stat-i'}
 
 
@@ -17,7 +18,7 @@ def company_links(html, path):
         href = os.path.relpath(ROOT / 'stoimost-izdelij-s-montazhom/index.html', path.parent).replace(os.sep, '/')
         header = html[header_start:header_end].replace('href="https://priorglass.ru/fasadnoe-osteklenie-zdanij/">Фасадное остекление зданий</a>', 'href="' + href + '">Стоимость изделий с монтажом</a>')
         html = html[:header_start] + header + html[header_end:]
-    for slug in COMPANY_SLUGS:
+    for slug in COMPANY_SLUGS + GLASS_THICKNESS_SLUGS:
         href = os.path.relpath(ROOT / slug / 'index.html', path.parent).replace(os.sep, '/')
         pattern = r'(?P<prefix>\bhref=["\'])(?:https?://(?:www\.)?priorglass\.ru)?/' + re.escape(slug) + r'/(?:index\.html)?(?=[#?"\'])'
         html = re.sub(pattern, lambda m: m['prefix'] + href, html)

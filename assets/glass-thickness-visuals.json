@@ -1,0 +1,49 @@
+{
+  "thin-glass": {
+    "key": "thin-glass",
+    "prompt": "Use case: product-mockup. Asset type: high quality hero photograph for thin clear flat glass product pages. Primary request: premium photorealistic material photography of four thin clear monolithic float glass rectangular sheets arranged in a precise gently fanned stack on a clean pale icy blue matte surface. Close three-quarter view with all sheet corners clearly in frame, very fine subtle natural green edges, completely transparent faces, physically realistic soft reflections. Bright diffused studio daylight, calm architectural catalog style, exceptionally crisp focus, no dirty glass, no flat white empty bands. Landscape 3:2, maximum native detail. This is a generic material illustration, with no implied thickness measurement. No words, numbers, rulers, dimensional arrows, logos, watermark, people, frames, lamination or double glazing.",
+    "source": "/home/v_chernyshov/.codex/generated_images/01a1c08e-1df7-7811-b203-237cd91772ad/exec-5c4e2329-33cc-4442-8d15-07f05a47dac0.png",
+    "path": "assets/glass-thickness/thin-glass-hd.webp",
+    "width": 1536,
+    "height": 1024
+  },
+  "glass-edges": {
+    "key": "glass-edges",
+    "prompt": "Use case: product-mockup. Asset type: hero product photograph for clear monolithic float glass sheets. Primary request: premium photorealistic close-up of five clear rectangular flat glass plates, gently offset in a clean geometric stack, showing straight polished natural green edges and clear transparent broad faces. Glass sheets substantial but not huge blocks. Three-quarter architectural materials photography on a pale icy blue studio surface, soft directional daylight, immaculate clear glass, elegantly restrained reflections and soft shadows. All corners in frame with comfortable margins, landscape 3:2, maximum native detail. A generic product material illustration without any exact thickness scale. No text, numbers, logos, watermark, rulers, frame, foil, multi-layer lamination or double glazing.",
+    "source": "/home/v_chernyshov/.codex/generated_images/01a1c08e-1df7-7811-b203-237cd91772ad/exec-b4a01e4c-56eb-4aaa-a2a7-7c9e9e64ec70.png",
+    "initialGeneratedSource": "/home/v_chernyshov/.codex/generated_images/01a1c08e-1df7-7811-b203-237cd91772ad/exec-2458e434-54b7-48c0-bf70-89d4d833f280.png",
+    "editPrompt": "Edit this material product photograph. Keep the same five clear monolithic glass sheets, pale blue studio palette, camera angle, lighting and polished natural green edges. Correct only the physical arrangement: lower all sheets into a realistic compact stack resting on the surface, each sheet touching and supported by the sheet underneath it. Preserve a small lateral offset between sheets to reveal their edges. Remove every large air gap and all levitation; there must be no floating sheets. Keep glass transparent, straight and optically realistic. No text, numbers, scale, logos or watermark. Maximum native photographic detail.",
+    "method": "built-in edit",
+    "path": "assets/glass-thickness/glass-edges-hd.webp",
+    "width": 1536,
+    "height": 1024
+  },
+  "aquarium-glass": {
+    "key": "aquarium-glass",
+    "prompt": "Use case: photorealistic-natural. Asset type: wide thematic image for aquarium glass product pages. Primary request: bright premium interior photograph of a large rectangular freshwater aquarium with impeccably transparent flat glass walls and clean visible polished greenish edges, a few natural small fish, aquatic plants and smooth rocks in crystal clear water. View from outside at three-quarter angle clearly shows the front pane and the side pane, refined light architectural interior softly out of focus, daylight and realistic soft aquarium lighting. Sophisticated blue-green palette, no dominant artificial cyan cast, exceptionally sharp optical detail, elegant calm atmosphere. Landscape 3:2, maximum native quality. Illustrative image, no claim of a particular constructed installation or glass engineering specification. No curved acrylic tunnel, sharks, text, brands, logos, people or watermarks.",
+    "source": "/home/v_chernyshov/.codex/generated_images/01a1c08e-1df7-7811-b203-237cd91772ad/exec-04ee812a-eb2b-454f-a7b7-7c3ceb22f20e.png",
+    "path": "assets/glass-thickness/aquarium-glass-hd.webp",
+    "width": 1536,
+    "height": 1024
+  },
+  "tempered-fragments": {
+    "key": "tempered-fragments",
+    "prompt": "Use case: product-mockup. Asset type: high resolution illustrative photo of the safety fracture pattern of tempered glass. Primary request: physically plausible macro material photography of a fractured clear tempered glass sample lying safely on a pale icy blue surface. A cropped rectangular sample has a dense mosaic of small blunt roughly cubical fragments, still loosely arranged in the original pane, with a few small granules alongside it; show realistic greenish glass edges, soft refracted daylight and crisp microtexture. No long sharp dagger-like shards, no injury, no hands. Bright clean architectural material catalog presentation, landscape 3:2, maximum native detail. A generic illustration with no implied thickness or test certification. No written labels, numbers, logos or watermark.",
+    "source": "/home/v_chernyshov/.codex/generated_images/01a1c08e-1df7-7811-b203-237cd91772ad/exec-40c97281-f3b3-4894-80ab-52e63aec62a2.png",
+    "path": "assets/glass-thickness/tempered-fragments-hd.webp",
+    "width": 1536,
+    "height": 1024
+  },
+  "curved-glass": {
+    "path": "assets/prices/curved-glass-hd.webp",
+    "width": 1536,
+    "height": 1024,
+    "method": "Reuse existing high-resolution product illustration"
+  },
+  "clear-glass": {
+    "path": "assets/clear/clear-glass-hero-hd.webp",
+    "width": 1536,
+    "height": 1024,
+    "method": "Reuse existing high-resolution product illustration"
+  }
+}
