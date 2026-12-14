@@ -1,0 +1,50 @@
+/* Wholesale glass shares the standard hero, typography, contact strip and forms. */
+.glass-wholesale-page .eyebrow{text-transform:uppercase}
+.wholesale-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;list-style:none;padding:0;margin:25px 0 0}
+.wholesale-facts li{display:flex;align-items:center;gap:12px;min-width:0}
+.wholesale-facts .icon{width:28px;height:28px;flex-shrink:0;color:var(--teal)}
+.wholesale-facts li>span{font-size:17px;font-weight:600;line-height:1.5;color:var(--ink)}
+.wholesale-facts small{display:block;color:var(--muted);font-size:12px;font-weight:400;line-height:1.6}
+.wholesale-price-note{color:var(--muted);font-size:14px;line-height:1.7;margin-block:16px 25px}
+.wholesale-catalog-nav{display:flex;align-items:center;gap:24px;padding:24px 28px;background:#eefaff;border-radius:20px;margin-top:30px}
+.wholesale-catalog-nav label{font-size:17px;font-weight:600;flex-shrink:0}
+.wholesale-catalog-nav select{font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid #d6e8ef;border-radius:13px;min-height:54px;padding:14px 42px 14px 18px;max-width:760px;flex:1;min-width:0}
+.wholesale-catalog-nav select:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.glass-wholesale-page .wholesale-table{font-size:16px}
+.glass-wholesale-page .wholesale-table th,.glass-wholesale-page .wholesale-table td{padding:18px 22px;overflow-wrap:anywhere}
+.glass-wholesale-page .wholesale-table thead th:first-child{width:34%}
+.glass-wholesale-page .wholesale-table thead th:nth-child(2){width:11%}
+.glass-wholesale-page .wholesale-table thead th:nth-child(3){width:29%}
+.glass-wholesale-page .wholesale-table thead th:nth-child(4),.glass-wholesale-page .wholesale-table thead th:nth-child(5){width:13%}
+.glass-wholesale-page .wholesale-table .wholesale-material td:nth-child(4),.glass-wholesale-page .wholesale-table .wholesale-material td:nth-child(5){font-weight:600;font-variant-numeric:tabular-nums}
+.glass-wholesale-page .wholesale-table .wholesale-group{scroll-margin-top:210px}
+.glass-wholesale-page .wholesale-table .wholesale-group>*{background:#dff3fa;font-weight:600;color:var(--ink)}
+.glass-wholesale-page .wholesale-table .wholesale-group>th{font-size:18px}
+.glass-wholesale-page .wholesale-table .wholesale-group>td{font-size:14px}
+.wholesale-reasons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding:0;margin-top:32px;list-style:none}
+.wholesale-reasons>li{min-width:0;padding:29px;border:0;border-radius:22px;background:#fff;box-shadow:0 4px 15px #12627c03;transition:box-shadow .25s,transform .25s}
+.wholesale-reasons>li:hover{box-shadow:0 12px 25px #12627c10;transform:translateY(-3px)}
+.wholesale-reasons p{font-size:17px;line-height:1.85;margin-top:23px}
+@media(max-width:1100px){.wholesale-facts{gap:16px}.wholesale-facts li>span{font-size:15px}.glass-wholesale-page .wholesale-table th,.glass-wholesale-page .wholesale-table td{padding:17px 15px}.glass-wholesale-page .wholesale-table{font-size:15px}.wholesale-reasons{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Mobile price rows keep every field while using the site's card presentation. */
+@media(max-width:800px){
+ .wholesale-table-wrap{overflow:visible;border:0;border-radius:0}
+ .wholesale-table,.wholesale-table tbody{display:block}
+ .wholesale-table thead{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .wholesale-table tbody{display:grid;grid-template-columns:1fr;gap:16px}
+ .glass-wholesale-page .wholesale-table tr.wholesale-material{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 24px;padding:26px;border-radius:22px;background:#eefaff;box-shadow:0 4px 15px #12627c03}
+ .glass-wholesale-page .wholesale-table .wholesale-material td{display:block;padding:0;border:0;font-size:17px;min-width:0}
+ .glass-wholesale-page .wholesale-table .wholesale-material td:first-child{grid-column:1/-1;font-size:22px;font-weight:600;line-height:1.45}
+ .glass-wholesale-page .wholesale-table .wholesale-material td:not(:first-child)::before{content:attr(data-label);display:block;margin-bottom:8px;font-size:12px;font-weight:500;line-height:1.5;color:var(--muted)}
+ .glass-wholesale-page .wholesale-table .wholesale-material td:nth-child(4),.glass-wholesale-page .wholesale-table .wholesale-material td:nth-child(5){font-size:21px}
+ .glass-wholesale-page .wholesale-table tr.wholesale-group{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:20px;padding:25px;border-radius:20px;background:#dff3fa;scroll-margin-top:120px}
+ .glass-wholesale-page .wholesale-table .wholesale-group>*{padding:0;border:0;min-width:0;background:transparent}
+ .glass-wholesale-page .wholesale-table .wholesale-group>th{flex-basis:100%;font-size:21px;line-height:1.45}
+ .glass-wholesale-page .wholesale-table .wholesale-group>td{font-size:13px;font-weight:500}
+ .glass-wholesale-page .wholesale-table .wholesale-group>td:empty{display:none}
+ .wholesale-catalog-nav{align-items:flex-start;flex-direction:column;gap:12px;padding:23px}
+ .wholesale-catalog-nav select{width:100%;flex:auto;font-size:15px}
+}
+@media(max-width:540px){.wholesale-reasons{grid-template-columns:1fr;gap:18px}.wholesale-reasons>li{padding:26px}.wholesale-reasons p{font-size:16px}.wholesale-facts{gap:14px}.wholesale-facts .icon{width:25px;height:25px}.wholesale-facts li{gap:9px}.wholesale-facts li>span{font-size:15px}}
+@media(max-width:360px){.wholesale-facts li>span{font-size:13px}.wholesale-facts small{font-size:11px}.glass-wholesale-page .wholesale-table tr.wholesale-material{padding:23px 20px;gap:20px 16px}.glass-wholesale-page .wholesale-table .wholesale-material td:first-child{font-size:20px}.wholesale-catalog-nav{padding:21px 19px}}
+@media(prefers-reduced-motion:reduce){.wholesale-reasons>li{transition:none}}

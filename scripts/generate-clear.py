@@ -14,7 +14,8 @@ facts = '<ul class="clear-hero-facts">' + ''.join('<li>' + icon(key) + '<span><s
 photo = visuals['hero']
 visual = '<img src="../' + e(photo['path']) + '" width="' + str(photo['width']) + '" height="' + str(photo['height']) + '" alt="Прозрачное листовое стекло марки М1" loading="eager" fetchpriority="high" decoding="async"/>'
 actions = '<button class="button" type="button" data-inquiry="Расчёт стоимости: Прозрачное стекло">Рассчитать стоимость' + ARROW + '</button><a class="portfolio-intro-link" href="#clear-prices">Толщины и цены</a>'
-start = standard_hero(data['title'], '<p>' + e(lead) + '</p>' + more(data['introHtml'], 'Подробнее о материале') + facts, visual, eyebrow='Стекло от производителя', actions_html=actions)
+start = standard_hero(data['title'], '<p>' + e(lead) + '</p>' + facts, visual, eyebrow='Стекло от производителя', actions_html=actions)
+material = '<section class="section container clear-material" id="clear-material"><div class="partition-copy">' + data['introHtml'] + '</div></section>'
 
 usage = data['usage']
 features = '<ul class="product-feature-grid clear-use-grid">' + ''.join('<li class="product-feature"><span class="partition-icon">' + icon(key) + '</span><div class="visual-h3">' + e(title) + '</div><p>' + e(text) + '</p></li>' for key, title, text in zip(['frame', 'home', 'facade'], ['4–6 мм', '8–12 мм', '15 и 19 мм'], usage['items'])) + '</ul>'
@@ -36,5 +37,5 @@ questions = deepcopy(PARTITIONS.select_one('#questions'))
 questions.select_one('.partition-questions-copy p').string = 'Поможем выбрать толщину прозрачного стекла, обсудим размеры, обработку и доставку.'
 questions.select_one('textarea')['placeholder'] = 'Ваш вопрос о прозрачном стекле, толщине, размерах или обработке'
 questions.form['data-subject'] = 'Вопрос о прозрачном стекле'
-write_page('prozrachnoe-steklo', 'clear', 'Прозрачное стекло на заказ в Москве: толщины и цены — Приоргласс', 'Прозрачное листовое стекло М1 толщиной 2–19 мм. Цены на нарезку, листы и ящики, вес по толщине, обработка и заказ у производителя.', str(start) + use + cost + why + str(questions), extra_styles=('clear.css',))
+write_page('prozrachnoe-steklo', 'clear', 'Прозрачное стекло на заказ в Москве: толщины и цены — Приоргласс', 'Прозрачное листовое стекло М1 толщиной 2–19 мм. Цены на нарезку, листы и ящики, вес по толщине, обработка и заказ у производителя.', str(start) + material + use + cost + why + str(questions), extra_styles=('clear.css',))
 print('Built transparent glass: full source copy, 10 thicknesses, 22 price lines, common hero, Why Us and Questions.')

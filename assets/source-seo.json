@@ -4454,6 +4454,34 @@
         }
       ],
       "sourceSha256": "0b01a999ede46181ee6c98f9798f49d9b04a403c0ef66774705a263da6a489e0"
+    },
+    "prozrachnoe-steklo/steklo-optom/index.html": {
+      "source": "https://priorglass.ru/prozrachnoe-steklo/steklo-optom/",
+      "resolvedSource": "https://priorglass.ru/prozrachnoe-steklo/steklo-optom/",
+      "title": "Стекло оптом - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Стекло оптом"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/prozrachnoe-steklo/steklo-optom/"
+        },
+        {
+          "name": "description",
+          "content": "Хотите недорого приобрести стекло оптом в Москве? Обращайтесь. В нашей компетенции — изготовление обычного материала толщиной до 19 мм. Вы можете приобрести"
+        }
+      ],
+      "sourceSha256": "261ec8ddabf5603d80765a5286f6faaa16ad85e84a97859af4fd71dac8a50217"
     }
   }
 }
