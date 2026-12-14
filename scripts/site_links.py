@@ -30,7 +30,7 @@ def company_links(html, path):
             href = os.path.relpath(ROOT / 'steklo/index.html', path.parent).replace(os.sep, '/')
             return match['prefix'] + match['quote'] + href + match['quote'] + match['suffix']
         return match[0]
-    html = re.sub(r'(?P<prefix><a\b[^>]*\bhref=)(?P<quote>["\x27])(?P<url>[^"\x27]+)(?P=quote)(?P<suffix>[^>]*>\s*Стекло\s*</a>)', glass_category, html)
+    html = re.sub(r'(?P<prefix><a\b[^>]*\bhref=)(?P<quote>["\x27])(?P<url>[^"\x27]+)(?P=quote)(?P<suffix>[^>]*>\s*Стекло\s*(?:<svg\b[^>]*>[\s\S]*?</svg>\s*)?</a>)', glass_category, html)
     footer = html.find('<footer')
     if footer >= 0:
         # Preserve the surrounding markup and quote style without reserializing pages.
