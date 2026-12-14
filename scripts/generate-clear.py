@@ -2,22 +2,19 @@
 """Import transparent glass content using the glass-unit/triplex presentation."""
 from copy import deepcopy
 import json
-from product_components import ARROW, HOME, PARTITIONS, ROOT, contacts, e, fragment, heading, hero, icon, image, local, more, write_page
+from product_components import ARROW, HOME, PARTITIONS, ROOT, contacts, e, fragment, heading, icon, image, local, more, write_page
+from site_layout import standard_hero
 
 data = json.loads((ROOT / 'assets/clear-content.json').read_text())
 visuals = json.loads((ROOT / 'assets/clear-visuals.json').read_text())
 intro = fragment(data['introHtml']).get_text(' ', strip=True)
-lead, _, _ = intro.partition('Мы с радостью')
-extra = fragment(data['introHtml'])
-# Keep the original linked introductory paragraph in the expandable copy.
-start = fragment(hero(data['title'], 'Прозрачное<br/><span>стекло</span>', lead.strip(), str(extra), visuals['hero'], 'clear', 'clear-prices'))
-start.select_one('.hero-options').clear()
-for key, label, small in [('size', '2–19 мм', 'толщина прозрачного стекла'), ('frame', '3210 × 6000 мм', 'максимальный формат листа')]:
-    start.select_one('.hero-options').append(fragment('<button type="button" data-inquiry="' + e('Прозрачное стекло: ' + label) + '">' + icon(key) + '<span>' + label + '<small>' + small + '</small></span></button>'))
-start.select_one('.hero-aside .aside-icon').clear()
-start.select_one('.hero-aside .aside-icon').append(fragment(icon('frame')))
-start.select_one('.hero-aside p').string = 'Подберём толщину, размеры и обработку прозрачного стекла марки М1. Рассчитаем поставку листами или в нарезку.'
-start.select_one('.hero-aside>a').string = 'Посмотреть толщины и цены'
+lead = intro.partition('Мы с радостью')[0].strip()
+# Use the canonical About/Contacts first screen, retaining the linked source copy.
+facts = '<ul class="clear-hero-facts">' + ''.join('<li>' + icon(key) + '<span><strong>' + e(label) + '</strong><small>' + e(small) + '</small></span></li>' for key, label, small in [('size', '2–19 мм', 'толщина стекла'), ('frame', '3210 × 6000 мм', 'максимальный формат')]) + '</ul>'
+photo = visuals['hero']
+visual = '<img src="../' + e(photo['path']) + '" width="' + str(photo['width']) + '" height="' + str(photo['height']) + '" alt="Прозрачное листовое стекло марки М1" loading="eager" fetchpriority="high" decoding="async"/>'
+actions = '<button class="button" type="button" data-inquiry="Расчёт стоимости: Прозрачное стекло">Рассчитать стоимость' + ARROW + '</button><a class="portfolio-intro-link" href="#clear-prices">Толщины и цены</a>'
+start = standard_hero(data['title'], '<p>' + e(lead) + '</p>' + more(data['introHtml'], 'Подробнее о материале') + facts, visual, eyebrow='Стекло от производителя', actions_html=actions)
 
 usage = data['usage']
 features = '<ul class="product-feature-grid clear-use-grid">' + ''.join('<li class="product-feature"><span class="partition-icon">' + icon(key) + '</span><div class="visual-h3">' + e(title) + '</div><p>' + e(text) + '</p></li>' for key, title, text in zip(['frame', 'home', 'facade'], ['4–6 мм', '8–12 мм', '15 и 19 мм'], usage['items'])) + '</ul>'

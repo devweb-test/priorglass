@@ -1,5 +1,14 @@
-/* Transparent glass uses the same hero, typography, contact strip and forms as units/triplex. */
+/* Canonical standard-page hero; content, contact strips and forms share the product components. */
 .clear-page .eyebrow{text-transform:uppercase}
+.clear-page .standard-hero-intro .partition-more{margin-top:16px}
+.clear-page .clear-hero-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:24px 0 0;padding:0;list-style:none}
+.clear-page .clear-hero-facts li{display:flex;align-items:center;gap:12px;min-width:0}
+.clear-page .clear-hero-facts .icon{width:28px;height:28px;flex-shrink:0;color:var(--teal)}
+.clear-page .clear-hero-facts strong{display:block;font-size:17px;font-weight:600;line-height:1.5;color:var(--ink)}
+.clear-page .clear-hero-facts small{display:block;font-size:12px;line-height:1.6;color:var(--muted)}
+@media(max-width:1100px){.clear-page .clear-hero-facts{gap:14px}.clear-page .clear-hero-facts li{gap:9px}.clear-page .clear-hero-facts strong{font-size:15px}.clear-page .clear-hero-facts .icon{width:24px;height:24px}}
+@media(max-width:760px){.clear-page .clear-hero-facts strong{font-size:16px}}
+@media(max-width:360px){.clear-page .clear-hero-facts{gap:10px}.clear-page .clear-hero-facts li{gap:7px}.clear-page .clear-hero-facts strong{font-size:13px}.clear-page .clear-hero-facts small{font-size:11px}.clear-page .clear-hero-facts .icon{width:20px;height:20px}}
 .clear-page .clear-use-grid{margin-top:30px}
 .clear-page .clear-processing{margin-top:32px}
 .clear-page .clear-processing .partition-more{margin-top:20px}
