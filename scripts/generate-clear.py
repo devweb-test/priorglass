@@ -10,7 +10,7 @@ visuals = json.loads((ROOT / 'assets/clear-visuals.json').read_text())
 intro = fragment(data['introHtml']).get_text(' ', strip=True)
 lead = intro.partition('Мы с радостью')[0].strip()
 # Use the canonical About/Contacts first screen, retaining the linked source copy.
-facts = '<ul class="clear-hero-facts">' + ''.join('<li>' + icon(key) + '<span><strong>' + e(label) + '</strong><small>' + e(small) + '</small></span></li>' for key, label, small in [('size', '2–19 мм', 'толщина стекла'), ('frame', '3210 × 6000 мм', 'максимальный формат')]) + '</ul>'
+facts = '<ul class="clear-hero-facts">' + ''.join('<li>' + icon(key) + '<span><span class="clear-hero-value">' + e(label) + '</span><small>' + e(small) + '</small></span></li>' for key, label, small in [('size', '2–19 мм', 'толщина стекла'), ('frame', '3210 × 6000 мм', 'максимальный формат')]) + '</ul>'
 photo = visuals['hero']
 visual = '<img src="../' + e(photo['path']) + '" width="' + str(photo['width']) + '" height="' + str(photo['height']) + '" alt="Прозрачное листовое стекло марки М1" loading="eager" fetchpriority="high" decoding="async"/>'
 actions = '<button class="button" type="button" data-inquiry="Расчёт стоимости: Прозрачное стекло">Рассчитать стоимость' + ARROW + '</button><a class="portfolio-intro-link" href="#clear-prices">Толщины и цены</a>'

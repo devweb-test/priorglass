@@ -1,0 +1,4147 @@
+{
+  "sourceOrigin": "https://priorglass.ru/",
+  "scope": [
+    "title",
+    "description",
+    "keywords",
+    "Open Graph"
+  ],
+  "pages": {
+    "dostavka/index.html": {
+      "source": "https://priorglass.ru/dostavka/",
+      "resolvedSource": "https://priorglass.ru/dostavka/",
+      "title": "Доставка изделий из стекла - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Доставка изделий из стекла"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/dostavka/"
+        },
+        {
+          "name": "description",
+          "content": "Стекольная компания «Приоргласс» осуществляет доставку изделий из стекла на собственных автомобилях. В автопарке несколько машин с «пирамидами», позволяющими"
+        }
+      ],
+      "sourceSha256": "60a0287388cc06856855d951650181ad36e540764ce1aa14bfbd3bd0899d8a53"
+    },
+    "index.html": {
+      "source": "https://priorglass.ru/",
+      "resolvedSource": "https://priorglass.ru/",
+      "title": "Приоргласс – стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "О компании"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/"
+        },
+        {
+          "name": "description",
+          "content": "Стекольная компания обладает собственными промышленными мощностями для изготовления закаленного стекла, стекла-триплекс, стемалита. Производство налажено в Москве, возможна доставка."
+        },
+        {
+          "name": "keywords",
+          "content": "стекольное производство в москве, стекольная компания москва"
+        }
+      ],
+      "sourceSha256": "9c73842802d9b3b532e69b9224c94cdc8ee0e405e7499c90d75498f7654b06b9"
+    },
+    "izgotovlenie-steklopaketov/index.html": {
+      "source": "https://priorglass.ru/izgotovlenie-steklopaketov/",
+      "resolvedSource": "https://priorglass.ru/izgotovlenie-steklopaketov/",
+      "title": "Производство стеклопакетов в Москве, цена за кв.метр - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Изготовление стеклопакетов"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/izgotovlenie-steklopaketov/"
+        },
+        {
+          "name": "description",
+          "content": "Производство стеклопакетов на заказ по размерам от компании «Приоргласс». Любые виды, актуальный прайс-лист в Москве. Собственное производство. Быстрая доставка."
+        }
+      ],
+      "sourceSha256": "4514171a07016312d47cbb402c83ad164648366339c2e1b36bd4fbc83bf0d5d0"
+    },
+    "kontakty/index.html": {
+      "source": "https://priorglass.ru/kontakty/",
+      "resolvedSource": "https://priorglass.ru/kontakty/",
+      "title": "Контакты - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Контакты"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/kontakty/"
+        },
+        {
+          "name": "description",
+          "content": "Адрес: Москва, Волгоградский проспект д.42, к.24. Время работы: Понедельник - Пятница: 9:00 - 18:00"
+        },
+        {
+          "name": "keywords",
+          "content": "Контакты -стекольная компания \"Приоргласс\",контакты приоргласс,Контакты -стекольная компания Приоргласс"
+        }
+      ],
+      "sourceSha256": "dd6ccc240c7cdeb7d40f856f47ea0b5fe10683585631a0e9a9cfa9e344be9fb7"
+    },
+    "nashi-obekty/2-j-kvartal-kapotni/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/2-j-kvartal-kapotni/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/2-j-kvartal-kapotni/",
+      "title": "Ограждения в парке Капотни | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Ограждения в парке Капотни"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/2-j-kvartal-kapotni/"
+        }
+      ],
+      "sourceSha256": "165ea3f3ba9dc8770a7719f0640c4b6329a60b888adcfb7e5d8b730590d4549a"
+    },
+    "nashi-obekty/2-ya-zvenigorodskaya-ulitsa-d-11/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/2-ya-zvenigorodskaya-ulitsa-d-11/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/2-ya-zvenigorodskaya-ulitsa-d-11/",
+      "title": "2-я Звенигородская улица, д. 11 | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "2-я Звенигородская улица, д. 11"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/2-ya-zvenigorodskaya-ulitsa-d-11/"
+        }
+      ],
+      "sourceSha256": "806feee71abcbcc509bccb74c0d9f8189fafe580f0ba8ba029577388091b8b5c"
+    },
+    "nashi-obekty/3-ograzhdeniya/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/3-ograzhdeniya/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/3-ograzhdeniya/",
+      "title": "Деревня Городище | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Деревня Городище"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/3-ograzhdeniya/"
+        },
+        {
+          "name": "description",
+          "content": "Монтаж ограждений из закаленного стекла в доме."
+        }
+      ],
+      "sourceSha256": "106b2fdedea527a6044a742cdcf36470c07a7b1477361b531000cd6bed7e6252"
+    },
+    "nashi-obekty/administrativnoe-zdanie/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/administrativnoe-zdanie/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/administrativnoe-zdanie/",
+      "title": "Административное здание | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Административное здание"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/administrativnoe-zdanie/"
+        },
+        {
+          "name": "description",
+          "content": "Произведен монтаж стеклопакетов в административном здании. Установлены рамы разных размеров и форм — стандартные прямоугольные и в виде полукругов. Цвет — на выбор заказчика."
+        }
+      ],
+      "sourceSha256": "b320f07c51d47bd9fbb7dd0ddfe78809ba9d8e7faf93873f95d9e19a5bfdaee1"
+    },
+    "nashi-obekty/avilon-mersedes-zil/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/avilon-mersedes-zil/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/avilon-mersedes-zil/",
+      "title": "Авилон Мерседес ЗИЛ | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Авилон Мерседес ЗИЛ"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/avilon-mersedes-zil/"
+        }
+      ],
+      "sourceSha256": "06c9902a4a405e6b48c72d934df547ce91d9ff81ba05c5d4605ed082411d98c0"
+    },
+    "nashi-obekty/avtomobilnyj-tsentr-moskva/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/avtomobilnyj-tsentr-moskva/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/avtomobilnyj-tsentr-moskva/",
+      "title": "Автомобильный центр «Москва» | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Автомобильный центр «Москва»"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/avtomobilnyj-tsentr-moskva/"
+        }
+      ],
+      "sourceSha256": "ba2f1f7508712bc4ea8b1c88a69e860c3479b5c6722b0ab3495c109fde582b42"
+    },
+    "nashi-obekty/avtotsentr-moskva-tyanya/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/avtotsentr-moskva-tyanya/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/avtotsentr-moskva-tyanya/",
+      "title": "Автоцентр Москва-Тянья | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Автоцентр Москва-Тянья"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/avtotsentr-moskva-tyanya/"
+        }
+      ],
+      "sourceSha256": "513b2d977d3a75efc5a11ad5b6fced383452d6e301f9a76a8ee39c88f4b915b4"
+    },
+    "nashi-obekty/balchug/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/balchug/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/balchug/",
+      "title": "Балчуг | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Балчуг"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/balchug/"
+        }
+      ],
+      "sourceSha256": "8cc0af9265b9dd00808c8ab5ba8f0978ad4e55e5a456d7cc5888a461e18e894f"
+    },
+    "nashi-obekty/bank-mkb-na-tsvetnom-bulvare/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/bank-mkb-na-tsvetnom-bulvare/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/bank-mkb-na-tsvetnom-bulvare/",
+      "title": "Банк МКБ на Цветном бульваре | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Банк МКБ на Цветном бульваре"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/bank-mkb-na-tsvetnom-bulvare/"
+        }
+      ],
+      "sourceSha256": "721181aae8540a5d1fc050f4acebd2fa17f7a0dc1ec273ef108a900ddd107759"
+    },
+    "nashi-obekty/bashnya-gorod-stolits-bamboo-bar/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/bashnya-gorod-stolits-bamboo-bar/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/bashnya-gorod-stolits-bamboo-bar/",
+      "title": "Башня город столиц. Bamboo.bar | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Башня город столиц. Bamboo.bar"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/bashnya-gorod-stolits-bamboo-bar/"
+        }
+      ],
+      "sourceSha256": "e1ea3c31e243b04b70fd4c47445eff6c3c4e9db8118edb8a915162596157c6ed"
+    },
+    "nashi-obekty/basmannyj-per-d-5/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/basmannyj-per-d-5/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/basmannyj-per-d-5/",
+      "title": "Ограждение балконов в жилом доме на Басманном переулке | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Ограждение балконов в жилом доме на Басманном переулке"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/basmannyj-per-d-5/"
+        }
+      ],
+      "sourceSha256": "2cf5c2570701462bddaa5503c2508fce474761f2576082d76cedc098711d27f2"
+    },
+    "nashi-obekty/bassejn/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/bassejn/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/bassejn/",
+      "title": "Бассейн | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Бассейн"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/bassejn/"
+        },
+        {
+          "name": "description",
+          "content": "Установка стандартных и крупногабаритных стеклопакетов в здании бассейна. Продумана возможность проветривания, соблюдены требования по теплопроводности. Благоустроена входная группа."
+        }
+      ],
+      "sourceSha256": "5c99712e262f0c447a578523c34dbfa4e7dba2f82e8cccd0155b0054adbd4fe5"
+    },
+    "nashi-obekty/biryusinka/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/biryusinka/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/biryusinka/",
+      "title": "Бирюсинка | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Бирюсинка"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/biryusinka/"
+        }
+      ],
+      "sourceSha256": "f8842ae19676576712ea2d985da8ba7cd6861e2f28847cd6af9e3bdf866c70e8"
+    },
+    "nashi-obekty/bolshoj-savvinskij-pereulok-12/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/bolshoj-savvinskij-pereulok-12/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/bolshoj-savvinskij-pereulok-12/",
+      "title": "Большой Саввинский переулок 12 | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Большой Саввинский переулок 12"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/bolshoj-savvinskij-pereulok-12/"
+        }
+      ],
+      "sourceSha256": "cdb6ac2daab64691f8a04b25b41e5eb7cee176f111279ad41a1bd57d161144a0"
+    },
+    "nashi-obekty/bps-bank/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/bps-bank/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/bps-bank/",
+      "title": "«БПС-Банк» | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "«БПС-Банк»"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/bps-bank/"
+        },
+        {
+          "name": "description",
+          "content": "Монтаж стеклянных перегородок и дверей в «БПС-Банке». Выбран современный офисный стиль. Использовалось фактурное матированное стекло, украшенное горизонтальными прозрачными линиями."
+        }
+      ],
+      "sourceSha256": "7cb575169d77aabd2126d638917e8020a11746a9829ab83ed41d40c0aa75f942"
+    },
+    "nashi-obekty/brigadirskij-per-d-12/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/brigadirskij-per-d-12/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/brigadirskij-per-d-12/",
+      "title": "Бригадирский пер., д.12 | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Бригадирский пер., д.12"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/brigadirskij-per-d-12/"
+        }
+      ],
+      "sourceSha256": "d058da088e8481544230464143efb46e7a2befda020d7013483f922d30dae163"
+    },
+    "nashi-obekty/bts-7-one/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/bts-7-one/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/bts-7-one/",
+      "title": "БЦ 7 ONE | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "БЦ 7 ONE"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/bts-7-one/"
+        }
+      ],
+      "sourceSha256": "e08d03e320c70a1106feba8d8cf0449aae301c2ac3176440e37be8931f2f9c73"
+    },
+    "nashi-obekty/bts-yakor/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/bts-yakor/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/bts-yakor/",
+      "title": "БЦ Якорь | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "БЦ Якорь"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/bts-yakor/"
+        }
+      ],
+      "sourceSha256": "414f37e865a74e003e068d9e13d8ea9b5539d79d6281a6176dcc0fdb7d249301"
+    },
+    "nashi-obekty/calona-svyazi-mts/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/calona-svyazi-mts/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/calona-svyazi-mts/",
+      "title": "Cалона связи МТС | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Cалона связи МТС"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/calona-svyazi-mts/"
+        }
+      ],
+      "sourceSha256": "269184551bfc681b105820b661704180a43b789b1408c394827bd5547af0327f"
+    },
+    "nashi-obekty/chastnyj-dom-v-d-nizimiha/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/chastnyj-dom-v-d-nizimiha/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/chastnyj-dom-v-d-nizimiha/",
+      "title": "Частный дом в д. Низимиха | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Частный дом в д. Низимиха"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/chastnyj-dom-v-d-nizimiha/"
+        }
+      ],
+      "sourceSha256": "c6c7aff8c44d49fdd02c1d9eace9f49ef48a9255b05b3656564b600195a6ee19"
+    },
+    "nashi-obekty/chastnyj-dom-v-d-tyumina/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/chastnyj-dom-v-d-tyumina/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/chastnyj-dom-v-d-tyumina/",
+      "title": "Частный дом в д. Тюмина | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Частный дом в д. Тюмина"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/chastnyj-dom-v-d-tyumina/"
+        }
+      ],
+      "sourceSha256": "bba034497d05d62057bbc00196cfe4190e2117c7b7b4207e2aabdbc1fcd14cc3"
+    },
+    "nashi-obekty/chastnyj-dom-v-g-kostroma-2/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/chastnyj-dom-v-g-kostroma-2/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/chastnyj-dom-v-g-kostroma-2/",
+      "title": "Частный дом в г. Кострома | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Частный дом в г. Кострома"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/chastnyj-dom-v-g-kostroma-2/"
+        }
+      ],
+      "sourceSha256": "d2e10f243b7e59f39c744cd17047dc52a05abc7da0ea64feeb66fe9430d156d4"
+    },
+    "nashi-obekty/chastnyj-dom-v-g-kostroma/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/chastnyj-dom-v-g-kostroma/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/chastnyj-dom-v-g-kostroma/",
+      "title": "Частный дом в г. Кострома | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Частный дом в г. Кострома"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/chastnyj-dom-v-g-kostroma/"
+        }
+      ],
+      "sourceSha256": "4c9ade2da48ccaeeb71508a6a285758ef99b6a58e690fbb0e01f996d9a2f76aa"
+    },
+    "nashi-obekty/cheremushkinskij-rynok/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/cheremushkinskij-rynok/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/cheremushkinskij-rynok/",
+      "title": "Черемушкинский рынок | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Черемушкинский рынок"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/cheremushkinskij-rynok/"
+        }
+      ],
+      "sourceSha256": "b5ec1375745069223fb9b2b6602e5666b666c8301348d7cfcfde20834a139fe6"
+    },
+    "nashi-obekty/detskij-sad-na-dmitrovskom-shosse/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/detskij-sad-na-dmitrovskom-shosse/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/detskij-sad-na-dmitrovskom-shosse/",
+      "title": "Детский сад на Дмитровском шоссе | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Детский сад на Дмитровском шоссе"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/detskij-sad-na-dmitrovskom-shosse/"
+        },
+        {
+          "name": "description",
+          "content": "Интересное решение фасадного остекления воплощено в детском саду по Дмитровскому шоссе. Помещению обеспечены свет и тепло, а экстерьеру — яркость. Смотрите фотографии с улицы."
+        }
+      ],
+      "sourceSha256": "3226cadd9c4e6e5044d407ed027ba294c5f513b42d7087e08be406cf54be466b"
+    },
+    "nashi-obekty/detskij-sajd-stemalit/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/detskij-sajd-stemalit/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/detskij-sajd-stemalit/",
+      "title": "Детский сад стемалит | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Детский сад стемалит"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/detskij-sajd-stemalit/"
+        },
+        {
+          "name": "description",
+          "content": "Стоечно ригельное остекление, 7 цветов стемалита"
+        }
+      ],
+      "sourceSha256": "4c055455d1a8427b8e1ecc5f078fda217bf05e8cc1bb37a244c0f94c51f35104"
+    },
+    "nashi-obekty/dinamovskaya-vl-1a/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/dinamovskaya-vl-1a/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/dinamovskaya-vl-1a/",
+      "title": "Динамовская вл. 1А | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Динамовская вл. 1А"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/dinamovskaya-vl-1a/"
+        }
+      ],
+      "sourceSha256": "43328f29e2de4c35360ce2806475cb7af720b48fdcd2f7772e74512a9d38806f"
+    },
+    "nashi-obekty/dmitrovskie-kolbasy/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/dmitrovskie-kolbasy/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/dmitrovskie-kolbasy/",
+      "title": "Дмитровские колбасы | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Дмитровские колбасы"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/dmitrovskie-kolbasy/"
+        }
+      ],
+      "sourceSha256": "ab27df10fd6f03b79cdedf726119b9b0442ed858dfad53d52a566ff25606b269"
+    },
+    "nashi-obekty/dom-kultury/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/dom-kultury/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/dom-kultury/",
+      "title": "Дом культуры | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Дом культуры"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/dom-kultury/"
+        },
+        {
+          "name": "description",
+          "content": "Проектирование, производство и монтаж нестандартных окон для дома культуры. Рамы красноватого оттенка выгодно подчеркнули оригинальность постройки. Работы велись с использованием спецтехники."
+        }
+      ],
+      "sourceSha256": "4b9019c2448ea296bb0e153a7bfa734142f9d6b9f4fb6fc472da4179cb810e2c"
+    },
+    "nashi-obekty/domino-oblitsovka-bsg/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/domino-oblitsovka-bsg/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/domino-oblitsovka-bsg/",
+      "title": "Домино облицовка БСГ | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Домино облицовка БСГ"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/domino-oblitsovka-bsg/"
+        },
+        {
+          "name": "description",
+          "content": "Монтаж лифтовых холлов. Монтаж черного стемалита в лифтовых холлах. Монтаж перегородок"
+        }
+      ],
+      "sourceSha256": "c40e9b40a026535eba19b76173b90b602352cc2450a36bcfad26fc6c32254e61"
+    },
+    "nashi-obekty/dzhambo-dveri-i-portaly-iz-nerzhavejki/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/dzhambo-dveri-i-portaly-iz-nerzhavejki/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/dzhambo-dveri-i-portaly-iz-nerzhavejki/",
+      "title": "Джамбо-двери и порталы из нержавейки | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Джамбо-двери и порталы из нержавейки"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/dzhambo-dveri-i-portaly-iz-nerzhavejki/"
+        }
+      ],
+      "sourceSha256": "7b3e04ed20770e842abb952b67defe74642edac6320122261379a1500ef2cb52"
+    },
+    "nashi-obekty/fk-krasnodar/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/fk-krasnodar/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/fk-krasnodar/",
+      "title": "ФК Краснодар | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "ФК Краснодар"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/fk-krasnodar/"
+        }
+      ],
+      "sourceSha256": "b2fb4148f49c8c3bb16c55e74ba9bfac47d4b9dc8f8415aee1bf7803f1272f2d"
+    },
+    "nashi-obekty/fns-na-horoshevskom-shosse/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/fns-na-horoshevskom-shosse/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/fns-na-horoshevskom-shosse/",
+      "title": "ФНС на Хорошевском шоссе | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "ФНС на Хорошевском шоссе"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/fns-na-horoshevskom-shosse/"
+        }
+      ],
+      "sourceSha256": "fb4abab342cfa5ae83d341872af644bfad5d0f4e0c3fcfa3351d8a78c78667b4"
+    },
+    "nashi-obekty/freezone/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/freezone/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/freezone/",
+      "title": "Freezone | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Freezone"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/freezone/"
+        }
+      ],
+      "sourceSha256": "c8d002d130c992c544fce9ad724ff783d0e3ae52f8a9f255a8d528baf258f36c"
+    },
+    "nashi-obekty/futuro-park/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/futuro-park/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/futuro-park/",
+      "title": "Футуро Парк | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Футуро Парк"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/futuro-park/"
+        }
+      ],
+      "sourceSha256": "764b235bde10e00f3d664db816d73ba254dae31d8eecd056861f6d8ebb68e0b8"
+    },
+    "nashi-obekty/gefest-msk-metall/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/gefest-msk-metall/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/gefest-msk-metall/",
+      "title": "Гефест-МСК Металл | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Гефест-МСК Металл"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/gefest-msk-metall/"
+        }
+      ],
+      "sourceSha256": "ea83f13eb3268d79aca94aaf6b7f333d73c96fe01552943391ab14e3e8a4be65"
+    },
+    "nashi-obekty/glemping/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/glemping/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/glemping/",
+      "title": "Глэмпинг | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Глэмпинг"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/glemping/"
+        }
+      ],
+      "sourceSha256": "ac795689014c65db74578363e49ae84c626bb5d0fde1849e12b80fb5f043657e"
+    },
+    "nashi-obekty/gnutaya-peregorodka/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/gnutaya-peregorodka/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/gnutaya-peregorodka/",
+      "title": "Гнутая перегородка | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Гнутая перегородка"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/gnutaya-peregorodka/"
+        },
+        {
+          "name": "description",
+          "content": "Изготовление гнутых радиусных перегородок и матовой перегородки \"гармошкой\"."
+        }
+      ],
+      "sourceSha256": "a9abf404e4d10b057b14cab5bb172b729198fb16ce8f477cf183ebb21062b1bd"
+    },
+    "nashi-obekty/ilinskaya-ramenskoe/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/ilinskaya-ramenskoe/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/ilinskaya-ramenskoe/",
+      "title": "Ильинская, Раменское | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Ильинская, Раменское"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/ilinskaya-ramenskoe/"
+        }
+      ],
+      "sourceSha256": "e4761e03b8edd50080bb816b77405234b6080199e41ca4409cd2849c467fe89b"
+    },
+    "nashi-obekty/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/",
+      "title": "Портфолио - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Черемушкинский рынок"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/cheremushkinskij-rynok/"
+        }
+      ],
+      "sourceSha256": "60c3925032feac21a3f70dbf13e587ccdba17cec0ca651b481c7b4916622df57"
+    },
+    "nashi-obekty/karkaska-stomatologiya-shhelkunchik/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/karkaska-stomatologiya-shhelkunchik/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/karkaska-stomatologiya-shhelkunchik/",
+      "title": "Стоматология Щелкунчик | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Стоматология Щелкунчик"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/karkaska-stomatologiya-shhelkunchik/"
+        },
+        {
+          "name": "description",
+          "content": "Монтаж одновитражной каркасной перегородки, оклейка стекол матовой пленкой."
+        }
+      ],
+      "sourceSha256": "5002b55ef35b4bf2c855314957f7ebe9b2ae14c4f45fff33a316e5d175b08159"
+    },
+    "nashi-obekty/kashirskoe-shosse-d-31/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/kashirskoe-shosse-d-31/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/kashirskoe-shosse-d-31/",
+      "title": "Перегородки в офисе | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Перегородки в офисе"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/kashirskoe-shosse-d-31/"
+        }
+      ],
+      "sourceSha256": "5b0f7beb7395a367cfeb2c2a123621571a1c3fb201b943d3e9f4a41659acd639"
+    },
+    "nashi-obekty/kozyrki-pavlovskaya-sloboda/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/kozyrki-pavlovskaya-sloboda/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/kozyrki-pavlovskaya-sloboda/",
+      "title": "Козырьки Павловская Слобода | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Козырьки Павловская Слобода"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/kozyrki-pavlovskaya-sloboda/"
+        },
+        {
+          "name": "description",
+          "content": "Стеклянные козырьки для Павловской слободы. Стильное и практичное решение. Монтировались на массивный металлический каркас. Подходят для современного городского стиля, лофта, индастриал."
+        }
+      ],
+      "sourceSha256": "00fae982cd037df9ba5d575bed5162a7eb6c71e244ca7375d4d69633b6e4c5cf"
+    },
+    "nashi-obekty/kp-fedoskino-park/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/kp-fedoskino-park/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/kp-fedoskino-park/",
+      "title": "КП Федоскино Парк | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "КП Федоскино Парк"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/kp-fedoskino-park/"
+        }
+      ],
+      "sourceSha256": "e31200818b409a87cedd7f2d8526a1b207b6a196987db4c314bd69fe8a6561ce"
+    },
+    "nashi-obekty/kp-golikovo/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/kp-golikovo/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/kp-golikovo/",
+      "title": "КП «Голиково» | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "КП «Голиково»"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/kp-golikovo/"
+        }
+      ],
+      "sourceSha256": "7d1628f1f966c06d3a8319fdaaf75b0c4b4795bd8491c2c7a5e39ce922503628"
+    },
+    "nashi-obekty/kp-suhanovo/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/kp-suhanovo/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/kp-suhanovo/",
+      "title": "КП Суханово | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "КП Суханово"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/kp-suhanovo/"
+        }
+      ],
+      "sourceSha256": "ce84e92ad8b8ecae7efc7e5021fbc95b150d57b1a7e305340c67187b5468b63b"
+    },
+    "nashi-obekty/lestnitsa-bronza/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/lestnitsa-bronza/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/lestnitsa-bronza/",
+      "title": "Лестница бронза | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Лестница бронза"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/lestnitsa-bronza/"
+        },
+        {
+          "name": "description",
+          "content": "Установили стеклянные лестничные ограждения. Фотографии удачно передают цвет бронза и позволяют точно представить конструкцию в интерьере. По верхнему краю — удобные поручни. Стекло прочное."
+        }
+      ],
+      "sourceSha256": "9f22f6b1041340a44107ab14e0a0a34a423e5de841489d783ac167644d0dc949"
+    },
+    "nashi-obekty/letnee-kafe-v-parke-gorkogo/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/letnee-kafe-v-parke-gorkogo/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/letnee-kafe-v-parke-gorkogo/",
+      "title": "Летнее кафе в Парке Горького | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Летнее кафе в Парке Горького"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/letnee-kafe-v-parke-gorkogo/"
+        }
+      ],
+      "sourceSha256": "6a970eca648e533557255e550e22f77c7aeb8dbcd7beb9a71e9f07c281c72fac"
+    },
+    "nashi-obekty/magazin-adidas/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/magazin-adidas/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/magazin-adidas/",
+      "title": "Головной офис Adidas | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Головной офис Adidas"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/magazin-adidas/"
+        },
+        {
+          "name": "description",
+          "content": "Производство стекол стемалит и установка витражей магазина Adidas"
+        }
+      ],
+      "sourceSha256": "912888939f4188a1ae4b30c726b5a21f688879d5a727d958deefffc3863cc778"
+    },
+    "nashi-obekty/magazin-vesta/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/magazin-vesta/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/magazin-vesta/",
+      "title": "Магазин «Веста» | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Магазин «Веста»"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/magazin-vesta/"
+        },
+        {
+          "name": "description",
+          "content": "Устройство стеклянной треугольной крыши и стеклянных перегородок для магазина «Веста». Конструкции отличаются прочностью, надежностью и имеют высокие показатели светопроницаемости."
+        }
+      ],
+      "sourceSha256": "80dac2db1c02ee5e72d92da2bb0761312a2b86cde504a20b696a261727ed06b5"
+    },
+    "nashi-obekty/metro-tyutchevskaya/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/metro-tyutchevskaya/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/metro-tyutchevskaya/",
+      "title": "Метро Тютчевская | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Метро Тютчевская"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/metro-tyutchevskaya/"
+        }
+      ],
+      "sourceSha256": "474ff2605bb1cc089fb7280a2abe21ec5e1a09ff07d7b4b7f776d463ca1f2bb5"
+    },
+    "nashi-obekty/mgtu-im-baumana/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/mgtu-im-baumana/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/mgtu-im-baumana/",
+      "title": "МГТУ им. Баумана | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "МГТУ им. Баумана"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/mgtu-im-baumana/"
+        }
+      ],
+      "sourceSha256": "1dd3e22ab723328344800537b70db47d422ee8fec884da80eae507f464f22061"
+    },
+    "nashi-obekty/moskovskij-metropoliten/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/moskovskij-metropoliten/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/moskovskij-metropoliten/",
+      "title": "Московский метрополитен | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Московский метрополитен"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/moskovskij-metropoliten/"
+        }
+      ],
+      "sourceSha256": "16ea1f47b4f3f1a76255552e6561a270787e861518e015768c19dd26ad24d4dd"
+    },
+    "nashi-obekty/moskovskoe-srednee-spetsialnoe-uchilishhe-olimpijskogo-rezerva-1/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/moskovskoe-srednee-spetsialnoe-uchilishhe-olimpijskogo-rezerva-1/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/moskovskoe-srednee-spetsialnoe-uchilishhe-olimpijskogo-rezerva-1/",
+      "title": "Московское среднее специальное училище олимпийского резерва №1 | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Московское среднее специальное училище олимпийского резерва №1"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/moskovskoe-srednee-spetsialnoe-uchilishhe-olimpijskogo-rezerva-1/"
+        }
+      ],
+      "sourceSha256": "6645f1955dba87db8d64ff38932306265081ebbe62714a76a737abedcec466ea"
+    },
+    "nashi-obekty/mossovet/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/mossovet/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/mossovet/",
+      "title": "Моссовет | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Моссовет"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/mossovet/"
+        }
+      ],
+      "sourceSha256": "8ebc80e00b12cb81cdcdf24055cd59ad5a584ddeb06b2ad85002247a8a51466c"
+    },
+    "nashi-obekty/muzej-voenno-morskoj-slavy/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/muzej-voenno-morskoj-slavy/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/muzej-voenno-morskoj-slavy/",
+      "title": "Музей военно-морской славы | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Музей военно-морской славы"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/muzej-voenno-morskoj-slavy/"
+        }
+      ],
+      "sourceSha256": "f4553fb269ff0f4a3ddc0209cb61611c150868d9623cd13d05d7f64682c1ff1f"
+    },
+    "nashi-obekty/myasokombinat-eko/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/myasokombinat-eko/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/myasokombinat-eko/",
+      "title": "Мясокомбинат ЭКО | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Мясокомбинат ЭКО"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/myasokombinat-eko/"
+        }
+      ],
+      "sourceSha256": "42a93ef7a7ffcfa221c8d40cc918eff3d149e1961f157bee1839dc42c04559c0"
+    },
+    "nashi-obekty/nak-im-chkalova/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/nak-im-chkalova/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/nak-im-chkalova/",
+      "title": "НАК им. ЧКАЛОВА | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "НАК им. ЧКАЛОВА"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/nak-im-chkalova/"
+        }
+      ],
+      "sourceSha256": "9047ea81a6c3110feffa398068c836692ac52850ed75c3f8c0738785a2ea5171"
+    },
+    "nashi-obekty/nizhnij-novgorod-ul-varvarskaya/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/nizhnij-novgorod-ul-varvarskaya/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/nizhnij-novgorod-ul-varvarskaya/",
+      "title": "Джамбо витражи | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Джамбо витражи"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/nizhnij-novgorod-ul-varvarskaya/"
+        }
+      ],
+      "sourceSha256": "2b6c6ab4f7b37c10f6fd151bad608e0f5c4c90dce6093a168b1e6c993c9cc7ee"
+    },
+    "nashi-obekty/nochnoj-klub-hot-collection/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/nochnoj-klub-hot-collection/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/nochnoj-klub-hot-collection/",
+      "title": "Ночной клуб «Hot Collection» | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Ночной клуб «Hot Collection»"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/nochnoj-klub-hot-collection/"
+        }
+      ],
+      "sourceSha256": "a6b0de365c0e1e757af4402025e39336bded39d52951adce82e2ba5a84c3c4df"
+    },
+    "nashi-obekty/novatek-v-g-murmansk/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/novatek-v-g-murmansk/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/novatek-v-g-murmansk/",
+      "title": "Новатэк в г. Мурманск | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Новатэк в г. Мурманск"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/novatek-v-g-murmansk/"
+        }
+      ],
+      "sourceSha256": "abbcd7efef8c604444166cafe203a3a9bf4414c21d1c7d55238ed0003968d23d"
+    },
+    "nashi-obekty/oao-belagroprombank/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/oao-belagroprombank/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/oao-belagroprombank/",
+      "title": "ОАО «Белагропромбанк» | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "ОАО «Белагропромбанк»"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/oao-belagroprombank/"
+        },
+        {
+          "name": "description",
+          "content": "Установка стеклянных офисных перегородок в ОАО «Белагропромбанк». Использовалось тонированное стекло с декоративными вставками в виде горизонтальных линий. Произведен монтаж стеклянных дверей."
+        }
+      ],
+      "sourceSha256": "449ed8d1fb55c0011545ff42950fa8f1e9a9eb39ff80781b1ca29a7d4602e860"
+    },
+    "nashi-obekty/oblitsovka-avtotsentr/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/oblitsovka-avtotsentr/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/oblitsovka-avtotsentr/",
+      "title": "Облицовка Автоцентр | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Облицовка Автоцентр"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/oblitsovka-avtotsentr/"
+        },
+        {
+          "name": "description",
+          "content": "Облицовка стен в автоцентре с использованием темного зеркального стекла. Эффектное решение, визуально расширяющее пространство и создающее благородную эстетику в интерьере."
+        }
+      ],
+      "sourceSha256": "b3165c5070bc9d524f2d96d183156faecf0951d71733636f6c4fe118af7bf3ca"
+    },
+    "nashi-obekty/obraztsova-11/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/obraztsova-11/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/obraztsova-11/",
+      "title": "Образцова 11 | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Образцова 11"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/obraztsova-11/"
+        }
+      ],
+      "sourceSha256": "6d37c371282e88181517758dfeb97a7fd15167c2a72b0a1705641ba65d39f8bc"
+    },
+    "nashi-obekty/ofis-mosenergosbyt/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/ofis-mosenergosbyt/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/ofis-mosenergosbyt/",
+      "title": "Офис Мосэнергосбыт | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Офис Мосэнергосбыт"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/ofis-mosenergosbyt/"
+        }
+      ],
+      "sourceSha256": "31f710685539956382909a0a2a156cd7360514bf06e380181f0a1fe0a7b5a5e5"
+    },
+    "nashi-obekty/ofis-prodazh/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/ofis-prodazh/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/ofis-prodazh/",
+      "title": "Офис продаж | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Офис продаж"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/ofis-prodazh/"
+        }
+      ],
+      "sourceSha256": "8818b5b1ae249db632ad2dc1c64484fa03f9fb8ffcd780dc00afe046febe86cb"
+    },
+    "nashi-obekty/ofis-promsvyazbanka/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/ofis-promsvyazbanka/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/ofis-promsvyazbanka/",
+      "title": "Офис ПромСвязьБанка | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Офис ПромСвязьБанка"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/ofis-promsvyazbanka/"
+        }
+      ],
+      "sourceSha256": "11dfe801bb0d07c7e5c63836293d2ef605b335c6a0f36350af43dc4289f29012"
+    },
+    "nashi-obekty/ofis-v-bts-na-ul-8-marta/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/ofis-v-bts-na-ul-8-marta/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/ofis-v-bts-na-ul-8-marta/",
+      "title": "Офис в БЦ на ул. 8 Марта | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Офис в БЦ на ул. 8 Марта"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/ofis-v-bts-na-ul-8-marta/"
+        }
+      ],
+      "sourceSha256": "3079f3939a2e487f96cdd31483c0b9f593b1e07572d7927fff5ab043ef571f2c"
+    },
+    "nashi-obekty/ostanovki/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/ostanovki/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/ostanovki/",
+      "title": "Остановки Москвы | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Остановки Москвы"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/ostanovki/"
+        }
+      ],
+      "sourceSha256": "ec854526639c6a90b976183d2a735e8b580d50c475253505e12f7a355e1d5b55"
+    },
+    "nashi-obekty/otel-peresvet/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/otel-peresvet/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/otel-peresvet/",
+      "title": "Отель Пересвет | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Отель Пересвет"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/otel-peresvet/"
+        }
+      ],
+      "sourceSha256": "fecfa1c1bef0015cb5b8df4556e2bac99db8766ffa1a989314f70765649af134"
+    },
+    "nashi-obekty/park-zaryade/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/park-zaryade/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/park-zaryade/",
+      "title": "Парк Зарядье | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Парк Зарядье"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/park-zaryade/"
+        }
+      ],
+      "sourceSha256": "c20cac1fe6986ed2affe6855b9d1d4b73bf7defa9168e15b05bf16f05a638bfe"
+    },
+    "nashi-obekty/partijnyj-pereulok/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/partijnyj-pereulok/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/partijnyj-pereulok/",
+      "title": "Партийный переулок | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Партийный переулок"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/partijnyj-pereulok/"
+        }
+      ],
+      "sourceSha256": "eeb35ed4a2a7dbd98d391ff9e0fe7a0ea063d573358e90070ad2bf36db9fc58e"
+    },
+    "nashi-obekty/pavilon-solntse-moskvy-luminar/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/pavilon-solntse-moskvy-luminar/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/pavilon-solntse-moskvy-luminar/",
+      "title": "Павильон «Солнце Москвы» Luminar | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Павильон «Солнце Москвы» Luminar"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/pavilon-solntse-moskvy-luminar/"
+        }
+      ],
+      "sourceSha256": "ff39e5b311c04bc9fd1f710632c838dd27624fb58e360fef0c01c0a5b6090a31"
+    },
+    "nashi-obekty/peregorodka-s-logotipom/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/peregorodka-s-logotipom/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/peregorodka-s-logotipom/",
+      "title": "Перегородка с логотипом | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Перегородка с логотипом"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/peregorodka-s-logotipom/"
+        }
+      ],
+      "sourceSha256": "3d67b5b7232f24b194d5e956020036b107c3f58088b890e2a60614f731a8241a"
+    },
+    "nashi-obekty/pirogovo/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/pirogovo/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/pirogovo/",
+      "title": "Пирогово | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Пирогово"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/pirogovo/"
+        }
+      ],
+      "sourceSha256": "78873f35300d948ee8b1b98b39f35ce5d42e4966db660016e0f19c099c9f84ad"
+    },
+    "nashi-obekty/pol-steklyannyj/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/pol-steklyannyj/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/pol-steklyannyj/",
+      "title": "Пол Стеклянный | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Пол Стеклянный"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/pol-steklyannyj/"
+        },
+        {
+          "name": "description",
+          "content": "Воплощена в жизнь идея прозрачного пола в помещении. Использовалось прочное стекло, устойчивое к механическим воздействиям. Декор и внутренняя подсветка сделали интерьер неповторимым."
+        }
+      ],
+      "sourceSha256": "7f259d96c7163d0bde983c8b48497aa552e0435127760f5500b99d30c857682d"
+    },
+    "nashi-obekty/pony-express/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/pony-express/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/pony-express/",
+      "title": "Pony Express | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Pony Express"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/pony-express/"
+        }
+      ],
+      "sourceSha256": "c7fcd3b1cc40b59f42238bef1bbbd75d2e7b79aa47728da5db3ab205b417fceb"
+    },
+    "nashi-obekty/razdvizhnye-alyuminievye-peregorodki/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/razdvizhnye-alyuminievye-peregorodki/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/razdvizhnye-alyuminievye-peregorodki/",
+      "title": "Раздвижные перегородки | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Раздвижные алюминиевые перегородки"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/razdvizhnye-alyuminievye-peregorodki/"
+        },
+        {
+          "name": "description",
+          "content": "Раздвижные алюминиевые перегородки и двери"
+        },
+        {
+          "name": "keywords",
+          "content": "Раздвижные алюминиевые перегородки и двери,раздвижные двери"
+        }
+      ],
+      "sourceSha256": "691dacdde9b41333c4a0effdafd11e9d615c3431cd10b96720ccf754ef33ea99"
+    },
+    "nashi-obekty/restoran-razgar/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/restoran-razgar/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/restoran-razgar/",
+      "title": "Ресторан RAZGAR | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Ресторан RAZGAR"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/restoran-razgar/"
+        }
+      ],
+      "sourceSha256": "5643ae76eb92cf5a954ff1a3de7bd8970a1570bc013cefd2a1731931ae239d98"
+    },
+    "nashi-obekty/restoran-v-ritz-carlton/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/restoran-v-ritz-carlton/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/restoran-v-ritz-carlton/",
+      "title": "Ресторан в Ritz-Carlton | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Ресторан в Ritz-Carlton"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/restoran-v-ritz-carlton/"
+        }
+      ],
+      "sourceSha256": "6db367ab56188ddd5b01933f72fd55afcc7e6222bbce6da46936b06291ad690b"
+    },
+    "nashi-obekty/restoran-villa-pasta/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/restoran-villa-pasta/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/restoran-villa-pasta/",
+      "title": "Ресторан Вилла Паста | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Ресторан Вилла Паста"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/restoran-villa-pasta/"
+        }
+      ],
+      "sourceSha256": "e83cb4d8b6ae91411fbba7f2ea73d0dfcd29a0f7eee220a4726ab65c443a3c95"
+    },
+    "nashi-obekty/salon-leny-leninoj/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/salon-leny-leninoj/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/salon-leny-leninoj/",
+      "title": "Салон Лены Лениной | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Салон Лены Лениной"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/salon-leny-leninoj/"
+        }
+      ],
+      "sourceSha256": "d1d0b88e5337aad8dce4876d1c080809d7780751a7cbc4fa6f6d2589832e9e20"
+    },
+    "nashi-obekty/sauny/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/sauny/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/sauny/",
+      "title": "Сауны | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Сауны"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/sauny/"
+        }
+      ],
+      "sourceSha256": "b4b5e617363dd2255efb82ca3d29356a468fd0e6877f2feb5e827633aa800681"
+    },
+    "nashi-obekty/sberavtoteh/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/sberavtoteh/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/sberavtoteh/",
+      "title": "Сберавтотех | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Сберавтотех"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/sberavtoteh/"
+        }
+      ],
+      "sourceSha256": "538b2b8a738ccab747fd04a8a62b26d9502b362ff7229baec613cbc1fb5a1862"
+    },
+    "nashi-obekty/sberbank/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/sberbank/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/sberbank/",
+      "title": "Сбербанк | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Сбербанк"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/sberbank/"
+        },
+        {
+          "name": "description",
+          "content": "Фасадное остекление для отделения Сбербанка. Использовалось тонированное стекло, темное снаружи, но пропускающее максимум света. Обеспечены современный стиль интерьеру и презентабельность фасаду."
+        }
+      ],
+      "sourceSha256": "10139e00a79b98c25a8d04ef5fdc9c85ba9b54f7f6116b6e4bd2e649317cc8ef"
+    },
+    "nashi-obekty/shkola-32/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/shkola-32/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/shkola-32/",
+      "title": "Школа №32 | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Школа №32"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/shkola-32/"
+        }
+      ],
+      "sourceSha256": "98b2a9c65d92a458593f4fd52fb306b20ddec2ef4d35f03057795a500dfbd2a3"
+    },
+    "nashi-obekty/shkola-gbou-integral/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/shkola-gbou-integral/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/shkola-gbou-integral/",
+      "title": "Школа ГБОУ «Интеграл» | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Школа ГБОУ «Интеграл»"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/shkola-gbou-integral/"
+        }
+      ],
+      "sourceSha256": "7747a6b81e86cee3ebd2ecc7ea6e2dea42b7bf9e0704fcdb1d4ce5add1117b04"
+    },
+    "nashi-obekty/shkola-v-mkr-novye-vatutinki/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/shkola-v-mkr-novye-vatutinki/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/shkola-v-mkr-novye-vatutinki/",
+      "title": "Школа в мкр. Новые Ватутинки | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Школа в мкр. Новые Ватутинки"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/shkola-v-mkr-novye-vatutinki/"
+        }
+      ],
+      "sourceSha256": "cab16c70d973d13f63f038c262977800cdd89f1d9875cbbe7336934ad0b24571"
+    },
+    "nashi-obekty/sports-ru/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/sports-ru/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/sports-ru/",
+      "title": "Спортс.ру | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Спортс.ру"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/sports-ru/"
+        }
+      ],
+      "sourceSha256": "f9b995152caf0b21c903f55cb023de83d6bb86606967e2a39f5ba10e1de0aa75"
+    },
+    "nashi-obekty/steklyannye-kozyrki/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/steklyannye-kozyrki/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/steklyannye-kozyrki/",
+      "title": "Стеклянные козырьки | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Стеклянные козырьки"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/steklyannye-kozyrki/"
+        },
+        {
+          "name": "description",
+          "content": "Козырьки из стекла триплекс 6зак+6зак, каркас из черной окрашенной трубы."
+        },
+        {
+          "name": "keywords",
+          "content": "козырьки из стекла,стеклянные козырьки,козырьки триплекс,закаленный триплекс"
+        }
+      ],
+      "sourceSha256": "d9a5e3f479865bcea30354cfadabe7b84d5eb5c59a57c7806d732f9b5f6f4d84"
+    },
+    "nashi-obekty/steklyannye-ograzhdeniya/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/steklyannye-ograzhdeniya/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/steklyannye-ograzhdeniya/",
+      "title": "Стеклянные ограждения | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Стеклянные ограждения"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/steklyannye-ograzhdeniya/"
+        }
+      ],
+      "sourceSha256": "0d4e85c1a904bf0f6fae0f670e0539bf276cae5b56b4910f2c84a9a2e498255e"
+    },
+    "nashi-obekty/steklyannye-peregorodki-domovoj/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/steklyannye-peregorodki-domovoj/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/steklyannye-peregorodki-domovoj/",
+      "title": "Стеклянные перегородки \"Домовой\" | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Стеклянные перегородки «Домовой»"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/steklyannye-peregorodki-domovoj/"
+        }
+      ],
+      "sourceSha256": "3a3d07fc2d7045a4a6e318991363f80a2acd378847927b8e837abe600156774e"
+    },
+    "nashi-obekty/steklyannye-peregorodki-i-zerkala-v-tts/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/steklyannye-peregorodki-i-zerkala-v-tts/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/steklyannye-peregorodki-i-zerkala-v-tts/",
+      "title": "Стеклянные перегородки и зеркала в ТЦ | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Стеклянные перегородки и зеркала в ТЦ"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/steklyannye-peregorodki-i-zerkala-v-tts/"
+        }
+      ],
+      "sourceSha256": "60bd2003ca1ad2aef3369357dab2a83e35a01114a969e67214b153f395dc93fc"
+    },
+    "nashi-obekty/steklyannye-poly-tripleks/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/steklyannye-poly-tripleks/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/steklyannye-poly-tripleks/",
+      "title": "Стеклянный пол триплекс | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Стеклянные полы триплекс"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/steklyannye-poly-tripleks/"
+        },
+        {
+          "name": "description",
+          "content": "Изготовление и установка стеклянных полов триплекс с подсветкой и без"
+        },
+        {
+          "name": "keywords",
+          "content": "Стеклянный пол,пол из стекла,пол триплекс"
+        }
+      ],
+      "sourceSha256": "af545fdc65d9577dfef3155747b2021e00463d7c26c2f97035f2097cb236c62a"
+    },
+    "nashi-obekty/stend-uralhim-na-pmef-2025/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/stend-uralhim-na-pmef-2025/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/stend-uralhim-na-pmef-2025/",
+      "title": "Стенд Уралхим на ПМЭФ 2025 | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Стенд Уралхим на ПМЭФ 2025"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/stend-uralhim-na-pmef-2025/"
+        }
+      ],
+      "sourceSha256": "01953f4de160a7329e3aca757ef354260298bd24af7ac3cefba21dface21d6c5"
+    },
+    "nashi-obekty/sushhevskij-val-d-49/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/sushhevskij-val-d-49/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/sushhevskij-val-d-49/",
+      "title": "Сущевский Вал, д. 49 | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Сущевский Вал, д. 49"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/sushhevskij-val-d-49/"
+        }
+      ],
+      "sourceSha256": "2a4907890791738f0ce982b27aa3bbb4e7f3e98d4c5ed53c54dfffeb9666e121"
+    },
+    "nashi-obekty/tambur-siti/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/tambur-siti/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/tambur-siti/",
+      "title": "Тамбур сити | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Тамбур сити"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/tambur-siti/"
+        },
+        {
+          "name": "description",
+          "content": "Стильный, светлый стеклянный тамбур. Выполнен в современном дизайне. Интересное сочетание массивных балок и легкого прозрачного стекла. Защищает от проникновения жары или холода в помещение."
+        }
+      ],
+      "sourceSha256": "edf0205ef3cd9c65f681d974bbf82ebf5b4849a68aafe0918255454da0ae14be"
+    },
+    "nashi-obekty/tmk-skolkovo/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/tmk-skolkovo/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/tmk-skolkovo/",
+      "title": "ТМК Сколково | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "ТМК Сколково"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/tmk-skolkovo/"
+        }
+      ],
+      "sourceSha256": "c2019bfbb5fd894ab11611a4154f521c902fd00a78a0920dfe84b1ad5de978eb"
+    },
+    "nashi-obekty/tri-zhilyh-kompleksa-v-himkah/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/tri-zhilyh-kompleksa-v-himkah/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/tri-zhilyh-kompleksa-v-himkah/",
+      "title": "Три жилых комплекса в Химках | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Три жилых комплекса в Химках"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/tri-zhilyh-kompleksa-v-himkah/"
+        },
+        {
+          "name": "description",
+          "content": "Произведено остекление в трех жилых комплексах в Химках. Благоустроены балконы и лоджии, установлены стеклопакеты. Наружный цвет рам — темно-коричневый. Особенность: выполнение работ на высоте."
+        }
+      ],
+      "sourceSha256": "550b372baba067660f98ac8f453420715c3d513cbe1a0d4c007fe82007af1d1b"
+    },
+    "nashi-obekty/tripleks-chasovnya-valaam/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/tripleks-chasovnya-valaam/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/tripleks-chasovnya-valaam/",
+      "title": "Триплекс часовня Валаам | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Триплекс часовня Валаам"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/tripleks-chasovnya-valaam/"
+        },
+        {
+          "name": "description",
+          "content": "Триплекс стекло из двух прозрачных закаленных восьмерок."
+        }
+      ],
+      "sourceSha256": "0352b82f5f62f0caa50fc5ca55035b8fa129098ba0c78dde11bd96b2ae1e9be0"
+    },
+    "nashi-obekty/trts-filion/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/trts-filion/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/trts-filion/",
+      "title": "ТРЦ Филион | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "ТРЦ Филион"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/trts-filion/"
+        }
+      ],
+      "sourceSha256": "2c3a4a23784a1cc1ac1b747e70eecf7732e1a7a59a399aef440a546fa48b6849"
+    },
+    "nashi-obekty/trts-groznyj-moll/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/trts-groznyj-moll/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/trts-groznyj-moll/",
+      "title": "ТРЦ Грозный Молл | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "ТРЦ Грозный Молл"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/trts-groznyj-moll/"
+        }
+      ],
+      "sourceSha256": "278877f579166249db5b7985fab70031f62757eeb4e6359e5aee2837eaccb77f"
+    },
+    "nashi-obekty/tselnosteklyannye-i-karkasnye-peregorodki/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/tselnosteklyannye-i-karkasnye-peregorodki/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/tselnosteklyannye-i-karkasnye-peregorodki/",
+      "title": "Цельностеклянные и каркасные перегородки. | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Цельностеклянные и каркасные перегородки."
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/tselnosteklyannye-i-karkasnye-peregorodki/"
+        },
+        {
+          "name": "description",
+          "content": "Поставка и монтаж - Раздвижные перегородки разделяющие переговорные комнаты"
+        }
+      ],
+      "sourceSha256": "23ee41ff0ef10292caa306124f13133b6be32a2c1518c2a8a1ee4fd74fffac9b"
+    },
+    "nashi-obekty/tsentr-mezhdunarodnoj-torgovli/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/tsentr-mezhdunarodnoj-torgovli/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/tsentr-mezhdunarodnoj-torgovli/",
+      "title": "Центр Международной Торговли | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Центр Международной Торговли"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/tsentr-mezhdunarodnoj-torgovli/"
+        }
+      ],
+      "sourceSha256": "56ea20cacf09baca0851e34fc8b9fa85a5acef3391bf3d0b244cb4b0981fe6b6"
+    },
+    "nashi-obekty/tss-peregorodka/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/tss-peregorodka/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/tss-peregorodka/",
+      "title": "Стеклянные перегородки | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "ЦС перегородка"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/tss-peregorodka/"
+        },
+        {
+          "name": "description",
+          "content": "Изготовление и монтаж стеклянных перегородок в Москве"
+        },
+        {
+          "name": "keywords",
+          "content": "Стеклянные перегородки,офисные перегородки,цельностеклянные перегородки"
+        }
+      ],
+      "sourceSha256": "0d216bcfc19519a891d57ba76fd4dec2c213f03a65e15b41bfeb7e5f92566547"
+    },
+    "nashi-obekty/tss-peregorodki-fora-bank/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/tss-peregorodki-fora-bank/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/tss-peregorodki-fora-bank/",
+      "title": "ЦС перегородки «ФОРА-Банк» | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "ЦС перегородки «ФОРА-Банк»"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/tss-peregorodki-fora-bank/"
+        }
+      ],
+      "sourceSha256": "b9b8827bd36736cd9cbda3131a90da2b0367ec132b511c29c595143b2ccc8b16"
+    },
+    "nashi-obekty/tsvetnoj-bulvar-25-str-3/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/tsvetnoj-bulvar-25-str-3/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/tsvetnoj-bulvar-25-str-3/",
+      "title": "Цветной бульвар, 25 стр.3 | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Цветной бульвар, 25 стр.3"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/tsvetnoj-bulvar-25-str-3/"
+        }
+      ],
+      "sourceSha256": "0d36a3987ee9f29a337a99d3f4e068e7a1471baa9aab16cf12f810eb05dc793e"
+    },
+    "nashi-obekty/tsvetnoj-bulvar-d-25/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/tsvetnoj-bulvar-d-25/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/tsvetnoj-bulvar-d-25/",
+      "title": "Цветной бульвар, д. 25 | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Цветной бульвар, д. 25"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/tsvetnoj-bulvar-d-25/"
+        }
+      ],
+      "sourceSha256": "5da9eb67ddef202b2821cdce03537beba106b140d4fa1a2f966a425aa54d6d34"
+    },
+    "nashi-obekty/tts-evropejskij/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/tts-evropejskij/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/tts-evropejskij/",
+      "title": "ТЦ Европейский | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "ТЦ Европейский"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/tts-evropejskij/"
+        }
+      ],
+      "sourceSha256": "0ef5e20676822837c93381f560822412cf30ba9a4aae64a4f616ce99c4e3616e"
+    },
+    "nashi-obekty/tts-filion/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/tts-filion/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/tts-filion/",
+      "title": "ТЦ Филион | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "ТЦ Филион"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/tts-filion/"
+        }
+      ],
+      "sourceSha256": "c491e175ff6d5b3a52b6076e5601e409e9cbc5adc9cd43f79523849cf8148b59"
+    },
+    "nashi-obekty/tts-karavan-bashi/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/tts-karavan-bashi/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/tts-karavan-bashi/",
+      "title": "ТЦ Караван Баши | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "ТЦ Караван Баши"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/tts-karavan-bashi/"
+        }
+      ],
+      "sourceSha256": "27dd6af65f0a5bbf629fb9e7c34491bda72c280f14bca60bd8b22b5425f16a6a"
+    },
+    "nashi-obekty/tts-l-siti/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/tts-l-siti/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/tts-l-siti/",
+      "title": "ТЦ L-Сити | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "ТЦ L-Сити"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/tts-l-siti/"
+        }
+      ],
+      "sourceSha256": "8b8eb96bfbe4f5b3babf44daede83a83e3b373392c7fc7dad86fa5108e190542"
+    },
+    "nashi-obekty/tts-mega-belaya-dacha/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/tts-mega-belaya-dacha/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/tts-mega-belaya-dacha/",
+      "title": "ТЦ Мега Белая Дача | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "ТЦ Мега Белая Дача"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/tts-mega-belaya-dacha/"
+        }
+      ],
+      "sourceSha256": "c54f971ac043a5c7593a5e3745cc480991e269077ae217f95955122f15b1ddbf"
+    },
+    "nashi-obekty/tts-sokolniki/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/tts-sokolniki/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/tts-sokolniki/",
+      "title": "ТЦ Сокольники | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "ТЦ Сокольники"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/tts-sokolniki/"
+        }
+      ],
+      "sourceSha256": "3327be1910b0623dcbba2781a1e96b184a34eeb4d114dffabf0f6c3d3fe9225c"
+    },
+    "nashi-obekty/tts-veshnyaki/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/tts-veshnyaki/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/tts-veshnyaki/",
+      "title": "ТЦ Вешняки | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "ТЦ Вешняки"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/tts-veshnyaki/"
+        }
+      ],
+      "sourceSha256": "49bb209824c3abb6d311239714915a4421492c44ca73f4873bb3a9e15ab8e261"
+    },
+    "nashi-obekty/tts-zelenopark/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/tts-zelenopark/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/tts-zelenopark/",
+      "title": "ТЦ Зеленопарк | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "ТЦ Зеленопарк"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/tts-zelenopark/"
+        }
+      ],
+      "sourceSha256": "747f6b8609d516451aa804260e3662da2b4d84ca1e4c8ee2427236fa297c1891"
+    },
+    "nashi-obekty/tts-zilart-moll/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/tts-zilart-moll/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/tts-zilart-moll/",
+      "title": "ТЦ Зиларт Молл | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "ТЦ Зиларт Молл"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/tts-zilart-moll/"
+        }
+      ],
+      "sourceSha256": "f124bfbabc1cd0b242af345ac71a48b142c8ae610802b978e6f5c00914fe60bc"
+    },
+    "nashi-obekty/uglichskij-syrodelnyj-molochnyj-zavod/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/uglichskij-syrodelnyj-molochnyj-zavod/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/uglichskij-syrodelnyj-molochnyj-zavod/",
+      "title": "Угличский сыродельный-молочный завод | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Угличский сыродельный-молочный завод"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/uglichskij-syrodelnyj-molochnyj-zavod/"
+        }
+      ],
+      "sourceSha256": "f4fafb69be73b68598c562808c752017fc223159305eb762e9a05c80de38b1a3"
+    },
+    "nashi-obekty/ul-3-ya-rybinskaya-d-18-str-4/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/ul-3-ya-rybinskaya-d-18-str-4/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/ul-3-ya-rybinskaya-d-18-str-4/",
+      "title": "Перегородки в офисе на 3-ей Рыбинской улице | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Перегородки в офисе на 3-ей Рыбинской улице"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/ul-3-ya-rybinskaya-d-18-str-4/"
+        }
+      ],
+      "sourceSha256": "7e4a200652f8cd5e26d701ef32aecb73c8ce94747fb02da946ca8072a9e1a954"
+    },
+    "nashi-obekty/ulyanovskij-lesopark-vl-1/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/ulyanovskij-lesopark-vl-1/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/ulyanovskij-lesopark-vl-1/",
+      "title": "Установка и изготовление стеклопакетов в центре эстетической косметологии | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Установка и изготовление стеклопакетов в центре эстетической косметологии"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/ulyanovskij-lesopark-vl-1/"
+        }
+      ],
+      "sourceSha256": "63810ee55546b904e78201a4f7084802a84ada616378d7d7e2268ded71729fa0"
+    },
+    "nashi-obekty/usadba-baryatinskih/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/usadba-baryatinskih/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/usadba-baryatinskih/",
+      "title": "Усадьба Барятинских | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Усадьба Барятинских"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/usadba-baryatinskih/"
+        }
+      ],
+      "sourceSha256": "801e31b1dfe8a7bf59ca28f2f4e54dd3ef98407f9e8b9e6fc10332ac75199613"
+    },
+    "nashi-obekty/vdnh/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/vdnh/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/vdnh/",
+      "title": "ВДНХ | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "ВДНХ"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/vdnh/"
+        }
+      ],
+      "sourceSha256": "cabc14d1c244cf55266a1e9a1c90bd4ca4e50ac708ec0415c43af00e8e8da9eb"
+    },
+    "nashi-obekty/voskresenskij-monastyr/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/voskresenskij-monastyr/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/voskresenskij-monastyr/",
+      "title": "Воскресенский Монастырь | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Воскресенский Монастырь"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/voskresenskij-monastyr/"
+        }
+      ],
+      "sourceSha256": "7d1f10dd7485002edf5b7095c0f8909ca1f301107ebfd880e7433b075a4b8411"
+    },
+    "nashi-obekty/zamena-zenitnogo-fonarya/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/zamena-zenitnogo-fonarya/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/zamena-zenitnogo-fonarya/",
+      "title": "Замена зенитного фонаря | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Замена зенитного фонаря"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/zamena-zenitnogo-fonarya/"
+        }
+      ],
+      "sourceSha256": "e190a796e7f80495f87128489bc228dfbba22e68430280f675f38fd8be66b3ce"
+    },
+    "nashi-obekty/zhiloe-zdanie/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/zhiloe-zdanie/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/zhiloe-zdanie/",
+      "title": "Жилое здание | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Жилое здание"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/zhiloe-zdanie/"
+        },
+        {
+          "name": "description",
+          "content": "Остекление жилого здания. Установка балконных ограждений и окон. В дизайне доминируют строгость линий и лаконичность. Балконы имеют остекление до пола. Высокие показатели светопроницаемости."
+        }
+      ],
+      "sourceSha256": "54ec88243ef804effc2a9cca30a2a735e6d64ff1b1488c4a54ebf57ed7d6eb69"
+    },
+    "nashi-obekty/zhk-balaklavskij/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/zhk-balaklavskij/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/zhk-balaklavskij/",
+      "title": "ЖК Балаклавский | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "ЖК Балаклавский"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/zhk-balaklavskij/"
+        }
+      ],
+      "sourceSha256": "f2bc4db93156b024f2688dcf566ecc1aa131bfb9f24c439867a2329a485d01d8"
+    },
+    "nashi-obekty/zhk-beregovoj-glavstroj/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/zhk-beregovoj-glavstroj/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/zhk-beregovoj-glavstroj/",
+      "title": "ЖК Береговой | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "ЖК Береговой"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/zhk-beregovoj-glavstroj/"
+        }
+      ],
+      "sourceSha256": "4bd0d6f27ec343f3be18b2118adcd7dc76347edb03749db7e2da2a0a07f7bc0e"
+    },
+    "nashi-obekty/zhk-bulvar-matrosa-zheleznyaka/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/zhk-bulvar-matrosa-zheleznyaka/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/zhk-bulvar-matrosa-zheleznyaka/",
+      "title": "ЖК Бульвар Матроса Железняка | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "ЖК Бульвар Матроса Железняка"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/zhk-bulvar-matrosa-zheleznyaka/"
+        }
+      ],
+      "sourceSha256": "7fa5361e46570b255737900cd0376d743bda030ed7128f5e0c15757a44a0d534"
+    },
+    "nashi-obekty/zhk-dyhanie/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/zhk-dyhanie/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/zhk-dyhanie/",
+      "title": "ЖК «Дыхание» | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "ЖК «Дыхание»"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/zhk-dyhanie/"
+        }
+      ],
+      "sourceSha256": "40a3f3ef5f84f7ebce0f6d8ee1e65ebc3be43f5d1ca10ecd9753c4f5c28a36fd"
+    },
+    "nashi-obekty/zhk-gorod-dejli/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/zhk-gorod-dejli/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/zhk-gorod-dejli/",
+      "title": "ЖК Город Дейли | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "ЖК Город Дейли"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/zhk-gorod-dejli/"
+        }
+      ],
+      "sourceSha256": "c2cda1cae791a7981d18faaf566c424551b7eedae63b66a28c46c841499ca2f9"
+    },
+    "nashi-obekty/zhk-level-amurskaya/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/zhk-level-amurskaya/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/zhk-level-amurskaya/",
+      "title": "ЖК Level Амурская | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "ЖК Level Амурская"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/zhk-level-amurskaya/"
+        }
+      ],
+      "sourceSha256": "27ae200e8b86bdb8a2881cf6a86f2782d8d1a7e2dfbaa9ec4faf2343198c4ade"
+    },
+    "nashi-obekty/zhk-litsa/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/zhk-litsa/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/zhk-litsa/",
+      "title": "ЖК Лица | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "ЖК Лица"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/zhk-litsa/"
+        }
+      ],
+      "sourceSha256": "3426d6e4ea4dddbf48338ba209672f7c8cee67e1b1dad433622848be65bfea54"
+    },
+    "nashi-obekty/zhk-mir-mitino/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/zhk-mir-mitino/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/zhk-mir-mitino/",
+      "title": "ЖК Мир Митино | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "ЖК Мир Митино"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/zhk-mir-mitino/"
+        }
+      ],
+      "sourceSha256": "126d0a6c17d18464b7f7bee0de761a491d949ab632b561e8e51521e36cdc5f95"
+    },
+    "nashi-obekty/zhk-na-prishvina/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/zhk-na-prishvina/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/zhk-na-prishvina/",
+      "title": "ЖК На Пришвина | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "ЖК На Пришвина"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/zhk-na-prishvina/"
+        }
+      ],
+      "sourceSha256": "03240dab3011767ec4cc7929e1b283366c7d5207034f1bb1ae9057cb6313f8c6"
+    },
+    "nashi-obekty/zhk-red-7/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/zhk-red-7/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/zhk-red-7/",
+      "title": "ЖК РЭД 7 | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "ЖК РЭД 7"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/zhk-red-7/"
+        }
+      ],
+      "sourceSha256": "d0ea72ac690fba5af22d7b9a6c6ae074028a789a4487b571d0f4feec2b2a0de0"
+    },
+    "nashi-obekty/zhk-schaste/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/zhk-schaste/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/zhk-schaste/",
+      "title": "ЖК Счастье | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "ЖК Счастье"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/zhk-schaste/"
+        }
+      ],
+      "sourceSha256": "3e08d46e7a2e13ad5dba9e81b913b0c245aed02f98ad855678a00b3ca82e4bf2"
+    },
+    "nashi-obekty/zimnij-sad/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/zimnij-sad/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/zimnij-sad/",
+      "title": "Зимний сад | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Зимний сад"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/zimnij-sad/"
+        }
+      ],
+      "sourceSha256": "bbd6b8294214b8772e74b80542615fa62a8a9804830967ab160f0e7a0c43c93f"
+    },
+    "nashi-obekty/znamenka-d-7/index.html": {
+      "source": "https://priorglass.ru/nashi-obekty/znamenka-d-7/",
+      "resolvedSource": "https://priorglass.ru/nashi-obekty/znamenka-d-7/",
+      "title": "Знаменка, д.7 | ПРИОРГЛАСС - стекольная компания",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Знаменка, д.7"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/nashi-obekty/znamenka-d-7/"
+        }
+      ],
+      "sourceSha256": "26633ada870cd874d31fc4e1456e4fd64eafbff1ec82e07a47ebde2f60435524"
+    },
+    "o-nas/index.html": {
+      "source": "https://priorglass.ru/o-nas/",
+      "resolvedSource": "https://priorglass.ru/o-nas/",
+      "title": "О нас - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "О нас"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/o-nas/"
+        },
+        {
+          "name": "description",
+          "content": "Стекольная компания «Приоргласс» — это многопрофильное профессиональное стекольное производство. Мы занимаемся переработкой листового стекла и зеркал, а также"
+        },
+        {
+          "name": "keywords",
+          "content": "приоргласс,priorglass,приор гласс,стекольная компания,стекольная мастерская,4957773354,9257773306,495 7773354,925 7773306,7773354,7773306,закалка стекла,триплекс,купить стекло"
+        }
+      ],
+      "sourceSha256": "81bb87d379174eaa47cb51f3824307be60a5dd4f29c744df34575d9b8343513f"
+    },
+    "o-nas/otzyvy-o-kompanii/index.html": {
+      "source": "https://priorglass.ru/o-nas/otzyvy-o-kompanii/",
+      "resolvedSource": "https://priorglass.ru/o-nas/otzyvy-o-kompanii/",
+      "title": "Отзывы о компании - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Отзывы о компании"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/o-nas/otzyvy-o-kompanii/"
+        },
+        {
+          "name": "description",
+          "content": "Отзывы клиентов о компании «Приоргласс»."
+        }
+      ],
+      "sourceSha256": "3438f72aaacc91e3e780ad9a86ea48bf0c3a7f188aecab8ad31287f74f1d31b4"
+    },
+    "o-nas/prays-list/index.html": {
+      "source": "https://priorglass.ru/o-nas/prays-list/",
+      "resolvedSource": "https://priorglass.ru/o-nas/prays-list/",
+      "title": "Прайс-лист на производство стекла с монтажом и без - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Прайс-лист"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/o-nas/prays-list/"
+        },
+        {
+          "name": "description",
+          "content": "Прайс-лист на производство стекла с монтажом и без. Цены на стеклянные перегородки, окна с монтажом. Стоимость производства различного вида стекла."
+        },
+        {
+          "name": "keywords",
+          "content": "стекла прайс,прайс лист +на стекло,стекло +и стеклоизделия прайс"
+        }
+      ],
+      "sourceSha256": "2e714b33b512ff131af2ec699824c1f67d7a3456c5fa32ee577d412c929cc9e2"
+    },
+    "o-nas/proizvodstvo/index.html": {
+      "source": "https://priorglass.ru/o-nas/proizvodstvo/",
+      "resolvedSource": "https://priorglass.ru/o-nas/proizvodstvo/",
+      "title": "Производство стекла - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Производство стекла"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/o-nas/proizvodstvo/"
+        },
+        {
+          "name": "description",
+          "content": "Оборудование для резки и обработки стекла для производителей перегородок, мебели, аквариумов, торгового оборудования, дверей."
+        },
+        {
+          "name": "keywords",
+          "content": "Закалка стекла,резка стекла,фацет,пескоструй,обработка кромки стекла,шлифовка,полировка,изготовление триплекса,изготовление стеклопакетов"
+        }
+      ],
+      "sourceSha256": "568c7a1005c0f03910ae083e61edcee4ed9fbc520352413a334ed61be1a094b3"
+    },
+    "o-nas/sertifikaty/index.html": {
+      "source": "https://priorglass.ru/o-nas/sertifikaty/",
+      "resolvedSource": "https://priorglass.ru/o-nas/sertifikaty/",
+      "title": "Сертификаты - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Сертификаты"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/o-nas/sertifikaty/"
+        },
+        {
+          "name": "description",
+          "content": "Сертификаты подтверждают право фирмы на производство и монтаж светопрозрачных конструкций, удостоверяют соответствие работ актуальным нормативам. Скан-копии документов размещены на сайте."
+        }
+      ],
+      "sourceSha256": "b87b6785650ad35dc1c4538ebf09d2080bad133d7fb5e36c2053fbe57a6a7a6c"
+    },
+    "o-nas/vakansii/index.html": {
+      "source": "https://priorglass.ru/o-nas/vakansii/",
+      "resolvedSource": "https://priorglass.ru/o-nas/vakansii/",
+      "title": "Вакансии компании - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Вакансии"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/o-nas/vakansii/"
+        },
+        {
+          "name": "description",
+          "content": "Работа в компании Приоргласс"
+        },
+        {
+          "name": "keywords",
+          "content": "Вакансия монтажника светопрозрачных конструкций"
+        }
+      ],
+      "sourceSha256": "b7be3f89c3fecd1eb034b29ba65e74e848b1c78636abc36b86907fc6d0df9017"
+    },
+    "osteklenie-zdanij/index.html": {
+      "source": "https://priorglass.ru/osteklenie-zdanij/",
+      "resolvedSource": "https://priorglass.ru/osteklenie-zdanij/",
+      "title": "Остекление зданий, цены на остекление фасада в Москве - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Остекление зданий"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/osteklenie-zdanij/"
+        },
+        {
+          "name": "description",
+          "content": "Остекление зданий и сооружений в Москве. Остекление фасадов зданий от производства стекла до монтажа по технологиям: спайдерная, структурная и т.д. Цены на фасадное остекление зданий за 1 м2 +7 (495) 777 33 54."
+        },
+        {
+          "name": "keywords",
+          "content": "остекление зданий,остекление фасадов зданий,фасадное остекление цена,фасадное остекление зданий,фасадное остекление цена за 1м2,купить фасадное остекление,фасадные системы остекления"
+        }
+      ],
+      "sourceSha256": "0e7fdf45560c60f0d160a614493299542e54b1f664896158fb1ebf3896fd3a3d"
+    },
+    "partneram/index.html": {
+      "source": "https://priorglass.ru/partneram/",
+      "resolvedSource": "https://priorglass.ru/partneram/",
+      "title": "Условия сотрудничества для дизайнеров, архитекторов, прорабов - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Партнерам"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/partneram/"
+        },
+        {
+          "name": "description",
+          "content": "Компания \"ПРИОРГЛАСС\" приглашает к сотрудничеству дизайнеров, архитекторов, прорабов."
+        },
+        {
+          "name": "keywords",
+          "content": "Условия для дизайнеров,условия для прорабов,условия для архитекторов"
+        }
+      ],
+      "sourceSha256": "1da4883d0cbf8533e5edc27966821987f8290116bd6fcf407bb7efd6b45cae49"
+    },
+    "presentation-deutch/index.html": {
+      "source": "https://priorglass.ru/presentation-deutch/",
+      "resolvedSource": "https://priorglass.ru/presentation-deutch/",
+      "title": "PRESENTATION Deutch - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "PRESENTATION Deutch"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/presentation-deutch/"
+        },
+        {
+          "name": "description",
+          "content": "PRIORGLASS ist eines der größten Produktionsunternehmen für die Verarbeitung von Flachglas. Der multidisziplinäre Produktionskomplex ermöglicht es, Arbeiten"
+        }
+      ],
+      "sourceSha256": "a941214ebd9b8a3a0cd790c1e52c35d6426950e881a6ec596783a53118d81a99"
+    },
+    "presentation-turkish/index.html": {
+      "source": "https://priorglass.ru/presentation-turkish/",
+      "resolvedSource": "https://priorglass.ru/presentation-turkish/",
+      "title": "PRESENTATION Turkish - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "PRESENTATION Turkish"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/presentation-turkish/"
+        },
+        {
+          "name": "description",
+          "content": "\"PRİORGLASS\" LTD. ŞTİ, cam levha işleme konusunda en büyük üretim şirketlerinden biridir. Çok yönlü üretim tesisi, çeşitli zorluk seviyesinde olan işlerin"
+        }
+      ],
+      "sourceSha256": "251488d3ea47c09844eee1210b87c5028b9d7147b04c07397699e9fe52b50f6e"
+    },
+    "presentation_china/index.html": {
+      "source": "https://priorglass.ru/presentation_china/",
+      "resolvedSource": "https://priorglass.ru/presentation_china/",
+      "title": "PRESENTATION 中文 - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "PRESENTATION 中文"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/presentation_china/"
+        },
+        {
+          "name": "description",
+          "content": "PRIORGLASS有限公司是最大的平板玻璃加工生产公司之一。多种类综合性的生产设备可以执行各种复杂程度的作业。 本公司拥有自主的生产和仓储设施，总面积超过5千平方米。 公司的主要业务方向：玻璃产品的生产、玻璃及铝结构产品的设计、半透明结构产品的安装。"
+        }
+      ],
+      "sourceSha256": "4e58c211a2166d4450c86d98e26b86328b6539f00517cb1c80f0a0b6efe4e65d"
+    },
+    "presentations-en/index.html": {
+      "source": "https://priorglass.ru/presentations-en/",
+      "resolvedSource": "https://priorglass.ru/presentations-en/",
+      "title": "PRESENTATIONS EN - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "PRESENTATIONS EN"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/presentations-en/"
+        },
+        {
+          "name": "description",
+          "content": "PRIORGLASS is one of the largest production companies for the processing of sheet glass. The multi-profile production complex allows performing work of"
+        }
+      ],
+      "sourceSha256": "5bb74ce541becbe98d8842d036c9fd7cfe04ac9b17d12da41bb35f63edc220d5"
+    },
+    "prozrachnoe-steklo/index.html": {
+      "source": "https://priorglass.ru/prozrachnoe-steklo/",
+      "resolvedSource": "https://priorglass.ru/prozrachnoe-steklo/",
+      "title": "Изготовление прозрачного стекла на заказ оптом и розницу - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Прозрачное стекло"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/prozrachnoe-steklo/"
+        },
+        {
+          "name": "description",
+          "content": "Изготовление стекол на заказ в розницу и оптом. Купить прозрачное (обычное) стекло по недорогим ценам, которые обеспечиваются тем, что мы являемся производителями стеклоизделий. Продажа стекла от 2 до 19 мм в Москве."
+        },
+        {
+          "name": "keywords",
+          "content": "купить стекло,цена обычого стекла,купить стекло в москве,изготовление стекла на заказ,дешовое стекло от произодителя"
+        }
+      ],
+      "sourceSha256": "e4314647540517a4dc15dc23ea10a50cbaadba869f139d5fbd0dccc65f00791b"
+    },
+    "stat-i/index.html": {
+      "source": "https://priorglass.ru/stat-i/",
+      "resolvedSource": "https://priorglass.ru/stat-i/",
+      "title": "Статьи - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Остекление бутиков и премиальных магазинов одежды: витрины, свет и комфорт покупателей"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/stat-i/osteklenie-butikov/"
+        },
+        {
+          "name": "description",
+          "content": "Статьи об использовании стекла в строительстве зданий и оформлении интерьеров, обработке и закалке материала, технологиях производства, критериях качества, применении светопрозрачных конструкций и пр."
+        }
+      ],
+      "sourceSha256": "82af7fc3f1eaeac7be959d1d8319612facf1a9775c729124974bddbfbeb98f40"
+    },
+    "steklyannye-peregorodki/index.html": {
+      "source": "https://priorglass.ru/steklyannye-peregorodki/",
+      "resolvedSource": "https://priorglass.ru/steklyannye-peregorodki/",
+      "title": "Стеклянные перегородки в Москве - купить, изготовление под ключ - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Стеклянные перегородки"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/steklyannye-peregorodki/"
+        },
+        {
+          "name": "description",
+          "content": "Стеклянные перегородки купить в Москве по выгодной цене от производителя. Проектирование, изготовление и монтаж стеклянных перегородок под ключ. Бесплатный выезд на объект, сжатые сроки, гарантия."
+        },
+        {
+          "name": "keywords",
+          "content": "стеклянные перегородки,перегородки из стекла,купить стеклянные перегородки,стеклянные перегородки на заказ,стеклянные перегородки москва"
+        }
+      ],
+      "sourceSha256": "e02b3eaa22f55eb99fb04f60642e886246aadf5ac22f33ea922cb28a6824b176"
+    },
+    "stoimost-izdelij-bez-montazha/index.html": {
+      "source": "https://priorglass.ru/stoimost-izdelij-bez-montazha/",
+      "resolvedSource": "https://priorglass.ru/stoimost-izdelij-bez-montazha/",
+      "title": "Стоимость изделий без монтажа - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Стоимость изделий без монтажа"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/stoimost-izdelij-bez-montazha/"
+        },
+        {
+          "name": "description",
+          "content": "Стоимость изделий без монтажа, стоимость закаленного стекла, стоимость стеклопакетов, стоимость стекла триплекс, стоимость стемалита, стоимость шелкографии"
+        },
+        {
+          "name": "keywords",
+          "content": "стоимость закаленного стекла,стоимость стеклопакетов,стоимость стекла триплекс,стоимость стемалита,стоимость шелкографии"
+        }
+      ],
+      "sourceSha256": "fa6b527e4dca24ac519a8bc7a6fcf0cef249198650b9b299f648849bcd635afb"
+    },
+    "stoimost-izdelij-s-montazhom/index.html": {
+      "source": "https://priorglass.ru/stoimost-izdelij-s-montazhom/",
+      "resolvedSource": "https://priorglass.ru/fasadnoe-osteklenie-zdanij/",
+      "title": "Стоимость изделий с монтажом - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Фасадное остекление зданий"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/fasadnoe-osteklenie-zdanij/"
+        },
+        {
+          "name": "description",
+          "content": "Стоимость стеклянных перегородок, стоимость стеклянных дверей, стоимость каркасных перегородок."
+        },
+        {
+          "name": "keywords",
+          "content": "Стоимость стеклянных перегородок,стоимость стеклянных дверей,стоимость каркасных перегородок."
+        }
+      ],
+      "sourceSha256": "0885e19e2325bdb7e8fec8fd1ec289e85e544933708058087e65141fa9094382"
+    },
+    "tripleks-steklo/index.html": {
+      "source": "https://priorglass.ru/tripleks-steklo/",
+      "resolvedSource": "https://priorglass.ru/tripleks-steklo/",
+      "title": "Закаленное стекло триплекс (изготовление, цены за 1м2)  - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Триплекс стекло"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/tripleks-steklo/"
+        },
+        {
+          "name": "description",
+          "content": "Изготовление триплекса происходит из нескольких стекол, соединенных полимерной пленкой. Стекло триплекс можно изготовить на заказ с цветной пленкой, закаленным стеклом или зеркалом."
+        },
+        {
+          "name": "keywords",
+          "content": "триплекс на заказ,закаленное стекло триплекс цена,триплекс цена 1м2,изготовление триплекса на заказ,триплекс купить,триплекс купить москва,триплекс стекло купить в москве"
+        }
+      ],
+      "sourceSha256": "ad70729c1b3b3be009a85f2254070b39bf42c45445ef36cd7ff3075fce9566b0"
+    },
+    "zakalennoe-steklo/index.html": {
+      "source": "https://priorglass.ru/zakalennoe-steklo/",
+      "resolvedSource": "https://priorglass.ru/zakalennoe-steklo/",
+      "title": "Закаленное стекло в Москве купить - цена за м2 каленого стекла, изготовление на заказ - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Закаленное стекло"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/zakalennoe-steklo/"
+        },
+        {
+          "name": "description",
+          "content": "Купить закаленное стекло по цене от 700 руб за м2 в компании «Приоргласс». Закаленное стекло на заказ по размерам в Москве от производителя. Толщина стекла от 4 до 12 мм. Доставка, резка, обработка, монтаж."
+        },
+        {
+          "name": "keywords",
+          "content": "закаленное стекло,каленое стекло,закаленное стекло купить,закаленное стекло на заказ по размерам,закаленное стекло цена"
+        }
+      ],
+      "sourceSha256": "7f11e8c0106ca2babcaac50cb7a84b6a51383ae80d77d7a25f41dc4f64755f08"
+    }
+  }
+}

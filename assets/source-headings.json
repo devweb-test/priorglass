@@ -1,0 +1,878 @@
+{
+  "scope": "H2 content from official source text; UI labels retain their appearance without heading semantics",
+  "uiLabels": [
+    "Ваш проект. Наше решение.",
+    "Объекты не найдены",
+    "Выберите тему",
+    "Все статьи",
+    "Другие объекты"
+  ],
+  "sharedSource": "https://priorglass.ru/",
+  "sharedHeadings": [
+    "Нас выбирают",
+    "Примеры работ",
+    "Как мы работаем"
+  ],
+  "pages": {
+    "index.html": {
+      "Оборудование нашего завода": {
+        "text": "Оборудование для закалки и обработки",
+        "source": "https://priorglass.ru/zakalennoe-steklo/"
+      }
+    },
+    "izgotovlenie-steklopaketov/index.html": {
+      "Виды стеклопакетов": {
+        "text": "Разновидности стеклопакетов",
+        "source": "https://priorglass.ru/izgotovlenie-steklopaketov/"
+      }
+    },
+    "kontakty/index.html": {
+      "Наши производства": {
+        "text": "Производство стекла",
+        "source": "https://priorglass.ru/kontakty/"
+      }
+    },
+    "o-nas/index.html": {
+      "Наш опыт — в ваших проектах": {
+        "text": "Наши стекла используются",
+        "source": "https://priorglass.ru/o-nas/"
+      },
+      "Собственное производство стекла": {
+        "text": "Профессиональное стекольное производство",
+        "source": "https://priorglass.ru/o-nas/"
+      },
+      "Качество и ответственность": {
+        "text": "Качество продукции",
+        "source": "https://priorglass.ru/o-nas/"
+      }
+    },
+    "o-nas/sertifikaty/index.html": {
+      "Документы компании": {
+        "text": "Сертификаты",
+        "source": "https://priorglass.ru/o-nas/sertifikaty/"
+      }
+    },
+    "nashi-obekty/cheremushkinskij-rynok/index.html": {
+      "О выполненных работах": {
+        "text": "Стоечно-ригельное остекление",
+        "source": "https://priorglass.ru/nashi-obekty/cheremushkinskij-rynok/"
+      }
+    },
+    "nashi-obekty/zhk-beregovoj-glavstroj/index.html": {
+      "О выполненных работах": {
+        "text": "Производство и поставка стеклопакетов",
+        "source": "https://priorglass.ru/nashi-obekty/zhk-beregovoj-glavstroj/"
+      }
+    },
+    "nashi-obekty/zhk-red-7/index.html": {
+      "О выполненных работах": {
+        "text": "Производство и монтаж ограждений цельностеклянных",
+        "source": "https://priorglass.ru/nashi-obekty/zhk-red-7/"
+      }
+    },
+    "nashi-obekty/futuro-park/index.html": {
+      "О выполненных работах": {
+        "text": "Ограждения из нержавейки со стеклом триплекс",
+        "source": "https://priorglass.ru/nashi-obekty/futuro-park/"
+      }
+    },
+    "nashi-obekty/zhk-na-prishvina/index.html": {
+      "О выполненных работах": {
+        "text": "СП с мультифункциональными стеклами Pilkington",
+        "source": "https://priorglass.ru/nashi-obekty/zhk-na-prishvina/"
+      }
+    },
+    "nashi-obekty/zhk-gorod-dejli/index.html": {
+      "О выполненных работах": {
+        "text": "ЖК Город Дейли",
+        "source": "https://priorglass.ru/nashi-obekty/zhk-gorod-dejli/"
+      }
+    },
+    "nashi-obekty/zhk-bulvar-matrosa-zheleznyaka/index.html": {
+      "О выполненных работах": {
+        "text": "Стоечно-ригельное остекление на системе Татпроф и ТБМ",
+        "source": "https://priorglass.ru/nashi-obekty/zhk-bulvar-matrosa-zheleznyaka/"
+      }
+    },
+    "nashi-obekty/zhk-mir-mitino/index.html": {
+      "О выполненных работах": {
+        "text": "Холодное остекление балконов с триплексом",
+        "source": "https://priorglass.ru/nashi-obekty/zhk-mir-mitino/"
+      }
+    },
+    "nashi-obekty/zhk-balaklavskij/index.html": {
+      "О выполненных работах": {
+        "text": "Холодное остекление балконов на системе Масттех",
+        "source": "https://priorglass.ru/nashi-obekty/zhk-balaklavskij/"
+      }
+    },
+    "nashi-obekty/zhk-schaste/index.html": {
+      "О выполненных работах": {
+        "text": "ЖК Счастье",
+        "source": "https://priorglass.ru/nashi-obekty/zhk-schaste/"
+      }
+    },
+    "nashi-obekty/trts-groznyj-moll/index.html": {
+      "О выполненных работах": {
+        "text": "Изготовление и установка витражей высотой 5500мм. Объем 15 000 м.кв.",
+        "source": "https://priorglass.ru/nashi-obekty/trts-groznyj-moll/"
+      }
+    },
+    "nashi-obekty/tts-karavan-bashi/index.html": {
+      "О выполненных работах": {
+        "text": "Монтаж ограждений из нержавейки и триплекса, 1-3 этажи",
+        "source": "https://priorglass.ru/nashi-obekty/tts-karavan-bashi/"
+      }
+    },
+    "nashi-obekty/tsvetnoj-bulvar-d-25/index.html": {
+      "О выполненных работах": {
+        "text": "Изготовление и установка ЦС перегородок 200 м2 и 19 дверей в зажимных коробках",
+        "source": "https://priorglass.ru/nashi-obekty/tsvetnoj-bulvar-d-25/"
+      }
+    },
+    "nashi-obekty/fns-na-horoshevskom-shosse/index.html": {
+      "О выполненных работах": {
+        "text": "Замена остекления",
+        "source": "https://priorglass.ru/nashi-obekty/fns-na-horoshevskom-shosse/"
+      }
+    },
+    "nashi-obekty/partijnyj-pereulok/index.html": {
+      "О выполненных работах": {
+        "text": "Монтаж стеклянных полов для студий",
+        "source": "https://priorglass.ru/nashi-obekty/partijnyj-pereulok/"
+      }
+    },
+    "nashi-obekty/metro-tyutchevskaya/index.html": {
+      "О выполненных работах": {
+        "text": "Облицовка каленным триплексом станции метро Тютчевская",
+        "source": "https://priorglass.ru/nashi-obekty/metro-tyutchevskaya/"
+      }
+    },
+    "nashi-obekty/novatek-v-g-murmansk/index.html": {
+      "О выполненных работах": {
+        "text": "Остекление в морском центре по выпуску платформ для плавучего завода по снижению газа",
+        "source": "https://priorglass.ru/nashi-obekty/novatek-v-g-murmansk/"
+      }
+    },
+    "nashi-obekty/obraztsova-11/index.html": {
+      "О выполненных работах": {
+        "text": "Монтаж перегородок",
+        "source": "https://priorglass.ru/nashi-obekty/obraztsova-11/"
+      }
+    },
+    "nashi-obekty/shkola-32/index.html": {
+      "О выполненных работах": {
+        "text": "Каркасные перегородки со стеклом металюкс",
+        "source": "https://priorglass.ru/nashi-obekty/shkola-32/"
+      }
+    },
+    "nashi-obekty/kashirskoe-shosse-d-31/index.html": {
+      "О выполненных работах": {
+        "text": "Установка каркасных перегородок с жалюзи",
+        "source": "https://priorglass.ru/nashi-obekty/kashirskoe-shosse-d-31/"
+      }
+    },
+    "nashi-obekty/moskovskoe-srednee-spetsialnoe-uchilishhe-olimpijskogo-rezerva-1/index.html": {
+      "О выполненных работах": {
+        "text": "Изготовление и заказ закладных консолей из нержавейки под козырьки",
+        "source": "https://priorglass.ru/nashi-obekty/moskovskoe-srednee-spetsialnoe-uchilishhe-olimpijskogo-rezerva-1/"
+      }
+    },
+    "nashi-obekty/zimnij-sad/index.html": {
+      "О выполненных работах": {
+        "text": "Зимний сад с раздвижными системами",
+        "source": "https://priorglass.ru/nashi-obekty/zimnij-sad/"
+      }
+    },
+    "nashi-obekty/dzhambo-dveri-i-portaly-iz-nerzhavejki/index.html": {
+      "О выполненных работах": {
+        "text": "Джамбо-двери и порталы из нержавейки",
+        "source": "https://priorglass.ru/nashi-obekty/dzhambo-dveri-i-portaly-iz-nerzhavejki/"
+      }
+    },
+    "nashi-obekty/bts-7-one/index.html": {
+      "О выполненных работах": {
+        "text": "Изготовление и установка ЦС перегородок в БЦ",
+        "source": "https://priorglass.ru/nashi-obekty/bts-7-one/"
+      }
+    },
+    "nashi-obekty/basmannyj-per-d-5/index.html": {
+      "О выполненных работах": {
+        "text": "Балконные ограждения в квартиру из стекла триплекс 10зак+10 зак на профиле",
+        "source": "https://priorglass.ru/nashi-obekty/basmannyj-per-d-5/"
+      }
+    },
+    "nashi-obekty/avtotsentr-moskva-tyanya/index.html": {
+      "О выполненных работах": {
+        "text": "Установка ЦС перегородок для Автоцентра китайских автомобилей",
+        "source": "https://priorglass.ru/nashi-obekty/avtotsentr-moskva-tyanya/"
+      }
+    },
+    "nashi-obekty/freezone/index.html": {
+      "О выполненных работах": {
+        "text": "Ограждение на опорном профиле, стекло 12 зак+ пленка 112 мкр. Поручень из нержавейки",
+        "source": "https://priorglass.ru/nashi-obekty/freezone/"
+      }
+    },
+    "nashi-obekty/moskovskij-metropoliten/index.html": {
+      "О выполненных работах": {
+        "text": "Изготовление щитов экранов для 30 станций",
+        "source": "https://priorglass.ru/nashi-obekty/moskovskij-metropoliten/"
+      }
+    },
+    "nashi-obekty/ul-3-ya-rybinskaya-d-18-str-4/index.html": {
+      "О выполненных работах": {
+        "text": "Изготовление и монтаж ЦС перегородок в офисе",
+        "source": "https://priorglass.ru/nashi-obekty/ul-3-ya-rybinskaya-d-18-str-4/"
+      }
+    },
+    "nashi-obekty/chastnyj-dom-v-d-nizimiha/index.html": {
+      "О выполненных работах": {
+        "text": "Установка стеклянных навесов 72 м2 на нулевой стойке в частном доме",
+        "source": "https://priorglass.ru/nashi-obekty/chastnyj-dom-v-d-nizimiha/"
+      }
+    },
+    "nashi-obekty/2-j-kvartal-kapotni/index.html": {
+      "О выполненных работах": {
+        "text": "Установка ограждений из нержавейки на пруду",
+        "source": "https://priorglass.ru/nashi-obekty/2-j-kvartal-kapotni/"
+      }
+    },
+    "nashi-obekty/letnee-kafe-v-parke-gorkogo/index.html": {
+      "О выполненных работах": {
+        "text": "Установка 200 м. пог. ограждений",
+        "source": "https://priorglass.ru/nashi-obekty/letnee-kafe-v-parke-gorkogo/"
+      }
+    },
+    "nashi-obekty/chastnyj-dom-v-d-tyumina/index.html": {
+      "О выполненных работах": {
+        "text": "Установка навеса из стекла триплекс 10+10 на брус в частном доме",
+        "source": "https://priorglass.ru/nashi-obekty/chastnyj-dom-v-d-tyumina/"
+      }
+    },
+    "nashi-obekty/nizhnij-novgorod-ul-varvarskaya/index.html": {
+      "О выполненных работах": {
+        "text": "Установка Джамбо витражей. Стойка-ригель Алютех",
+        "source": "https://priorglass.ru/nashi-obekty/nizhnij-novgorod-ul-varvarskaya/"
+      }
+    },
+    "nashi-obekty/tts-zelenopark/index.html": {
+      "О выполненных работах": {
+        "text": "ЦС перегородки 4200 мм, установка фрамуги на коннекторах Вектор с весом около 100 кг",
+        "source": "https://priorglass.ru/nashi-obekty/tts-zelenopark/"
+      }
+    },
+    "nashi-obekty/restoran-villa-pasta/index.html": {
+      "О выполненных работах": {
+        "text": "Установка ЦС перегородок",
+        "source": "https://priorglass.ru/nashi-obekty/restoran-villa-pasta/"
+      }
+    },
+    "nashi-obekty/uglichskij-syrodelnyj-molochnyj-zavod/index.html": {
+      "О выполненных работах": {
+        "text": "Установка ЦС перегородок с гнутым стеклом",
+        "source": "https://priorglass.ru/nashi-obekty/uglichskij-syrodelnyj-molochnyj-zavod/"
+      }
+    },
+    "nashi-obekty/trts-filion/index.html": {
+      "О выполненных работах": {
+        "text": "Остекление порталов лифта",
+        "source": "https://priorglass.ru/nashi-obekty/trts-filion/"
+      }
+    },
+    "nashi-obekty/brigadirskij-per-d-12/index.html": {
+      "О выполненных работах": {
+        "text": "Бригадирский пер., д.12",
+        "source": "https://priorglass.ru/nashi-obekty/brigadirskij-per-d-12/"
+      }
+    },
+    "nashi-obekty/chastnyj-dom-v-g-kostroma-2/index.html": {
+      "О выполненных работах": {
+        "text": "Частный дом в г. Кострома",
+        "source": "https://priorglass.ru/nashi-obekty/chastnyj-dom-v-g-kostroma-2/"
+      }
+    },
+    "nashi-obekty/chastnyj-dom-v-g-kostroma/index.html": {
+      "О выполненных работах": {
+        "text": "Ограждение балкона и террасы",
+        "source": "https://priorglass.ru/nashi-obekty/chastnyj-dom-v-g-kostroma/"
+      }
+    },
+    "nashi-obekty/bank-mkb-na-tsvetnom-bulvare/index.html": {
+      "О выполненных работах": {
+        "text": "Монтаж 2-х козырьков у центрального входа филиала банка МКБ",
+        "source": "https://priorglass.ru/nashi-obekty/bank-mkb-na-tsvetnom-bulvare/"
+      }
+    },
+    "nashi-obekty/2-ya-zvenigorodskaya-ulitsa-d-11/index.html": {
+      "О выполненных работах": {
+        "text": "Монтаж Джамбо пакетов",
+        "source": "https://priorglass.ru/nashi-obekty/2-ya-zvenigorodskaya-ulitsa-d-11/"
+      }
+    },
+    "nashi-obekty/ofis-v-bts-na-ul-8-marta/index.html": {
+      "О выполненных работах": {
+        "text": "Каркасная перегородка 2-ой витраж, 10 зак + дверь из МДФ",
+        "source": "https://priorglass.ru/nashi-obekty/ofis-v-bts-na-ul-8-marta/"
+      }
+    },
+    "nashi-obekty/mgtu-im-baumana/index.html": {
+      "О выполненных работах": {
+        "text": "Каркасные перегородки. Двойной витраж. Заполнение 10 закаленное",
+        "source": "https://priorglass.ru/nashi-obekty/mgtu-im-baumana/"
+      }
+    },
+    "nashi-obekty/tsentr-mezhdunarodnoj-torgovli/index.html": {
+      "О выполненных работах": {
+        "text": "Установка 100 душевых",
+        "source": "https://priorglass.ru/nashi-obekty/tsentr-mezhdunarodnoj-torgovli/"
+      }
+    },
+    "nashi-obekty/tts-sokolniki/index.html": {
+      "О выполненных работах": {
+        "text": "Установка перегородок магазинов",
+        "source": "https://priorglass.ru/nashi-obekty/tts-sokolniki/"
+      }
+    },
+    "nashi-obekty/sberavtoteh/index.html": {
+      "О выполненных работах": {
+        "text": "Установка и изготовление перегородок",
+        "source": "https://priorglass.ru/nashi-obekty/sberavtoteh/"
+      }
+    },
+    "nashi-obekty/ofis-mosenergosbyt/index.html": {
+      "О выполненных работах": {
+        "text": "Перегородки между столами в офисах",
+        "source": "https://priorglass.ru/nashi-obekty/ofis-mosenergosbyt/"
+      }
+    },
+    "nashi-obekty/peregorodka-s-logotipom/index.html": {
+      "О выполненных работах": {
+        "text": "Каркасная перегородка одинарный витраж с логотипом компании",
+        "source": "https://priorglass.ru/nashi-obekty/peregorodka-s-logotipom/"
+      }
+    },
+    "nashi-obekty/ofis-promsvyazbanka/index.html": {
+      "О выполненных работах": {
+        "text": "Установка каркасных перегородок",
+        "source": "https://priorglass.ru/nashi-obekty/ofis-promsvyazbanka/"
+      }
+    },
+    "nashi-obekty/otel-peresvet/index.html": {
+      "О выполненных работах": {
+        "text": "Остекление Бассейна",
+        "source": "https://priorglass.ru/nashi-obekty/otel-peresvet/"
+      }
+    },
+    "nashi-obekty/dinamovskaya-vl-1a/index.html": {
+      "О выполненных работах": {
+        "text": "Остекление бизнес-центра. Стоечно-ригельное остекление с системой ламелей",
+        "source": "https://priorglass.ru/nashi-obekty/dinamovskaya-vl-1a/"
+      }
+    },
+    "nashi-obekty/myasokombinat-eko/index.html": {
+      "О выполненных работах": {
+        "text": "Каркасная перегородка, двойной витраж, 5зак, матовая пленка",
+        "source": "https://priorglass.ru/nashi-obekty/myasokombinat-eko/"
+      }
+    },
+    "nashi-obekty/muzej-voenno-morskoj-slavy/index.html": {
+      "О выполненных работах": {
+        "text": "Установка закаленного стекла",
+        "source": "https://priorglass.ru/nashi-obekty/muzej-voenno-morskoj-slavy/"
+      }
+    },
+    "nashi-obekty/calona-svyazi-mts/index.html": {
+      "О выполненных работах": {
+        "text": "Монтаж стеклянной перегородки и стемалита",
+        "source": "https://priorglass.ru/nashi-obekty/calona-svyazi-mts/"
+      }
+    },
+    "nashi-obekty/biryusinka/index.html": {
+      "О выполненных работах": {
+        "text": "Работы по монтажу ограждений в кинотеатре",
+        "source": "https://priorglass.ru/nashi-obekty/biryusinka/"
+      }
+    },
+    "nashi-obekty/sushhevskij-val-d-49/index.html": {
+      "О выполненных работах": {
+        "text": "Установка душевых в фитнес-клубе",
+        "source": "https://priorglass.ru/nashi-obekty/sushhevskij-val-d-49/"
+      }
+    },
+    "nashi-obekty/tsvetnoj-bulvar-25-str-3/index.html": {
+      "О выполненных работах": {
+        "text": "ЦС перегородки, двери в коробах",
+        "source": "https://priorglass.ru/nashi-obekty/tsvetnoj-bulvar-25-str-3/"
+      }
+    },
+    "nashi-obekty/pirogovo/index.html": {
+      "О выполненных работах": {
+        "text": "Изготовление и монтаж ограждений из гнутого стекла",
+        "source": "https://priorglass.ru/nashi-obekty/pirogovo/"
+      }
+    },
+    "nashi-obekty/bolshoj-savvinskij-pereulok-12/index.html": {
+      "О выполненных работах": {
+        "text": "Изготовление и монтаж перегородок с жалюзи в офисе",
+        "source": "https://priorglass.ru/nashi-obekty/bolshoj-savvinskij-pereulok-12/"
+      }
+    },
+    "nashi-obekty/salon-leny-leninoj/index.html": {
+      "О выполненных работах": {
+        "text": "Изготовление и установка цельностеклянных перегородок с оклейкой матовой пленкой",
+        "source": "https://priorglass.ru/nashi-obekty/salon-leny-leninoj/"
+      }
+    },
+    "nashi-obekty/tts-mega-belaya-dacha/index.html": {
+      "О выполненных работах": {
+        "text": "Стеклянный гараж для автомобиля Ford",
+        "source": "https://priorglass.ru/nashi-obekty/tts-mega-belaya-dacha/"
+      }
+    },
+    "nashi-obekty/ulyanovskij-lesopark-vl-1/index.html": {
+      "О выполненных работах": {
+        "text": "Изготовление и установка стеклопакетов структурного остекления входной группы",
+        "source": "https://priorglass.ru/nashi-obekty/ulyanovskij-lesopark-vl-1/"
+      }
+    },
+    "nashi-obekty/zhk-dyhanie/index.html": {
+      "О выполненных работах": {
+        "text": "Изготовление козырьков с установкой на спайдеры",
+        "source": "https://priorglass.ru/nashi-obekty/zhk-dyhanie/"
+      }
+    },
+    "nashi-obekty/znamenka-d-7/index.html": {
+      "О выполненных работах": {
+        "text": "Работа под ключ. Цельностеклянные перегородки",
+        "source": "https://priorglass.ru/nashi-obekty/znamenka-d-7/"
+      }
+    },
+    "nashi-obekty/voskresenskij-monastyr/index.html": {
+      "О выполненных работах": {
+        "text": "Изготовление и монтаж стеклянных полов для Воскресенского Монастыря",
+        "source": "https://priorglass.ru/nashi-obekty/voskresenskij-monastyr/"
+      }
+    },
+    "nashi-obekty/vdnh/index.html": {
+      "О выполненных работах": {
+        "text": "Установка стеклянных козырьков на ВДНХ",
+        "source": "https://priorglass.ru/nashi-obekty/vdnh/"
+      }
+    },
+    "nashi-obekty/avtomobilnyj-tsentr-moskva/index.html": {
+      "О выполненных работах": {
+        "text": "Остекление купола атриума в Автомобильном центре «Москва»",
+        "source": "https://priorglass.ru/nashi-obekty/avtomobilnyj-tsentr-moskva/"
+      }
+    },
+    "nashi-obekty/pony-express/index.html": {
+      "О выполненных работах": {
+        "text": "Изготовили для Pony Express стекло триплекс с зеленой пленкой",
+        "source": "https://priorglass.ru/nashi-obekty/pony-express/"
+      }
+    },
+    "nashi-obekty/bts-yakor/index.html": {
+      "О выполненных работах": {
+        "text": "Изготовление и монтаж каркасных перегородок из алюминиевого профиля и стекла 8 мм закаленного",
+        "source": "https://priorglass.ru/nashi-obekty/bts-yakor/"
+      }
+    },
+    "nashi-obekty/dmitrovskie-kolbasy/index.html": {
+      "О выполненных работах": {
+        "text": "Изготовление и монтаж 130 м²  + оклейка матовой пленкой с рисунком цельностеклянных перегородок",
+        "source": "https://priorglass.ru/nashi-obekty/dmitrovskie-kolbasy/"
+      }
+    },
+    "nashi-obekty/zamena-zenitnogo-fonarya/index.html": {
+      "О выполненных работах": {
+        "text": "Замена зенитного фонаря на системе KRAUSS/KRF-50",
+        "source": "https://priorglass.ru/nashi-obekty/zamena-zenitnogo-fonarya/"
+      }
+    },
+    "nashi-obekty/zhk-level-amurskaya/index.html": {
+      "О выполненных работах": {
+        "text": "Изготовление и поставка стеклопакетов",
+        "source": "https://priorglass.ru/nashi-obekty/zhk-level-amurskaya/"
+      }
+    },
+    "nashi-obekty/park-zaryade/index.html": {
+      "О выполненных работах": {
+        "text": "Изготовление и установка в Парке Зарядье зенитных фонарей диаметром 2630 мм",
+        "source": "https://priorglass.ru/nashi-obekty/park-zaryade/"
+      }
+    },
+    "nashi-obekty/stend-uralhim-na-pmef-2025/index.html": {
+      "О выполненных работах": {
+        "text": "Стенд Уралхим на ПМЭФ 2025",
+        "source": "https://priorglass.ru/nashi-obekty/stend-uralhim-na-pmef-2025/"
+      }
+    },
+    "nashi-obekty/tmk-skolkovo/index.html": {
+      "О выполненных работах": {
+        "text": "Остекление лифтовых шахт Трубной Металлургической компании и облицовка фасадов композитом",
+        "source": "https://priorglass.ru/nashi-obekty/tmk-skolkovo/"
+      }
+    },
+    "nashi-obekty/tts-veshnyaki/index.html": {
+      "О выполненных работах": {
+        "text": "ТЦ Вешняки",
+        "source": "https://priorglass.ru/nashi-obekty/tts-veshnyaki/"
+      }
+    },
+    "nashi-obekty/tts-zilart-moll/index.html": {
+      "О выполненных работах": {
+        "text": "выполнено гнутое ограждение из осветленного триплекс 8+8 с поручнем",
+        "source": "https://priorglass.ru/nashi-obekty/tts-zilart-moll/"
+      }
+    },
+    "nashi-obekty/balchug/index.html": {
+      "О выполненных работах": {
+        "text": "Установка входных групп, карусельных дверей, раздвижных дверей",
+        "source": "https://priorglass.ru/nashi-obekty/balchug/"
+      }
+    },
+    "nashi-obekty/bashnya-gorod-stolits-bamboo-bar/index.html": {
+      "О выполненных работах": {
+        "text": "Башня город столиц. Bamboo.bar",
+        "source": "https://priorglass.ru/nashi-obekty/bashnya-gorod-stolits-bamboo-bar/"
+      }
+    },
+    "nashi-obekty/mossovet/index.html": {
+      "О выполненных работах": {
+        "text": "Изготовление мобильных зеркал 2400*1900 для Окружной общественный центр имени Моссовета",
+        "source": "https://priorglass.ru/nashi-obekty/mossovet/"
+      }
+    },
+    "nashi-obekty/ostanovki/index.html": {
+      "О выполненных работах": {
+        "text": "Остановки Москвы",
+        "source": "https://priorglass.ru/nashi-obekty/ostanovki/"
+      }
+    },
+    "nashi-obekty/restoran-razgar/index.html": {
+      "О выполненных работах": {
+        "text": "Осуществлён монтаж ограждений из стекла",
+        "source": "https://priorglass.ru/nashi-obekty/restoran-razgar/"
+      }
+    },
+    "nashi-obekty/sauny/index.html": {
+      "О выполненных работах": {
+        "text": "Изготовление и монтаж ЦС в сауну",
+        "source": "https://priorglass.ru/nashi-obekty/sauny/"
+      }
+    },
+    "nashi-obekty/tts-evropejskij/index.html": {
+      "О выполненных работах": {
+        "text": "ТЦ Европейский",
+        "source": "https://priorglass.ru/nashi-obekty/tts-evropejskij/"
+      }
+    },
+    "nashi-obekty/tts-filion/index.html": {
+      "О выполненных работах": {
+        "text": "Проводились масштабные работы в области изготовлений шахты лифта под ключ",
+        "source": "https://priorglass.ru/nashi-obekty/tts-filion/"
+      }
+    },
+    "nashi-obekty/kp-fedoskino-park/index.html": {
+      "О выполненных работах": {
+        "text": "Ластичное ограждение на точках из триплекса 5 grey Зак. +5 зак",
+        "source": "https://priorglass.ru/nashi-obekty/kp-fedoskino-park/"
+      }
+    },
+    "nashi-obekty/gefest-msk-metall/index.html": {
+      "О выполненных работах": {
+        "text": "Изготовление и поставка стеклопакетов",
+        "source": "https://priorglass.ru/nashi-obekty/gefest-msk-metall/"
+      }
+    },
+    "nashi-obekty/pavilon-solntse-moskvy-luminar/index.html": {
+      "О выполненных работах": {
+        "text": "Установка стемалита, зеркал, стеклянных полов",
+        "source": "https://priorglass.ru/nashi-obekty/pavilon-solntse-moskvy-luminar/"
+      }
+    },
+    "nashi-obekty/nak-im-chkalova/index.html": {
+      "О выполненных работах": {
+        "text": "Замена стеклянных элементов фасада",
+        "source": "https://priorglass.ru/nashi-obekty/nak-im-chkalova/"
+      }
+    },
+    "nashi-obekty/fk-krasnodar/index.html": {
+      "О выполненных работах": {
+        "text": "Остекление колонн и потолков на стадионе",
+        "source": "https://priorglass.ru/nashi-obekty/fk-krasnodar/"
+      }
+    },
+    "nashi-obekty/usadba-baryatinskih/index.html": {
+      "О выполненных работах": {
+        "text": "ГК Старт. Зенитные фонари",
+        "source": "https://priorglass.ru/nashi-obekty/usadba-baryatinskih/"
+      }
+    },
+    "nashi-obekty/restoran-v-ritz-carlton/index.html": {
+      "О выполненных работах": {
+        "text": "Ресторан в Ritz-Carlton",
+        "source": "https://priorglass.ru/nashi-obekty/restoran-v-ritz-carlton/"
+      }
+    },
+    "nashi-obekty/ilinskaya-ramenskoe/index.html": {
+      "О выполненных работах": {
+        "text": "Остекление станций РЖД и установка дверей из нержавейки",
+        "source": "https://priorglass.ru/nashi-obekty/ilinskaya-ramenskoe/"
+      }
+    },
+    "nashi-obekty/glemping/index.html": {
+      "О выполненных работах": {
+        "text": "Глэмпинг",
+        "source": "https://priorglass.ru/nashi-obekty/glemping/"
+      }
+    },
+    "nashi-obekty/shkola-v-mkr-novye-vatutinki/index.html": {
+      "О выполненных работах": {
+        "text": "Изготовление стеклопакетов для школы № 1392",
+        "source": "https://priorglass.ru/nashi-obekty/shkola-v-mkr-novye-vatutinki/"
+      }
+    },
+    "nashi-obekty/tts-l-siti/index.html": {
+      "О выполненных работах": {
+        "text": "ЦС перегородки и входные группы-рольставни",
+        "source": "https://priorglass.ru/nashi-obekty/tts-l-siti/"
+      }
+    },
+    "nashi-obekty/sports-ru/index.html": {
+      "О выполненных работах": {
+        "text": "Установка ЦС перегородок 300 м² для спортивного портала Спортс.ру",
+        "source": "https://priorglass.ru/nashi-obekty/sports-ru/"
+      }
+    },
+    "nashi-obekty/nochnoj-klub-hot-collection/index.html": {
+      "О выполненных работах": {
+        "text": "Изготовление и монтаж стеклянных ограждений и полов из нержавеющий стали и черного металла",
+        "source": "https://priorglass.ru/nashi-obekty/nochnoj-klub-hot-collection/"
+      }
+    },
+    "nashi-obekty/kp-suhanovo/index.html": {
+      "О выполненных работах": {
+        "text": "Изготовление и установка ограждений из закаленного стекла",
+        "source": "https://priorglass.ru/nashi-obekty/kp-suhanovo/"
+      }
+    },
+    "nashi-obekty/kp-golikovo/index.html": {
+      "О выполненных работах": {
+        "text": "Безрамное остекление беседки",
+        "source": "https://priorglass.ru/nashi-obekty/kp-golikovo/"
+      }
+    },
+    "nashi-obekty/steklyannye-ograzhdeniya/index.html": {
+      "О выполненных работах": {
+        "text": "Изготовление и монтаж стеклянных ограждений на точечные крепежи с полированным нержавеющим поручнем.",
+        "source": "https://priorglass.ru/nashi-obekty/steklyannye-ograzhdeniya/"
+      }
+    },
+    "nashi-obekty/ofis-prodazh/index.html": {
+      "О выполненных работах": {
+        "text": "Остекление офиса продаж с применением системы Vidnal F50, стеклопакеты 6зак-20-6ТорN+",
+        "source": "https://priorglass.ru/nashi-obekty/ofis-prodazh/"
+      }
+    },
+    "nashi-obekty/zhk-litsa/index.html": {
+      "О выполненных работах": {
+        "text": "Ограждение зоны лифтовых шахт на коннекторах из нержавейки",
+        "source": "https://priorglass.ru/nashi-obekty/zhk-litsa/"
+      }
+    },
+    "nashi-obekty/avilon-mersedes-zil/index.html": {
+      "О выполненных работах": {
+        "text": "Остекление шахты лифта каленым триплексом 6зак+6зак с помощью коннекторов из нержавейки",
+        "source": "https://priorglass.ru/nashi-obekty/avilon-mersedes-zil/"
+      }
+    },
+    "nashi-obekty/shkola-gbou-integral/index.html": {
+      "О выполненных работах": {
+        "text": "Комбинированная каркасная перегородка",
+        "source": "https://priorglass.ru/nashi-obekty/shkola-gbou-integral/"
+      }
+    },
+    "nashi-obekty/tss-peregorodki-fora-bank/index.html": {
+      "О выполненных работах": {
+        "text": "ЦС перегородки «ФОРА-Банк»",
+        "source": "https://priorglass.ru/nashi-obekty/tss-peregorodki-fora-bank/"
+      }
+    },
+    "nashi-obekty/steklyannye-peregorodki-i-zerkala-v-tts/index.html": {
+      "О выполненных работах": {
+        "text": "Установка ограждений и ЦС перегородок",
+        "source": "https://priorglass.ru/nashi-obekty/steklyannye-peregorodki-i-zerkala-v-tts/"
+      }
+    },
+    "nashi-obekty/steklyannye-peregorodki-domovoj/index.html": {
+      "О выполненных работах": {
+        "text": "Установка ЦС перегородок",
+        "source": "https://priorglass.ru/nashi-obekty/steklyannye-peregorodki-domovoj/"
+      }
+    },
+    "nashi-obekty/steklyannye-kozyrki/index.html": {
+      "О выполненных работах": {
+        "text": "Производство и монтаж козырьков",
+        "source": "https://priorglass.ru/nashi-obekty/steklyannye-kozyrki/"
+      }
+    },
+    "nashi-obekty/tss-peregorodka/index.html": {
+      "О выполненных работах": {
+        "text": "Изготовление и монтаж",
+        "source": "https://priorglass.ru/nashi-obekty/tss-peregorodka/"
+      }
+    },
+    "nashi-obekty/steklyannye-poly-tripleks/index.html": {
+      "О выполненных работах": {
+        "text": "Изготовление и монтаж",
+        "source": "https://priorglass.ru/nashi-obekty/steklyannye-poly-tripleks/"
+      }
+    },
+    "nashi-obekty/razdvizhnye-alyuminievye-peregorodki/index.html": {
+      "О выполненных работах": {
+        "text": "Изготовление и установка",
+        "source": "https://priorglass.ru/nashi-obekty/razdvizhnye-alyuminievye-peregorodki/"
+      }
+    },
+    "nashi-obekty/tselnosteklyannye-i-karkasnye-peregorodki/index.html": {
+      "О выполненных работах": {
+        "text": "Поставка и монтаж",
+        "source": "https://priorglass.ru/nashi-obekty/tselnosteklyannye-i-karkasnye-peregorodki/"
+      }
+    },
+    "nashi-obekty/tripleks-chasovnya-valaam/index.html": {
+      "О выполненных работах": {
+        "text": "Поставка и монтаж",
+        "source": "https://priorglass.ru/nashi-obekty/tripleks-chasovnya-valaam/"
+      }
+    },
+    "nashi-obekty/tambur-siti/index.html": {
+      "О выполненных работах": {
+        "text": "Поставка и монтаж",
+        "source": "https://priorglass.ru/nashi-obekty/tambur-siti/"
+      }
+    },
+    "nashi-obekty/magazin-vesta/index.html": {
+      "О выполненных работах": {
+        "text": "Поставка и монтаж",
+        "source": "https://priorglass.ru/nashi-obekty/magazin-vesta/"
+      }
+    },
+    "nashi-obekty/oao-belagroprombank/index.html": {
+      "О выполненных работах": {
+        "text": "Поставка и монтаж",
+        "source": "https://priorglass.ru/nashi-obekty/oao-belagroprombank/"
+      }
+    },
+    "nashi-obekty/bassejn/index.html": {
+      "О выполненных работах": {
+        "text": "Поставка и монтаж",
+        "source": "https://priorglass.ru/nashi-obekty/bassejn/"
+      }
+    },
+    "nashi-obekty/dom-kultury/index.html": {
+      "О выполненных работах": {
+        "text": "Ригельно-стоечное остекление",
+        "source": "https://priorglass.ru/nashi-obekty/dom-kultury/"
+      }
+    },
+    "nashi-obekty/bps-bank/index.html": {
+      "О выполненных работах": {
+        "text": "Поставка и монтаж",
+        "source": "https://priorglass.ru/nashi-obekty/bps-bank/"
+      }
+    },
+    "nashi-obekty/sberbank/index.html": {
+      "О выполненных работах": {
+        "text": "Поставка и монтаж",
+        "source": "https://priorglass.ru/nashi-obekty/sberbank/"
+      }
+    },
+    "nashi-obekty/administrativnoe-zdanie/index.html": {
+      "О выполненных работах": {
+        "text": "Поставка и монтаж",
+        "source": "https://priorglass.ru/nashi-obekty/administrativnoe-zdanie/"
+      }
+    },
+    "nashi-obekty/zhiloe-zdanie/index.html": {
+      "О выполненных работах": {
+        "text": "Поставка и монтаж",
+        "source": "https://priorglass.ru/nashi-obekty/zhiloe-zdanie/"
+      }
+    },
+    "nashi-obekty/detskij-sad-na-dmitrovskom-shosse/index.html": {
+      "О выполненных работах": {
+        "text": "Поставка и монтаж",
+        "source": "https://priorglass.ru/nashi-obekty/detskij-sad-na-dmitrovskom-shosse/"
+      }
+    },
+    "nashi-obekty/tri-zhilyh-kompleksa-v-himkah/index.html": {
+      "О выполненных работах": {
+        "text": "Поставка и монтаж",
+        "source": "https://priorglass.ru/nashi-obekty/tri-zhilyh-kompleksa-v-himkah/"
+      }
+    },
+    "nashi-obekty/pol-steklyannyj/index.html": {
+      "О выполненных работах": {
+        "text": "Поставка и монтаж",
+        "source": "https://priorglass.ru/nashi-obekty/pol-steklyannyj/"
+      }
+    },
+    "nashi-obekty/oblitsovka-avtotsentr/index.html": {
+      "О выполненных работах": {
+        "text": "Поставка и монтаж",
+        "source": "https://priorglass.ru/nashi-obekty/oblitsovka-avtotsentr/"
+      }
+    },
+    "nashi-obekty/lestnitsa-bronza/index.html": {
+      "О выполненных работах": {
+        "text": "Поставка и монтаж",
+        "source": "https://priorglass.ru/nashi-obekty/lestnitsa-bronza/"
+      }
+    },
+    "nashi-obekty/kozyrki-pavlovskaya-sloboda/index.html": {
+      "О выполненных работах": {
+        "text": "Поставка и монтаж",
+        "source": "https://priorglass.ru/nashi-obekty/kozyrki-pavlovskaya-sloboda/"
+      }
+    },
+    "nashi-obekty/domino-oblitsovka-bsg/index.html": {
+      "О выполненных работах": {
+        "text": "Поставка и монтаж",
+        "source": "https://priorglass.ru/nashi-obekty/domino-oblitsovka-bsg/"
+      }
+    },
+    "nashi-obekty/karkaska-stomatologiya-shhelkunchik/index.html": {
+      "О выполненных работах": {
+        "text": "Алюминиевые каркасные перегородки",
+        "source": "https://priorglass.ru/nashi-obekty/karkaska-stomatologiya-shhelkunchik/"
+      }
+    },
+    "nashi-obekty/3-ograzhdeniya/index.html": {
+      "О выполненных работах": {
+        "text": "Ограждения из нержавейки со стеклом",
+        "source": "https://priorglass.ru/nashi-obekty/3-ograzhdeniya/"
+      }
+    },
+    "nashi-obekty/detskij-sajd-stemalit/index.html": {
+      "О выполненных работах": {
+        "text": "Поставка и монтаж",
+        "source": "https://priorglass.ru/nashi-obekty/detskij-sajd-stemalit/"
+      }
+    },
+    "nashi-obekty/gnutaya-peregorodka/index.html": {
+      "О выполненных работах": {
+        "text": "Поставка и монтаж",
+        "source": "https://priorglass.ru/nashi-obekty/gnutaya-peregorodka/"
+      }
+    },
+    "nashi-obekty/magazin-adidas/index.html": {
+      "О выполненных работах": {
+        "text": "Производство, облицовка",
+        "source": "https://priorglass.ru/nashi-obekty/magazin-adidas/"
+      }
+    }
+  }
+}

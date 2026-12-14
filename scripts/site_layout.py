@@ -34,6 +34,10 @@ def sync_page_layout(path):
     text = path.read_text()
     from site_links import company_links
     text = company_links(text, path)
+    from source_seo import sync_source_seo
+    text = sync_source_seo(text, path)
+    from source_headings import sync_source_headings
+    text = sync_source_headings(text, path)
     soup = BeautifulSoup(text, 'html.parser')
     old = soup.select_one('.partition-breadcrumbs,.portfolio-breadcrumbs,.breadcrumbs-wrapper')
     if old:
