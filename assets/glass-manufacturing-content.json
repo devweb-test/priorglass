@@ -1,0 +1,260 @@
+{
+  "source": "https://priorglass.ru/proizvodstvo-izdelij-iz-stekla/",
+  "title": "Производство изделий из стекла",
+  "introHtml": "<p>Уважаемые Партнеры, компания «Приоргласс» осуществляет производство следующих видов стеклоизделий:</p>",
+  "cards": [
+    {
+      "index": 0,
+      "title": "Стеклопакеты",
+      "href": "../izgotovlenie-steklopaketov/index.html",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/img_1.png",
+      "status": 200,
+      "resolved": "https://priorglass.ru/izgotovlenie-steklopaketov/",
+      "sourceHref": "https://priorglass.ru/izgotovlenie-steklopaketov/"
+    },
+    {
+      "index": 1,
+      "title": "Стемалит",
+      "href": "https://priorglass.ru/steklo-stemalit/",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/img_4.png",
+      "status": 200,
+      "resolved": "https://priorglass.ru/steklo-stemalit/",
+      "sourceHref": "https://priorglass.ru/steklo-stemalit/"
+    },
+    {
+      "index": 2,
+      "title": "Закаленное стекло",
+      "href": "../zakalennoe-steklo/index.html",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/img_2.png",
+      "status": 200,
+      "resolved": "https://priorglass.ru/zakalennoe-steklo/",
+      "sourceHref": "https://priorglass.ru/zakalennoe-steklo/"
+    },
+    {
+      "index": 3,
+      "title": "Гнутое стекло",
+      "href": "https://priorglass.ru/steklo/gnutoe-steklo/",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/img_8.png",
+      "status": 200,
+      "resolved": "https://priorglass.ru/steklo/gnutoe-steklo/",
+      "sourceHref": "https://priorglass.ru/gnutoe-steklo/"
+    },
+    {
+      "index": 4,
+      "title": "Триплекс",
+      "href": "../tripleks-steklo/index.html",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/img_3.png",
+      "status": 200,
+      "resolved": "https://priorglass.ru/tripleks-steklo/",
+      "sourceHref": "https://priorglass.ru/tripleks-steklo/"
+    },
+    {
+      "index": 5,
+      "title": "Энергосберегающее стекло",
+      "href": "https://priorglass.ru/steklo/yenergosberegayushhee-steklo/",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/img_16-175x135.png",
+      "status": 200,
+      "resolved": "https://priorglass.ru/steklo/yenergosberegayushhee-steklo/",
+      "sourceHref": "https://priorglass.ru/yenergosberegayushhee-steklo/"
+    },
+    {
+      "index": 6,
+      "title": "Зеркало",
+      "href": "https://priorglass.ru/zerkalo/",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/zerkalo.png",
+      "status": 200,
+      "resolved": "https://priorglass.ru/zerkalo/",
+      "sourceHref": "https://priorglass.ru/zerkalo/",
+      "photo": {
+        "path": "assets/articles/topic-mirrors-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 7,
+      "title": "Прозрачное стекло",
+      "href": "../prozrachnoe-steklo/index.html",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/Prozrachnoe_steklo.png",
+      "status": 200,
+      "resolved": "https://priorglass.ru/prozrachnoe-steklo/",
+      "sourceHref": "https://priorglass.ru/prozrachnoe-steklo/",
+      "photo": {
+        "path": "assets/clear/clear-glass-sample-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 8,
+      "title": "Шелкография",
+      "href": "https://priorglass.ru/shelkografiya-na-stekle/",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/Shelkografiya.png",
+      "status": 200,
+      "resolved": "https://priorglass.ru/shelkografiya-na-stekle/",
+      "sourceHref": "https://priorglass.ru/shelkografiya-na-stekle/",
+      "photo": {
+        "path": "assets/glass-manufacturing/silk-screen-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 9,
+      "title": "Противопожарное стекло",
+      "href": "https://priorglass.ru/protivopozharnoe-steklo/",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/Protivopozharnoe_steklo.png",
+      "status": 200,
+      "resolved": "https://priorglass.ru/protivopozharnoe-steklo/",
+      "sourceHref": "https://priorglass.ru/protivopozharnoe-steklo/",
+      "photo": {
+        "path": "assets/glass-catalog/fire-glass-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 10,
+      "title": "Осветленное стекло (Оптивайт)",
+      "href": "https://priorglass.ru/optivayt/",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/Osvetlennoe_steklo.png",
+      "status": 200,
+      "resolved": "https://priorglass.ru/optivayt/",
+      "sourceHref": "https://priorglass.ru/optivayt/",
+      "photo": {
+        "path": "assets/tempered/glass-optiwhite-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 11,
+      "title": "Мателак",
+      "href": "https://priorglass.ru/steklo/matelac/",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/Metallik_steklo.png",
+      "status": 200,
+      "resolved": "https://priorglass.ru/steklo/matelac/",
+      "sourceHref": "https://priorglass.ru/matelac/",
+      "photo": {
+        "path": "assets/glass-manufacturing/matte-painted-glass-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 12,
+      "title": "Матовое стекло",
+      "href": "https://priorglass.ru/steklo/matovoe-steklo/",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/Matovoe_steklo.png",
+      "status": 200,
+      "resolved": "https://priorglass.ru/steklo/matovoe-steklo/",
+      "sourceHref": "https://priorglass.ru/matovoe-steklo/",
+      "photo": {
+        "path": "assets/tempered/glass-frosted-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 13,
+      "title": "Лакобель",
+      "href": "https://priorglass.ru/steklo/lakobel/",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/Lakobel.png",
+      "status": 200,
+      "resolved": "https://priorglass.ru/steklo/lakobel/",
+      "sourceHref": "https://priorglass.ru/lakobel/",
+      "photo": {
+        "path": "assets/prices/stemalite-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 14,
+      "title": "Цветное стекло",
+      "href": "https://priorglass.ru/cvetnoe-steklo/",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/Cvetnoe_steklo.png",
+      "status": 200,
+      "resolved": "https://priorglass.ru/cvetnoe-steklo/",
+      "sourceHref": "https://priorglass.ru/cvetnoe-steklo/",
+      "photo": {
+        "path": "assets/glass-catalog/decorative-glass-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 15,
+      "title": "Бронестекло",
+      "href": "https://priorglass.ru/bronirovannoe-steklo/",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/Brone_steklo.png",
+      "status": 200,
+      "resolved": "https://priorglass.ru/bronirovannoe-steklo/",
+      "sourceHref": "https://priorglass.ru/bronirovannoe-steklo/",
+      "photo": {
+        "path": "assets/triplex/sentryglas-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 16,
+      "title": "Армированное стекло",
+      "href": "https://priorglass.ru/armirovannoe-steklo/",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/Armirovannoe_steklo.png",
+      "status": 200,
+      "resolved": "https://priorglass.ru/armirovannoe-steklo/",
+      "sourceHref": "https://priorglass.ru/armirovannoe-steklo/",
+      "photo": {
+        "path": "assets/glass-catalog/wired-glass-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 17,
+      "title": "Фасадное остекление с каркасом из алюминия",
+      "href": "../osteklenie-zdanij/index.html",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/Fasadnoe-osteklenie-s-karkasom-iz-alyuminiya-300x208.jpg",
+      "status": 200,
+      "resolved": "https://priorglass.ru/osteklenie-zdanij/",
+      "sourceHref": "https://priorglass.ru/osteklenie-zdanij/",
+      "photo": {
+        "path": "assets/portfolio/ca2572645fc82e1a.webp",
+        "width": 1800,
+        "height": 1350
+      }
+    }
+  ],
+  "hero": {
+    "path": "assets/glass-manufacturing/manufacturing-hero-hd.webp",
+    "width": 1536,
+    "height": 1024
+  },
+  "generation": [
+    {
+      "name": "manufacturing-hero",
+      "mode": "built-in imagegen",
+      "prompt": "Photorealistic professional industrial photograph for a premium architectural glass manufacturer. A bright immaculate modern glass fabrication workshop, three-quarter view of a precision glass processing workbench and an idle CNC edge polishing machine, large clear flat glass sheet supported horizontally on the protected work surface, neat upright glass panels in a padded rack behind, a few polished rectangular clear and satin colored glass samples on a separate side surface. Physically plausible equipment and glass supports, refined cool pale cyan and grey palette, natural daylight through tall factory windows, crisp material edges and believable reflections, excellent sharp industrial product photography. Horizontal 3:2 composition, no workers, no text, no labels, no logos or watermark. Do not depict floating glass, broken glass, or unsafe unsupported sheets.",
+      "path": "assets/glass-manufacturing/manufacturing-hero-hd.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "name": "matte-painted-glass",
+      "mode": "built-in imagegen",
+      "prompt": "Premium photorealistic studio photograph of opaque satin back-painted decorative glass samples, the type of material used for matte colored glass cabinetry. Three substantial rectangular panels in soft sage green, warm ivory and charcoal grey safely upright in discreet grooves in a pale grey display plinth. The broad front surfaces must be opaque and matte satin, absolutely not transparent and not mirror gloss. Subtle real green polished glass edges remain visible. Soft diffused window daylight, clean pale blue grey seamless background, close three-quarter product view, precise realistic material texture, horizontal 3:2 composition with comfortable margins, no text, no labels, no logos, no watermark.",
+      "path": "assets/glass-manufacturing/matte-painted-glass-hd.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "name": "silk-screen",
+      "mode": "built-in imagegen",
+      "prompt": "Premium photorealistic architectural glass product photography, a clear rectangular glass panel with a sharp uniform white ceramic frit silk-screen pattern of small evenly spaced dots printed on one surface, physically visible clear glass between opaque white dots. The sheet stands safely upright on two discreet padded supports on a pale cool grey studio surface. Close three-quarter angle showing polished green glass edge, softly blurred neutral architectural background visible through the glass. Crisp precise screen-print dot pattern rather than random frosted texture. Horizontal 3:2 composition, restrained pale cyan and grey palette, high detail, no writing, no logos, no labels, no watermark, no people.",
+      "path": "assets/glass-manufacturing/silk-screen-hd.webp",
+      "width": 1536,
+      "height": 1024
+    }
+  ]
+}

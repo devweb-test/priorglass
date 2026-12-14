@@ -4482,6 +4482,38 @@
         }
       ],
       "sourceSha256": "261ec8ddabf5603d80765a5286f6faaa16ad85e84a97859af4fd71dac8a50217"
+    },
+    "proizvodstvo-izdelij-iz-stekla/index.html": {
+      "source": "https://priorglass.ru/proizvodstvo-izdelij-iz-stekla/",
+      "resolvedSource": "https://priorglass.ru/proizvodstvo-izdelij-iz-stekla/",
+      "title": "Изделия из стекла в Москве, изготовление на заказ - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Производство изделий из стекла"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/proizvodstvo-izdelij-iz-stekla/"
+        },
+        {
+          "name": "description",
+          "content": "Производство изделий из стекла от компании «Приоргласс» в Москве. Изготовление стеклоизделий на заказ. Каталог с ценами и фото. Оставить заявку на расчет."
+        },
+        {
+          "name": "keywords",
+          "content": "изделия из стекла,изделия из стекла на заказ,изготовление изделий из стекла,производство изделий из стекла"
+        }
+      ],
+      "sourceSha256": "c39e31762d8a6f63e9951b220285583bf2ceb11b3a03a57856d37c58daa19e4d"
     }
   }
 }

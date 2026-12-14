@@ -9,7 +9,7 @@ from bs4 import BeautifulSoup
 ROOT = Path(__file__).resolve().parents[1]
 STANDARD_SLUGS = {'o-nas', 'kontakty', 'nashi-obekty', 'presentations-en', 'presentation-turkish', 'presentation-deutch', 'presentation_china', 'o-nas/prays-list', 'stoimost-izdelij-bez-montazha', 'stoimost-izdelij-s-montazhom'}
 STANDARD_SLUGS.update({'dostavka', 'partneram', 'o-nas/proizvodstvo', 'o-nas/sertifikaty', 'o-nas/otzyvy-o-kompanii', 'o-nas/vakansii'})
-STANDARD_SLUGS.update({'stat-i', 'prozrachnoe-steklo', 'prozrachnoe-steklo/steklo-optom'})
+STANDARD_SLUGS.update({'stat-i', 'prozrachnoe-steklo', 'prozrachnoe-steklo/steklo-optom', 'proizvodstvo-izdelij-iz-stekla'})
 from site_links import GLASS_THICKNESS_SLUGS
 STANDARD_SLUGS.update(GLASS_THICKNESS_SLUGS)
 

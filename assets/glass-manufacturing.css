@@ -1,0 +1,21 @@
+/* Glass products catalogue keeps its two original groups within the shared design. */
+.glass-manufacturing-page .eyebrow{text-transform:uppercase}
+.manufacturing-feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.manufacturing-feature{position:relative;display:flex;align-items:center;gap:22px;min-width:0;padding:30px 28px;border:0;border-radius:22px;background:#eefaff;box-shadow:0 4px 15px #12627c03;transition:box-shadow .25s}
+.manufacturing-feature .partition-icon{flex-shrink:0}
+.manufacturing-feature .visual-h3{font-size:23px;line-height:1.45;letter-spacing:-.4px;overflow-wrap:anywhere;flex:1;min-width:0}
+.manufacturing-feature-arrow{color:var(--teal);flex-shrink:0;display:grid;place-items:center}
+.manufacturing-photo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:40px}
+.manufacturing-card{display:flex;flex-direction:column;min-width:0;overflow:hidden;border:0;border-radius:24px;background:#eefaff;box-shadow:0 4px 15px #12627c03;transition:box-shadow .25s}
+.manufacturing-feature:hover,.manufacturing-card:hover{box-shadow:0 12px 25px #12627c10}
+.manufacturing-card-photo{aspect-ratio:3/2;overflow:hidden;background:#e6f4f9}
+.manufacturing-card-photo img{display:block;width:100%;height:100%;object-fit:cover;transform:none}
+.manufacturing-card-caption{display:flex;align-items:center;justify-content:space-between;gap:20px;flex:1;min-height:110px;padding:27px 28px}
+.manufacturing-card-caption .visual-h3{font-size:25px;line-height:1.4;letter-spacing:-.5px;overflow-wrap:anywhere}
+.manufacturing-card-arrow{flex-shrink:0;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#e2f1d7;color:var(--teal)}
+@media(max-width:1250px){.manufacturing-feature{gap:17px;padding:26px 23px}.manufacturing-feature .visual-h3{font-size:21px}.manufacturing-photo-grid{gap:24px}.manufacturing-card-caption{padding:25px 24px}.manufacturing-card-caption .visual-h3{font-size:23px}}
+@media(max-width:1050px){.manufacturing-feature-grid,.manufacturing-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.manufacturing-feature .visual-h3{font-size:24px}}
+@media(max-width:800px){.manufacturing-feature{display:grid;grid-template-columns:minmax(0,1fr) auto}.manufacturing-feature>.partition-icon{grid-column:1;grid-row:1}.manufacturing-feature-arrow{grid-column:2;grid-row:1}.manufacturing-feature .visual-h3{grid-column:1/-1;grid-row:2}}
+@media(max-width:600px){.manufacturing-feature-grid,.manufacturing-photo-grid{grid-template-columns:1fr;gap:20px}.manufacturing-feature{padding:27px 24px;gap:20px}.manufacturing-feature .visual-h3{font-size:23px}.manufacturing-photo-grid{margin-top:30px}.manufacturing-card-caption{min-height:100px;padding:25px}.manufacturing-card-caption .visual-h3{font-size:24px}}
+@media(max-width:360px){.manufacturing-feature{padding:23px 20px;gap:16px}.manufacturing-feature .visual-h3{font-size:21px}.manufacturing-card-caption{padding:23px 20px;gap:15px}.manufacturing-card-caption .visual-h3{font-size:22px}.manufacturing-card-arrow{width:38px;height:38px}}
+@media(prefers-reduced-motion:reduce){.manufacturing-feature,.manufacturing-card{transition:none}}
