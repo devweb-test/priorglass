@@ -4426,6 +4426,34 @@
         }
       ],
       "sourceSha256": "e3573c389902c0fa421c60589b63eab3ab7be8dfb36d9d86d93331ed3723dcbf"
+    },
+    "steklo/index.html": {
+      "source": "https://priorglass.ru/steklo/",
+      "resolvedSource": "https://priorglass.ru/steklo/",
+      "title": "Стекло в Москве: купить, изготовление, цена за кв.метр - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Изготовление и продажа стекла"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/steklo/"
+        },
+        {
+          "name": "description",
+          "content": "Продажа стекла в Москве от компании «Приоргласс». Различные виды стекла по цене производителя. Изготовление стекла на заказ. Быстрая доставка. Гарантия."
+        }
+      ],
+      "sourceSha256": "0b01a999ede46181ee6c98f9798f49d9b04a403c0ef66774705a263da6a489e0"
     }
   }
 }

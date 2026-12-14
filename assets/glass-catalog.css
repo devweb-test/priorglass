@@ -1,0 +1,24 @@
+/* Broad glass catalogue: the same product hero and card system as glass units. */
+.glass-catalog-page .eyebrow{text-transform:uppercase}
+.glass-catalog-page .hero-visual>img{object-position:70% center}
+.glass-catalog-page .hero h1{max-width:950px}
+.glass-catalog-page .partition-type-grid{align-items:stretch}
+.glass-catalog-page .glass-catalog-card{min-width:0;border:0;background:#fff;transition:box-shadow .25s}
+.glass-catalog-page .glass-catalog-card:hover{box-shadow:0 12px 25px #12627c14}
+.glass-catalog-page .glass-catalog-card .partition-type-photo{background:#eefaff;aspect-ratio:3/2;height:auto}
+.glass-catalog-page .glass-catalog-card .partition-type-photo img{width:100%;height:100%;object-fit:cover;transform:none}
+.glass-catalog-page .glass-catalog-card .partition-type-copy{flex:1;display:flex;flex-direction:column}
+.glass-catalog-page .glass-catalog-card .visual-h3{min-height:3em;font-size:23px;line-height:1.45}
+.glass-catalog-page .glass-catalog-card .partition-type-specs{margin-top:auto;margin-bottom:20px}
+.glass-catalog-page .glass-catalog-card .partition-type-specs p{font-size:20px;font-weight:600}
+.glass-catalog-page .glass-catalog-card .button{color:#fff;font-size:14px;gap:12px;padding-inline:16px;justify-content:space-between}
+.glass-catalog-page .glass-catalog-card .button:hover{color:#fff}
+.glass-catalog-price-copy{margin-top:48px;max-width:1180px}
+.glass-catalog-story{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.glass-catalog-production{margin:0;border-radius:26px;overflow:hidden;background:#eefaff}
+.glass-catalog-production img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+@media(max-width:1250px){.glass-catalog-page .glass-catalog-card .visual-h3{font-size:21px}.glass-catalog-page .glass-catalog-card .button{font-size:13px;padding-inline:13px;gap:8px}.glass-catalog-story{gap:32px}}
+@media(max-width:1000px){.glass-catalog-story{grid-template-columns:1fr}.glass-catalog-page .glass-catalog-card .visual-h3{font-size:24px}.glass-catalog-page .glass-catalog-card .button{font-size:15px;padding-inline:20px}.glass-catalog-production{max-width:800px}}
+@media(max-width:540px){.glass-catalog-page .glass-catalog-card .visual-h3{min-height:0;font-size:25px}.glass-catalog-page .hero h1{font-size:38px;letter-spacing:-1.6px}.glass-catalog-price-copy{margin-top:32px}}
+@media(max-width:360px){.glass-catalog-page .hero h1{font-size:32px;letter-spacing:-1.3px}.glass-catalog-page .glass-catalog-card .visual-h3{font-size:23px}}
+@media(prefers-reduced-motion:reduce){.glass-catalog-page .glass-catalog-card{transition:none}}

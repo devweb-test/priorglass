@@ -5,7 +5,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-COMPANY_SLUGS = ('dostavka', 'partneram', 'o-nas/proizvodstvo', 'o-nas/sertifikaty', 'o-nas/otzyvy-o-kompanii', 'o-nas/vakansii', 'stat-i', 'prozrachnoe-steklo')
+COMPANY_SLUGS = ('dostavka', 'partneram', 'o-nas/proizvodstvo', 'o-nas/sertifikaty', 'o-nas/otzyvy-o-kompanii', 'o-nas/vakansii', 'stat-i', 'prozrachnoe-steklo', 'steklo')
 GLASS_THICKNESS_SLUGS = tuple('prozrachnoe-steklo/' + slug for slug in ('steklo-2-mm', 'steklo-3-mm', 'steklo-4mm', 'steklo-5mm', 'steklo-6mm', 'steklo-8mm', 'steklo-10mm', 'steklo-12-mm', 'steklo-15-mm', 'steklo-19-mm'))
 FOOTER_ANCHORS = {'factory': 'o-nas/proizvodstvo', 'certificates': 'o-nas/sertifikaty', 'reviews': 'o-nas/otzyvy-o-kompanii', 'articles': 'stat-i'}
 
@@ -22,6 +22,15 @@ def company_links(html, path):
         href = os.path.relpath(ROOT / slug / 'index.html', path.parent).replace(os.sep, '/')
         pattern = r'(?P<prefix>\bhref=["\'])(?:https?://(?:www\.)?priorglass\.ru)?/' + re.escape(slug) + r'/(?:index\.html)?(?=[#?"\'])'
         html = re.sub(pattern, lambda m: m['prefix'] + href, html)
+    # Generic "Glass" category links point to the broad catalogue; links labelled
+    # "Transparent glass" continue to identify that specific material.
+    def glass_category(match):
+        url = urlsplit(match['url'])
+        if not url.scheme and not url.netloc and (path.parent / url.path).resolve() == ROOT / 'prozrachnoe-steklo/index.html':
+            href = os.path.relpath(ROOT / 'steklo/index.html', path.parent).replace(os.sep, '/')
+            return match['prefix'] + match['quote'] + href + match['quote'] + match['suffix']
+        return match[0]
+    html = re.sub(r'(?P<prefix><a\b[^>]*\bhref=)(?P<quote>["\x27])(?P<url>[^"\x27]+)(?P=quote)(?P<suffix>[^>]*>\s*Стекло\s*</a>)', glass_category, html)
     footer = html.find('<footer')
     if footer >= 0:
         # Preserve the surrounding markup and quote style without reserializing pages.

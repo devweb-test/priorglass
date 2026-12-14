@@ -1,0 +1,483 @@
+{
+  "source": "https://priorglass.ru/steklo/",
+  "title": "Изготовление и продажа стекла",
+  "introHtml": "<p>Наше производство в Москве нацелено на изготовление стекол на заказ. Цеха оборудованы современными машинами:</p>\n<ul>\n<li>сверлильными станками;</li>\n<li>техникой для обработки и раскроя;</li>\n<li>ЧПУ-станками;</li>\n<li>закалочной печью и печами для триплекса;</li>\n<li>пескоструйными камерами;</li>\n<li>линиями по сборке стеклопакетов и другим оборудованием.</li>\n</ul>\n<p>Мощности позволяют быстро и качественно исполнять поступающие заказы без привлечения субподрядчиков и посредников. Продукция поставляется строительным фирмам, дизайнерским студиям, ремонтным мастерским, производителям мебели и торгового оборудования. Реализуются проекты по обустройству офисных и торговых центров, фасадному остеклению.</p>",
+  "cards": [
+    {
+      "index": 0,
+      "title": "Армированное стекло",
+      "href": "https://priorglass.ru/armirovannoe-steklo/",
+      "priceText": "от 2100 руб. за м 2",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/Armirovannoe-steklo.jpg",
+      "photo": {
+        "path": "assets/glass-catalog/wired-glass-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 1,
+      "title": "Безопасное стекло",
+      "href": "https://priorglass.ru/steklo/bezopasnoe-steklo/",
+      "priceText": "от 700 руб. за м 2",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/tripleks-steklo.jpg",
+      "photo": {
+        "path": "assets/triplex/stratobel-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 2,
+      "title": "Бронированное стекло",
+      "href": "https://priorglass.ru/bronirovannoe-steklo/",
+      "priceText": "от 12000 руб. за м 2",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/Bronirovannoe-steklo.png",
+      "photo": {
+        "path": "assets/triplex/sentryglas-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 3,
+      "title": "Витражное стекло",
+      "href": "https://priorglass.ru/vitrazhnoe-steklo/",
+      "priceText": "от 1300 руб. за м 2",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/vitrazhnoe-osteklenie-magazina.jpg",
+      "photo": {
+        "path": "assets/glass-catalog/stained-glass-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 4,
+      "title": "Витринное стекло",
+      "href": "https://priorglass.ru/vitrinnoe-steklo/",
+      "priceText": "от 600 руб. за м 2",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/TSelnosteklyannaya-peregorodka-e1480871359665.jpg",
+      "photo": {
+        "path": "assets/presentations/office-partitions-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 5,
+      "title": "Гнутое стекло",
+      "href": "https://priorglass.ru/steklo/gnutoe-steklo/",
+      "priceText": "от 1300 руб. за м 2",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/Gnutoe-steklo-7.jpg",
+      "photo": {
+        "path": "assets/prices/curved-glass-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 6,
+      "title": "Декоративное стекло GLASSPAN",
+      "href": "https://priorglass.ru/steklo/glasspan/",
+      "priceText": "от 1700 руб. за м 2",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/Decorative-03.jpg",
+      "photo": {
+        "path": "assets/glass-catalog/decorative-glass-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 7,
+      "title": "Закаленное стекло",
+      "href": "../zakalennoe-steklo/index.html",
+      "priceText": "от 700 руб. за м 2",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/Zakalennoe-steklo.jpg",
+      "photo": {
+        "path": "assets/tempered/glass-clear-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 8,
+      "title": "Лакобель",
+      "href": "https://priorglass.ru/steklo/lakobel/",
+      "priceText": "от 1300 руб. за м 2",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/2015/05/Matelac.jpeg",
+      "photo": {
+        "path": "assets/prices/stemalite-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 9,
+      "title": "Матовое стекло",
+      "href": "https://priorglass.ru/steklo/matovoe-steklo/",
+      "priceText": "от 750 руб. за м 2",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/priorglass.ru_04_Matovoe-steklo.jpg",
+      "photo": {
+        "path": "assets/tempered/glass-frosted-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 10,
+      "title": "Многослойное стекло",
+      "href": "https://priorglass.ru/steklo/mnogoslojnoe-steklo/",
+      "priceText": "от 1100 руб. за м 2",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/mnogoslojnoe-udaroprochnoe-steklo_3.png",
+      "photo": {
+        "path": "assets/product-triplex-generated.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 11,
+      "title": "Моллированное стекло",
+      "href": "https://priorglass.ru/mollirovannoe-steklo/",
+      "priceText": "от 1200 руб. за м 2",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/molirovannoe-steklo.jpg",
+      "photo": {
+        "path": "assets/prices/curved-glass-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 12,
+      "title": "Мультифункциональное стекло",
+      "href": "https://priorglass.ru/steklo/multifunktsionalnoe-steklo/",
+      "priceText": "от 800 руб. за м 2",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/strukturnoe_osteklenie_4.jpg",
+      "photo": {
+        "path": "assets/articles/topic-windows-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 13,
+      "title": "Стекло оптивайт",
+      "href": "https://priorglass.ru/optivayt/",
+      "priceText": "от 1600 руб. за м 2",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/2015/05/Optivayt.jpg",
+      "photo": {
+        "path": "assets/tempered/glass-optiwhite-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 14,
+      "title": "Противопожарное стекло",
+      "href": "https://priorglass.ru/protivopozharnoe-steklo/",
+      "priceText": "от 4000 руб. за м 2",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/ogneupornoe-steklo.jpg",
+      "photo": {
+        "path": "assets/glass-catalog/fire-glass-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 15,
+      "title": "Прозрачное стекло",
+      "href": "../prozrachnoe-steklo/index.html",
+      "priceText": "от 200 руб. за м 2",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/Prozrachnoe-steklo-1.jpg",
+      "photo": {
+        "path": "assets/clear/clear-glass-sample-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 16,
+      "title": "Стекло стемалит",
+      "href": "https://priorglass.ru/steklo-stemalit/",
+      "priceText": "от 1000 руб. за м 2",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/Otdelka-fasada-s-primeneniem-stekol-stemalit.jpg",
+      "photo": {
+        "path": "assets/prices/stemalite-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 17,
+      "title": "Триплекс стекло",
+      "href": "../tripleks-steklo/index.html",
+      "priceText": "от 1100 руб. за м 2",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/tripleks-steklo-1.jpg",
+      "photo": {
+        "path": "assets/triplex/stratophone-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 18,
+      "title": "Цветное стекло",
+      "href": "https://priorglass.ru/cvetnoe-steklo/",
+      "priceText": "от 600 руб. за м 2",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/2015/05/cvetnoe_steklo_7.jpg",
+      "photo": {
+        "path": "assets/glass-catalog/decorative-glass-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 19,
+      "title": "Энергосберегающее стекло",
+      "href": "https://priorglass.ru/steklo/yenergosberegayushhee-steklo/",
+      "priceText": "от 550 руб. за м 2",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/Energosberegayushhee-steklo.jpg",
+      "photo": {
+        "path": "assets/product-insulated-generated.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 20,
+      "title": "Стекло MATELAC",
+      "href": "https://priorglass.ru/steklo/matelac/",
+      "priceText": "от 2000 руб. за м 2",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/Metallik_steklo.png",
+      "photo": {
+        "path": "assets/tempered/glass-frosted-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 21,
+      "title": "Изготовление стекол для теплиц",
+      "href": "https://priorglass.ru/steklo/izgotovlenie-stekol-dlya-teplits/",
+      "priceText": "Цена по запросу",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/Teplitsy-iz-stekla.jpg",
+      "photo": {
+        "path": "assets/glass-catalog/greenhouse-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 22,
+      "title": "Стекло для светильников",
+      "href": "https://priorglass.ru/steklo-dlya-svetilnikov/",
+      "priceText": "Цена по запросу",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/2021/12/origsvet.jpg",
+      "photo": {
+        "path": "assets/glass-catalog/special-glass-22.webp",
+        "width": 1349,
+        "height": 941
+      }
+    },
+    {
+      "index": 23,
+      "title": "Стекло для фонаря",
+      "href": "https://priorglass.ru/steklo-dlya-fonarya/",
+      "priceText": "Цена по запросу",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/2021/12/JiguoorAr.jpg",
+      "photo": {
+        "path": "assets/glass-catalog/special-glass-23.webp",
+        "width": 800,
+        "height": 600
+      }
+    },
+    {
+      "index": 24,
+      "title": "Смотровые стекла",
+      "href": "https://priorglass.ru/smotrovye-stekla/",
+      "priceText": "Цена по запросу",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/2021/11/1945745.png",
+      "photo": {
+        "path": "assets/glass-catalog/special-glass-24.webp",
+        "width": 800,
+        "height": 609
+      }
+    },
+    {
+      "index": 25,
+      "title": "Рифленое стекло",
+      "href": "https://priorglass.ru/riflenoe-steklo/",
+      "priceText": "Цена по запросу",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/2021/11/Flutes00.jpg",
+      "photo": {
+        "path": "assets/glass-catalog/special-glass-25.webp",
+        "width": 800,
+        "height": 480
+      }
+    },
+    {
+      "index": 26,
+      "title": "Стекло Robax",
+      "href": "https://priorglass.ru/steklo-robax/",
+      "priceText": "Цена по запросу",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/2021/11/noroot1.jpg",
+      "photo": {
+        "path": "assets/glass-catalog/special-glass-26.webp",
+        "width": 800,
+        "height": 449
+      }
+    },
+    {
+      "index": 27,
+      "title": "Стекло для камеры видеонаблюдения",
+      "href": "https://priorglass.ru/steklo-dlya-kamery-videonablyudeniya/",
+      "priceText": "Цена по запросу",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/2022/01/korpuscamera.jpg",
+      "photo": {
+        "path": "assets/glass-catalog/special-glass-27.webp",
+        "width": 800,
+        "height": 600
+      }
+    },
+    {
+      "index": 28,
+      "title": "Авиационное стекло",
+      "href": "https://priorglass.ru/aviatsionnoe-steklo/",
+      "priceText": "Цена по запросу",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/2022/01/7c65cecaf7af150c29.jpg",
+      "photo": {
+        "path": "assets/glass-catalog/special-glass-28.webp",
+        "width": 800,
+        "height": 533
+      }
+    },
+    {
+      "index": 29,
+      "title": "Стекло для катеров",
+      "href": "https://priorglass.ru/steklo-dlya-katerov/",
+      "priceText": "Цена по запросу",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/2022/01/1a1.jpg",
+      "photo": {
+        "path": "assets/glass-catalog/special-glass-29.webp",
+        "width": 800,
+        "height": 600
+      }
+    },
+    {
+      "index": 30,
+      "title": "Стекло для бытовой техники",
+      "href": "https://priorglass.ru/steklo-dlya-bytovoj-tehniki/",
+      "priceText": "Цена по запросу",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/2022/01/436564567.jpg",
+      "photo": {
+        "path": "assets/glass-catalog/special-glass-30.webp",
+        "width": 800,
+        "height": 500
+      }
+    },
+    {
+      "index": 31,
+      "title": "Стекло для кораблей",
+      "href": "https://priorglass.ru/steklo-dlya-korablej/",
+      "priceText": "Цена по запросу",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/2022/01/h800344.jpg",
+      "photo": {
+        "path": "assets/glass-catalog/special-glass-31.webp",
+        "width": 800,
+        "height": 600
+      }
+    },
+    {
+      "index": 32,
+      "title": "Стекло для прожектора",
+      "href": "https://priorglass.ru/steklo-dlya-prozhektora/",
+      "priceText": "Цена по запросу",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/2022/01/100373.jpg",
+      "photo": {
+        "path": "assets/glass-catalog/special-glass-32.webp",
+        "width": 800,
+        "height": 546
+      }
+    },
+    {
+      "index": 33,
+      "title": "Стекло для транспорта",
+      "href": "https://priorglass.ru/steklo-dlya-transporta/",
+      "priceText": "Цена по запросу",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/2022/01/78434565.jpg",
+      "photo": {
+        "path": "assets/glass-catalog/special-glass-33.webp",
+        "width": 800,
+        "height": 568
+      }
+    }
+  ],
+  "sections": [
+    {
+      "title": "Цены на стекло в Москве",
+      "html": "<p>Цена на стекло в Москве варьируется и может достигать 5000 рублей за квадратный метр. На формирование стоимости материала влияют следующие факторы:</p><ul>\n<li>вид стекла (триплекс, закаленное, матовое, бронированное, огнеупорное и др.);</li>\n<li>толщина листа;</li>\n<li>ширина и высота изделия;</li>\n<li>способ обработки (матирование, резка, закалка, окрашивание и др.);</li>\n<li>объем партии;</li>\n<li>дополнительные услуги.</li>\n</ul><p>На сайте указаны ориентировочные расценки, подробную информацию узнавайте по телефону.</p>"
+    },
+    {
+      "title": "Для чего заказывают стекло в Москве",
+      "html": "<p>Мы предлагаем заказать стекло в Москве. Предоставляем большой ассортимент продукции — работаем с декоративным и солнцезащитным, прозрачным и цветным, узорчатым и энергосберегающим стеклом, изготавливаем стеклопакеты, триплексы и строительные конструкции. Размеры изделий различны: от мини- до Jumbo.</p><p>К нам обращаются клиенты из различных сфер. Чаще всего стекло покупают:</p><ul>\n<li>для входных и межкомнатных дверей из массива, пластика, прочих материалов;</li>\n<li>душевых кабин и перегородок;</li>\n<li>книжных, кухонных и других шкафов;</li>\n<li>витрин;</li>\n<li>перегородок;</li>\n<li>фасадов.</li>\n</ul>"
+    },
+    {
+      "title": "Почему стоит купить стекло на заказ от производителя",
+      "html": "<p>Причин купить стекло на заказ от производителя несколько, главные плюсы: </p><ol>\n<li>это удобно, поскольку консультанты всегда подскажут оптимальные типы материала, точные сроки и возможности производства;</li>\n<li>выгодно — не нужно переплачивать посреднику.</li>\n</ol><p>Мы сотрудничаем с оптовыми и розничными заказчиками, предоставляем услуги по производству и монтажу стеклянных конструкций, применяем разные виды обработки стеклянного полотна.</p>"
+    }
+  ],
+  "hero": {
+    "path": "assets/glass-catalog/catalog-hero-hd.webp",
+    "width": 1536,
+    "height": 1024
+  },
+  "production": {
+    "path": "assets/factory-glass-production-hd.webp",
+    "width": 1448,
+    "height": 1086
+  },
+  "generation": [
+    {
+      "name": "catalog-hero",
+      "prompt": "Wide 3:2 premium photorealistic architectural glass catalogue hero photograph, immaculate modern glass factory showroom, a restrained composition of four large upright rectangular flat glass panels safely mounted in discreet floor grooves: clear glass with green edges, low iron nearly colorless glass, pale blue tinted glass and a smaller frosted panel. Soft daylight from tall windows, cool pale cyan and warm grey clean environment, precise polished edges, believable thickness and reflections. Camera eye level, generous calm space left for website text overlay, panels grouped to the right, no text, no labels, no logos, no watermark. High detail professional industrial product photography.",
+      "path": "assets/glass-catalog/catalog-hero-hd.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "name": "wired-glass",
+      "prompt": "Premium photorealistic studio product photograph, one large upright sample of translucent wired glass with a fine even square metal wire mesh fully embedded inside its thickness, textured semi clear surface, polished green glass edge, safely standing in a slim groove on a light cool grey pedestal, pale blue grey seamless studio background, soft diffused daylight, close enough to clearly resolve the embedded grid. 3:2 horizontal frame with generous margins, no text, logos, watermark or labels, no shattered glass, physically plausible material photography.",
+      "path": "assets/glass-catalog/wired-glass-hd.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "name": "decorative-glass",
+      "prompt": "Premium photorealistic product photography of three large decorative colored glass sample panels safely resting upright on a pale cool grey studio surface: amber and muted teal translucent patterned glass, a deep blue smooth glossy back-painted panel. Contemporary elegant simple geometric relief, precise polished edges, natural reflections and beautiful transmitted light, no labels, no brand names, no words, no watermark. Horizontal 3:2 image, panels in the center with comfortable margins, sharp material texture, clean pale blue grey background.",
+      "path": "assets/glass-catalog/decorative-glass-hd.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "name": "stained-glass",
+      "prompt": "Photorealistic high-end interior architectural photography of a contemporary stained glass room divider with large geometric translucent glass panes in amber, pale teal and blue, fine dark metal leading between glass pieces, floor-to-ceiling panel in a bright elegant modern neutral interior, sunlight passing through colored glass, horizontal 3:2 composition, no people, no text or watermark. Realistic material texture, sharp construction detail, restrained tasteful geometry, no religious imagery.",
+      "path": "assets/glass-catalog/stained-glass-hd.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "name": "greenhouse",
+      "prompt": "Professional photorealistic architectural product photograph of a premium modern greenhouse made of perfectly clear flat glass panes in slender dark metal frames, close three-quarter exterior view showing the glass roof and walls, lush green plants visible inside, soft morning daylight, landscaped garden, precise clean glass reflections, horizontal 3:2 composition, no people, no text, no brand, no labels, no watermark. The subject is glass for greenhouses, detailed sharp architectural photography.",
+      "path": "assets/glass-catalog/greenhouse-hd.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "name": "fire-glass",
+      "prompt": "Professional photorealistic architectural product photograph of a contemporary fire-resistant glass door and fixed glass partition in a clean modern office corridor, slender sturdy dark steel frame, transparent layered glass with clearly visible polished edges near the door, simple small door closer and stainless steel lever handle, natural soft daylight and cool neutral tones, no people, no fire, no smoke, no text, no labels, no logos or watermark, no invented certification badges, horizontal 3:2 framing, precise construction detail.",
+      "path": "assets/glass-catalog/fire-glass-hd.webp",
+      "width": 1536,
+      "height": 1024
+    }
+  ]
+}
