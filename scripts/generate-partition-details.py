@@ -99,7 +99,7 @@ def gallery(page, view):
         thumbs.append('<button type="button" class="frameless-gallery-thumb"' + (' style="min-height:44px' + (';aspect-ratio:auto' if len(view['gallery']) > 5 else '') + '"' if many_photos else '') + ' data-frameless-photo="' + str(index)
                       + '" aria-controls="detail-photo-' + str(index) + '" aria-pressed="' + ('false' if index else 'true')
                       + '" aria-label="Показать: ' + e(alt) + '">' + image(photo, '') + '</button>')
-    columns = ' style="grid-template-columns:repeat(' + str(len(thumbs)) + ',minmax(0,1fr))"' if many_photos else ''
+    columns = ' style="grid-template-columns:repeat(' + str(view.get('galleryColumns', len(thumbs))) + ',minmax(0,1fr))"' if many_photos else ''
     return '<div class="frameless-gallery" tabindex="0" role="region" aria-label="' + e(page['title']) + '"><div class="frameless-gallery-stage">' + ''.join(photos) + '</div>' + ('<div class="frameless-gallery-thumbs"' + columns + ' role="group" aria-label="Выбор изображения">' + ''.join(thumbs) + '</div>' if len(thumbs) > 1 else '') + '</div>'
 
 
@@ -143,7 +143,7 @@ def build(page):
     portfolio = fragment(projects(view['projects'], filter_work=view['projectFilter']))
     for card, slug in zip(portfolio.select('.project-card'), view['projects']):
         row = PROJECTS[slug]
-        assert view['projectFilter'] in row['works'], slug
+        assert any(work in row['works'] for work in view.get('projectWorks', [view['projectFilter']])), slug
         photo = max(row['photos'], key=lambda p: p['width'] / p['height'])
         card.img.attrs.update(src='../' + photo['path'], width=photo['width'], height=photo['height'], alt=row['title'])
         card.select_one('.project-number').string = view['projectLabel']

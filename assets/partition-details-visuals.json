@@ -351,6 +351,34 @@
           "width": 1536,
           "height": 1024,
           "alt": "Раздвижная безрамная перегородка"
+        },
+        {
+          "path": "assets/tempered-sanitary/tempered-gallery-1-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Перегородки из закаленного стекла",
+          "source": "https://priorglass.ru/wp-content/uploads/Peregorodki_iz-zakalenogo-stekla_3.png"
+        },
+        {
+          "path": "assets/tempered-sanitary/tempered-gallery-2-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Стеклянные перегородки из закаленного стекла",
+          "source": "https://priorglass.ru/wp-content/uploads/Peregorodki_iz-zakalenogo-stekla_4.png"
+        },
+        {
+          "path": "assets/tempered-sanitary/tempered-gallery-3-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Стеклянные перегородки из закаленного стекла",
+          "source": "https://priorglass.ru/wp-content/uploads/Peregorodki_iz-zakalenogo-stekla_5.png"
+        },
+        {
+          "path": "assets/tempered-sanitary/tempered-gallery-4-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Стеклянные перегородки из закаленного стекла",
+          "source": "https://priorglass.ru/wp-content/uploads/Peregorodki_iz-zakalenogo-stekla_6.png"
         }
       ],
       "projects": [
@@ -364,7 +392,8 @@
         "bts-7-one"
       ],
       "projectFilter": "partitions",
-      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
+      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ",
+      "galleryColumns": 4
     },
     "steklyannye-peregorodki/santekhnicheskie-peregorodki": {
       "gallery": [
@@ -375,32 +404,45 @@
           "alt": "Сантехнические перегородки из матового стекла"
         },
         {
-          "source": "https://priorglass.ru/wp-content/uploads/2025/10/5294510171688662191.jpg",
-          "path": "assets/portfolio/6d893615656ac364.webp",
-          "width": 1179,
-          "height": 1457,
-          "sourceBytes": 114965,
-          "bytes": 99390,
-          "sourceSha256": "329dae100c1b4096f97aa08fb52af94914c9d71250d261a21732c715a0ab8ebc",
-          "alt": "Центр Международной Торговли"
+          "path": "assets/tempered-sanitary/sanitary-case-trade-hd.webp",
+          "width": 1128,
+          "height": 1394,
+          "alt": "Центр Международной Торговли",
+          "source": "https://priorglass.ru/wp-content/uploads/2025/10/5294510171688662191.jpg"
         },
         {
-          "source": "https://priorglass.ru/wp-content/uploads/2025/10/5294510171688662230.jpg",
-          "path": "assets/portfolio/9bb987d98ee5dbcf.webp",
-          "width": 1179,
-          "height": 1452,
-          "sourceBytes": 154203,
-          "bytes": 169856,
-          "sourceSha256": "8d0b73042fe848b18a548a3c84dc007e467ef3be7b7abbbe80de7a3843905320",
-          "alt": "Сущевский Вал, д. 49"
+          "path": "assets/tempered-sanitary/sanitary-case-sushchevsky-hd.webp",
+          "width": 1130,
+          "height": 1392,
+          "alt": "Сущевский Вал, д. 49",
+          "source": "https://priorglass.ru/wp-content/uploads/2025/10/5294510171688662230.jpg"
+        },
+        {
+          "path": "assets/tempered-sanitary/sanitary-gallery-4-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Стеклянные сантехнические перегородки -",
+          "source": "https://priorglass.ru/wp-content/uploads/2020/02/Santekhnicheskie-peregorodki-iz-stekla2.jpg"
         }
       ],
       "projects": [
         "tsentr-mezhdunarodnoj-torgovli",
-        "sushhevskij-val-d-49"
+        "sushhevskij-val-d-49",
+        "tsvetnoj-bulvar-d-25",
+        "ul-3-ya-rybinskaya-d-18-str-4",
+        "tts-zelenopark",
+        "restoran-villa-pasta",
+        "salon-leny-leninoj",
+        "dmitrovskie-kolbasy",
+        "sports-ru",
+        "bts-7-one"
       ],
-      "projectFilter": "showers",
-      "projectLabel": "ДУШЕВЫЕ ПЕРЕГОРОДКИ"
+      "projectFilter": "partitions",
+      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ",
+      "projectWorks": [
+        "showers",
+        "partitions"
+      ]
     },
     "steklyannye-peregorodki/transformiruemye-peregorodki": {
       "gallery": [
@@ -409,11 +451,26 @@
           "width": 1536,
           "height": 1024,
           "alt": "Трансформируемая складная перегородка"
+        },
+        {
+          "path": "assets/tempered-sanitary/transform-gallery-1-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Трансформируемые перегородки",
+          "source": "https://priorglass.ru/wp-content/uploads/Peregorodki_transformiruemye.jpg"
         }
       ],
       "projects": [
         "tselnosteklyannye-i-karkasnye-peregorodki",
-        "razdvizhnye-alyuminievye-peregorodki"
+        "razdvizhnye-alyuminievye-peregorodki",
+        "tsvetnoj-bulvar-d-25",
+        "ul-3-ya-rybinskaya-d-18-str-4",
+        "tts-zelenopark",
+        "restoran-villa-pasta",
+        "salon-leny-leninoj",
+        "dmitrovskie-kolbasy",
+        "sports-ru",
+        "bts-7-one"
       ],
       "projectFilter": "partitions",
       "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
@@ -853,6 +910,206 @@
       "name": "railing-bronze",
       "mode": "built-in image_gen edit",
       "prompt": "Use case: precise-object-edit. The supplied original image is the edit target, not a loose style reference. Produce the highest available native-resolution photographic restoration. Preserve the actual architecture, glass panels, railings, doors, handles, fixings, materials, colours, furniture and camera viewpoint and their proportions. Reduce blur, noise and compression artifacts, recover natural straight edges and restrained texture, balance exposure without a stylized look. No redesign, invented structural details, extra people, new text, new logos or watermarks. Preserve original composition and aspect ratio unless an explicit landscape crop is requested below. Specific instructions: Actual Bronze Staircase project. Preserve the exact bronze-tinted glass balustrade across the stair opening, dark continuous top handrail, pane seams, timber floor, beige walls, large rear windows with curtains and the hanging chandelier visible beyond the railing. Restore the natural bronze glass tint, improve dark exposure and bright-window balance, keep the same framing and construction without new balusters, decorations or rooms. No lettering or branding."
+    }
+  ],
+  "restoredTemperedSanitaryImages": [
+    {
+      "path": "assets/tempered-sanitary/tempered-gallery-1-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Перегородки из закаленного стекла",
+      "source": "https://priorglass.ru/wp-content/uploads/Peregorodki_iz-zakalenogo-stekla_3.png",
+      "name": "tempered-gallery-1",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for a glass partition website. Input image is the edit target, not a style reference. Restore this exact photograph at the highest native output resolution. Remove blur, compression artifacts, pixel stair-stepping, haze and excessive noise; make real glazing edges and metal fittings crisp, exposure balanced and surfaces natural. Preserve the actual architecture, camera position, partition layout, panel count, glass type, hinges, handles, supports, furniture and all background objects. Keep the same composition and aspect ratio. Do not invent extra objects, text, patterns, watermarks or construction details. No decorative frame, no border, no captions. Keep the aluminium framed office corner with integral horizontal blinds, pale blue suspended ceiling and polished tiled floor.",
+      "materialChanged": false
+    },
+    {
+      "path": "assets/tempered-sanitary/tempered-gallery-2-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Стеклянные перегородки из закаленного стекла",
+      "source": "https://priorglass.ru/wp-content/uploads/Peregorodki_iz-zakalenogo-stekla_4.png",
+      "name": "tempered-gallery-2",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for a glass partition website. Input image is the edit target, not a style reference. Restore this exact photograph at the highest native output resolution. Remove blur, compression artifacts, pixel stair-stepping, haze and excessive noise; make real glazing edges and metal fittings crisp, exposure balanced and surfaces natural. Preserve the actual architecture, camera position, partition layout, panel count, glass type, hinges, handles, supports, furniture and all background objects. Keep the same composition and aspect ratio. Do not invent extra objects, text, patterns, watermarks or construction details. No decorative frame, no border, no captions. Keep the frameless corner enclosure of the office kitchenette, frosted wave pattern at lower glass and red-orange carpet outside. Preserve the shape and transparency of every panel.",
+      "materialChanged": false
+    },
+    {
+      "path": "assets/tempered-sanitary/tempered-gallery-3-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Стеклянные перегородки из закаленного стекла",
+      "source": "https://priorglass.ru/wp-content/uploads/Peregorodki_iz-zakalenogo-stekla_5.png",
+      "name": "tempered-gallery-3",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for a glass partition website. Input image is the edit target, not a style reference. Restore this exact photograph at the highest native output resolution. Remove blur, compression artifacts, pixel stair-stepping, haze and excessive noise; make real glazing edges and metal fittings crisp, exposure balanced and surfaces natural. Preserve the actual architecture, camera position, partition layout, panel count, glass type, hinges, handles, supports, furniture and all background objects. Keep the same composition and aspect ratio. Do not invent extra objects, text, patterns, watermarks or construction details. No decorative frame, no border, no captions. Keep the actual clear glass double door and narrow side panels in front of stairs. Preserve long parallel vertical handles, hinges and original emergency sign; do not introduce new lettering.",
+      "materialChanged": false
+    },
+    {
+      "path": "assets/tempered-sanitary/tempered-gallery-4-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Стеклянные перегородки из закаленного стекла",
+      "source": "https://priorglass.ru/wp-content/uploads/Peregorodki_iz-zakalenogo-stekla_6.png",
+      "name": "tempered-gallery-4",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for a glass partition website. Input image is the edit target, not a style reference. Restore this exact photograph at the highest native output resolution. Remove blur, compression artifacts, pixel stair-stepping, haze and excessive noise; make real glazing edges and metal fittings crisp, exposure balanced and surfaces natural. Preserve the actual architecture, camera position, partition layout, panel count, glass type, hinges, handles, supports, furniture and all background objects. Keep the same composition and aspect ratio. Do not invent extra objects, text, patterns, watermarks or construction details. No decorative frame, no border, no captions. Keep the glass office corridor, glossy door handles, white office furniture and two existing people with their original natural motion blur. Do not introduce sharp invented faces.",
+      "materialChanged": false
+    },
+    {
+      "path": "assets/tempered-sanitary/sanitary-gallery-4-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Стеклянные сантехнические перегородки -",
+      "source": "https://priorglass.ru/wp-content/uploads/2020/02/Santekhnicheskie-peregorodki-iz-stekla2.jpg",
+      "name": "sanitary-gallery-4",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for a glass partition website. Input image is the edit target, not a style reference. Restore this exact photograph at the highest native output resolution. Remove blur, compression artifacts, pixel stair-stepping, haze and excessive noise; make real glazing edges and metal fittings crisp, exposure balanced and surfaces natural. Preserve the actual architecture, camera position, partition layout, panel count, glass type, hinges, handles, supports, furniture and all background objects. Keep the same composition and aspect ratio. Do not invent extra objects, text, patterns, watermarks or construction details. No decorative frame, no border, no captions. Keep the existing dark smoke-tinted GLASS sanitary cabin doors with chrome fittings, long handles, visible glass edges, pale tiled floor and white urinals. Improve clarity without removing privacy tint.",
+      "materialChanged": false
+    },
+    {
+      "path": "assets/tempered-sanitary/transform-gallery-1-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Трансформируемые перегородки",
+      "source": "https://priorglass.ru/wp-content/uploads/Peregorodki_transformiruemye.jpg",
+      "name": "transform-gallery-1",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for a glass partition website. Input image is the edit target, not a style reference. Restore this exact photograph at the highest native output resolution. Remove blur, compression artifacts, pixel stair-stepping, haze and excessive noise; make real glazing edges and metal fittings crisp, exposure balanced and surfaces natural. Preserve the actual architecture, camera position, partition layout, panel count, glass type, hinges, handles, supports, furniture and all background objects. Keep the same composition and aspect ratio. Do not invent extra objects, text, patterns, watermarks or construction details. No decorative frame, no border, no captions. Keep the folding transparent GLASS partitions with white slim frames dividing the restaurant, the top rail, hinged folding arrangement, timber floor, dining tables and chairs.",
+      "materialChanged": false
+    },
+    {
+      "path": "assets/tempered-sanitary/tempered-body-1-hd.webp",
+      "width": 1512,
+      "height": 1040,
+      "alt": "Цельностеклянные перегородки стационарного типа в ТЦ",
+      "source": "https://priorglass.ru/wp-content/uploads/Peregorodki_iz-zakalenogo-stekla-1.jpg",
+      "name": "tempered-body-1",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for a glass partition website. Input image is the edit target, not a style reference. Restore this exact photograph at the highest native output resolution. Remove blur, compression artifacts, pixel stair-stepping, haze and excessive noise; make real glazing edges and metal fittings crisp, exposure balanced and surfaces natural. Preserve the actual architecture, camera position, partition layout, panel count, glass type, hinges, handles, supports, furniture and all background objects. Keep the same composition and aspect ratio. Do not invent extra objects, text, patterns, watermarks or construction details. No decorative frame, no border, no captions. Keep the shopping arcade shop glazing, clothing mannequin in white jacket, door fittings, overhead grid ceiling and existing MONO shop sign unchanged.",
+      "materialChanged": false
+    },
+    {
+      "path": "assets/tempered-sanitary/tempered-body-2-hd.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Каркасные стационарные перегородки в офисе",
+      "source": "https://priorglass.ru/wp-content/uploads/Peregorodki_iz-zakalenogo-stekla_2.jpg",
+      "name": "tempered-body-2",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for a glass partition website. Input image is the edit target, not a style reference. Restore this exact photograph at the highest native output resolution. Remove blur, compression artifacts, pixel stair-stepping, haze and excessive noise; make real glazing edges and metal fittings crisp, exposure balanced and surfaces natural. Preserve the actual architecture, camera position, partition layout, panel count, glass type, hinges, handles, supports, furniture and all background objects. Keep the same composition and aspect ratio. Do not invent extra objects, text, patterns, watermarks or construction details. No decorative frame, no border, no captions. Keep the framed office glass with horizontal frosted stripes and the three black desk chairs, desks, storage drawers and suspended ceiling.",
+      "materialChanged": false
+    },
+    {
+      "path": "assets/tempered-sanitary/sanitary-body-1-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Стеклянные сантехнические перегородки",
+      "source": "https://priorglass.ru/wp-content/uploads/2015/06/Santekhnicheskie-peregorodki-2.jpg",
+      "name": "sanitary-body-1",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: photorealistic product illustration for sanitary GLASS partitions, based on the input interior. Replace ONLY the opaque laminate / HPL / chipboard panels and cubicle doors in the input with soft blue tinted frosted glass. This is an authorized material transformation, not a claim that the source project used glass. Keep the room geometry, cubicle layout, number of panels and doors, perspective, sinks/urinals, existing furniture, tiled walls/floors and ceiling exactly as photographed. Create convincing 10 mm toughened satin glass panels and doors: subtly translucent glowing frosted surfaces, slim greenish glass edges, realistic soft reflections. Maintain full visual privacy: no visible people or interior toilet detail through the frosting. Use appropriately discreet brushed stainless glass clamps/hinges, existing top stabilizer and adjustable feet at the same structural positions; remove unnecessary bulky laminate cladding. Do not merely recolor opaque plastic: the edge thickness, optical highlights and frosting must clearly read as real glass. Improve sharpness, exposure, fine surface detail and overall photo quality at maximum native output resolution, preserving landscape 4:3 composition. No logos, lettering, cabin numbers, captions, watermark, extra fixtures or extra rooms.",
+      "materialChanged": true
+    },
+    {
+      "path": "assets/tempered-sanitary/sanitary-body-2-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Сантехнические перегородки - стекло",
+      "source": "https://priorglass.ru/wp-content/uploads/2015/06/Santekhnicheskie-peregorodki-4.jpg",
+      "name": "sanitary-body-2",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: photorealistic product illustration for sanitary GLASS partitions, based on the input interior. Replace ONLY the opaque laminate / HPL / chipboard panels and cubicle doors in the input with neutral pale grey frosted glass. This is an authorized material transformation, not a claim that the source project used glass. Keep the room geometry, cubicle layout, number of panels and doors, perspective, sinks/urinals, existing furniture, tiled walls/floors and ceiling exactly as photographed. Create convincing 10 mm toughened satin glass panels and doors: subtly translucent glowing frosted surfaces, slim greenish glass edges, realistic soft reflections. Maintain full visual privacy: no visible people or interior toilet detail through the frosting. Use appropriately discreet brushed stainless glass clamps/hinges, existing top stabilizer and adjustable feet at the same structural positions; remove unnecessary bulky laminate cladding. Do not merely recolor opaque plastic: the edge thickness, optical highlights and frosting must clearly read as real glass. Improve sharpness, exposure, fine surface detail and overall photo quality at maximum native output resolution, preserving landscape 4:3 composition. No logos, lettering, cabin numbers, captions, watermark, extra fixtures or extra rooms.",
+      "materialChanged": true
+    },
+    {
+      "path": "assets/tempered-sanitary/sanitary-body-3-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Перегородки сантехнические - стекло",
+      "source": "https://priorglass.ru/wp-content/uploads/2015/06/Santekhnicheskie-peregorodki-3.jpg",
+      "name": "sanitary-body-3",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: photorealistic product illustration for sanitary GLASS partitions, based on the input interior. Replace ONLY the opaque laminate / HPL / chipboard panels and cubicle doors in the input with warm neutral frosted glass. This is an authorized material transformation, not a claim that the source project used glass. Keep the room geometry, cubicle layout, number of panels and doors, perspective, sinks/urinals, existing furniture, tiled walls/floors and ceiling exactly as photographed. Create convincing 10 mm toughened satin glass panels and doors: subtly translucent glowing frosted surfaces, slim greenish glass edges, realistic soft reflections. Maintain full visual privacy: no visible people or interior toilet detail through the frosting. Use appropriately discreet brushed stainless glass clamps/hinges, existing top stabilizer and adjustable feet at the same structural positions; remove unnecessary bulky laminate cladding. Do not merely recolor opaque plastic: the edge thickness, optical highlights and frosting must clearly read as real glass. Improve sharpness, exposure, fine surface detail and overall photo quality at maximum native output resolution, preserving landscape 4:3 composition. No logos, lettering, cabin numbers, captions, watermark, extra fixtures or extra rooms.",
+      "materialChanged": true
+    },
+    {
+      "path": "assets/tempered-sanitary/sanitary-body-4-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Сантехнические перегородки сделанные из стекла",
+      "source": "https://priorglass.ru/wp-content/uploads/2015/06/Santekhnicheskie-peregorodki-1.jpg",
+      "name": "sanitary-body-4",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: photorealistic product illustration for sanitary GLASS partitions, based on the input interior. Replace ONLY the opaque laminate / HPL / chipboard panels and cubicle doors in the input with pale grey frosted glass. This is an authorized material transformation, not a claim that the source project used glass. Keep the room geometry, cubicle layout, number of panels and doors, perspective, sinks/urinals, existing furniture, tiled walls/floors and ceiling exactly as photographed. Create convincing 10 mm toughened satin glass panels and doors: subtly translucent glowing frosted surfaces, slim greenish glass edges, realistic soft reflections. Maintain full visual privacy: no visible people or interior toilet detail through the frosting. Use appropriately discreet brushed stainless glass clamps/hinges, existing top stabilizer and adjustable feet at the same structural positions; remove unnecessary bulky laminate cladding. Do not merely recolor opaque plastic: the edge thickness, optical highlights and frosting must clearly read as real glass. Improve sharpness, exposure, fine surface detail and overall photo quality at maximum native output resolution, preserving landscape 4:3 composition. No logos, lettering, cabin numbers, captions, watermark, extra fixtures or extra rooms.",
+      "materialChanged": true
+    },
+    {
+      "path": "assets/tempered-sanitary/sanitary-body-5-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Перегородки сантехнические изготовленные из стекла",
+      "source": "https://priorglass.ru/wp-content/uploads/2015/06/Santekhnicheskie-peregorodki-10.jpg",
+      "name": "sanitary-body-5",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: photorealistic product illustration for sanitary GLASS partitions, based on the input interior. Replace ONLY the opaque laminate / HPL / chipboard panels and cubicle doors in the input with neutral frosted glass. This is an authorized material transformation, not a claim that the source project used glass. Keep the room geometry, cubicle layout, number of panels and doors, perspective, sinks/urinals, existing furniture, tiled walls/floors and ceiling exactly as photographed. Create convincing 10 mm toughened satin glass panels and doors: subtly translucent glowing frosted surfaces, slim greenish glass edges, realistic soft reflections. Maintain full visual privacy: no visible people or interior toilet detail through the frosting. Use appropriately discreet brushed stainless glass clamps/hinges, existing top stabilizer and adjustable feet at the same structural positions; remove unnecessary bulky laminate cladding. Do not merely recolor opaque plastic: the edge thickness, optical highlights and frosting must clearly read as real glass. Improve sharpness, exposure, fine surface detail and overall photo quality at maximum native output resolution, preserving landscape 4:3 composition. No logos, lettering, cabin numbers, captions, watermark, extra fixtures or extra rooms.",
+      "materialChanged": true
+    },
+    {
+      "path": "assets/tempered-sanitary/sanitary-body-6-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Сантехнические перегородки изготовленные из стекла",
+      "source": "https://priorglass.ru/wp-content/uploads/2015/06/Santekhnicheskie-peregorodki-8.jpg",
+      "name": "sanitary-body-6",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: photorealistic product illustration for sanitary GLASS partitions, based on the input interior. Replace ONLY the opaque laminate / HPL / chipboard panels and cubicle doors in the input with frosted glass. This is an authorized material transformation, not a claim that the source project used glass. Keep the room geometry, cubicle layout, number of panels and doors, perspective, sinks/urinals, existing furniture, tiled walls/floors and ceiling exactly as photographed. Create convincing 10 mm toughened satin glass panels and doors: subtly translucent glowing frosted surfaces, slim greenish glass edges, realistic soft reflections. Maintain full visual privacy: no visible people or interior toilet detail through the frosting. Use appropriately discreet brushed stainless glass clamps/hinges, existing top stabilizer and adjustable feet at the same structural positions; remove unnecessary bulky laminate cladding. Do not merely recolor opaque plastic: the edge thickness, optical highlights and frosting must clearly read as real glass. Improve sharpness, exposure, fine surface detail and overall photo quality at maximum native output resolution, preserving landscape 4:3 composition. No logos, lettering, cabin numbers, captions, watermark, extra fixtures or extra rooms.",
+      "materialChanged": true
+    },
+    {
+      "path": "assets/tempered-sanitary/sanitary-body-7-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Перегородки сантехнические сделанные из стекла",
+      "source": "https://priorglass.ru/wp-content/uploads/2015/06/Santekhnicheskie-peregorodki-9.jpg",
+      "name": "sanitary-body-7",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: photorealistic product illustration for sanitary GLASS partitions, based on the input interior. Replace ONLY the opaque laminate / HPL / chipboard panels and cubicle doors in the input with subtle warm amber tinted frosted glass. This is an authorized material transformation, not a claim that the source project used glass. Keep the room geometry, cubicle layout, number of panels and doors, perspective, sinks/urinals, existing furniture, tiled walls/floors and ceiling exactly as photographed. Create convincing 10 mm toughened satin glass panels and doors: subtly translucent glowing frosted surfaces, slim greenish glass edges, realistic soft reflections. Maintain full visual privacy: no visible people or interior toilet detail through the frosting. Use appropriately discreet brushed stainless glass clamps/hinges, existing top stabilizer and adjustable feet at the same structural positions; remove unnecessary bulky laminate cladding. Do not merely recolor opaque plastic: the edge thickness, optical highlights and frosting must clearly read as real glass. Improve sharpness, exposure, fine surface detail and overall photo quality at maximum native output resolution, preserving landscape 4:3 composition. No logos, lettering, cabin numbers, captions, watermark, extra fixtures or extra rooms.",
+      "materialChanged": true
+    },
+    {
+      "path": "assets/tempered-sanitary/sanitary-body-8-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Перегородки сантехнические из стекла",
+      "source": "https://priorglass.ru/wp-content/uploads/2015/06/Santekhnicheskie-peregorodki.jpg",
+      "name": "sanitary-body-8",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: photorealistic product illustration for sanitary GLASS partitions, based on the input interior. Replace ONLY the opaque laminate / HPL / chipboard panels and cubicle doors in the input with very pale warm grey frosted glass. This is an authorized material transformation, not a claim that the source project used glass. Keep the room geometry, cubicle layout, number of panels and doors, perspective, sinks/urinals, existing furniture, tiled walls/floors and ceiling exactly as photographed. Create convincing 10 mm toughened satin glass panels and doors: subtly translucent glowing frosted surfaces, slim greenish glass edges, realistic soft reflections. Maintain full visual privacy: no visible people or interior toilet detail through the frosting. Use appropriately discreet brushed stainless glass clamps/hinges, existing top stabilizer and adjustable feet at the same structural positions; remove unnecessary bulky laminate cladding. Do not merely recolor opaque plastic: the edge thickness, optical highlights and frosting must clearly read as real glass. Improve sharpness, exposure, fine surface detail and overall photo quality at maximum native output resolution, preserving landscape 4:3 composition. No logos, lettering, cabin numbers, captions, watermark, extra fixtures or extra rooms.",
+      "materialChanged": true
+    },
+    {
+      "path": "assets/tempered-sanitary/sanitary-case-trade-hd.webp",
+      "width": 1128,
+      "height": 1394,
+      "alt": "Центр Международной Торговли",
+      "source": "https://priorglass.ru/wp-content/uploads/2025/10/5294510171688662191.jpg",
+      "name": "sanitary-case-trade",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for a glass partition website. Input image is the edit target, not a style reference. Restore this exact photograph at the highest native output resolution. Remove blur, compression artifacts, pixel stair-stepping, haze and excessive noise; make real glazing edges and metal fittings crisp, exposure balanced and surfaces natural. Preserve the actual architecture, camera position, partition layout, panel count, glass type, hinges, handles, supports, furniture and all background objects. Keep the same composition and aspect ratio. Do not invent extra objects, text, patterns, watermarks or construction details. No decorative frame, no border, no captions. This is a real completed project. Preserve the portrait orientation, exact shower enclosure, cream patterned tiled wall, shower fittings, chrome hinges and bathtub. Do not change the installation. Neutralize the harsh yellow camera cast moderately.",
+      "materialChanged": false
+    },
+    {
+      "path": "assets/tempered-sanitary/sanitary-case-sushchevsky-hd.webp",
+      "width": 1130,
+      "height": 1392,
+      "alt": "Сущевский Вал, д. 49",
+      "source": "https://priorglass.ru/wp-content/uploads/2025/10/5294510171688662230.jpg",
+      "name": "sanitary-case-sushchevsky",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for a glass partition website. Input image is the edit target, not a style reference. Restore this exact photograph at the highest native output resolution. Remove blur, compression artifacts, pixel stair-stepping, haze and excessive noise; make real glazing edges and metal fittings crisp, exposure balanced and surfaces natural. Preserve the actual architecture, camera position, partition layout, panel count, glass type, hinges, handles, supports, furniture and all background objects. Keep the same composition and aspect ratio. Do not invent extra objects, text, patterns, watermarks or construction details. No decorative frame, no border, no captions. This is a real completed project. Preserve portrait orientation and exact frosted glass shower cabins with dark metal frames, wood-effect back wall, trays and grey tiled walls. Remove the thin dark vertical camera/gallery overlay at the extreme right edge only; keep installation unchanged.",
+      "materialChanged": false
     }
   ]
 }
