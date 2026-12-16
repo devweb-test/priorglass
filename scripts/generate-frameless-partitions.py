@@ -46,7 +46,7 @@ def specifications():
     return (
         '<div class="frameless-spec-card"><div class="visual-h3">Технические характеристики</div>' + specs
         + '<div class="frameless-offer"><div><span>' + e(deadline['label']) + '</span><div class="frameless-deadline">' + e(deadline['value']) + '</div></div>'
-        + '<div><span>Цена за 1 м<sup>2</sup></span><div class="frameless-price"><span>' + e(amount) + '</span> <small>' + e(unit) + '</small></div></div></div>'
+        + '<div><span>Цена за м. кв.</span><div class="frameless-price"><span>' + e(amount) + '</span> <small>' + e(unit) + '</small></div></div></div>'
         + '<button class="button" type="button" data-inquiry="Заказать безрамные стеклянные перегородки">Заказать' + ARROW + '</button></div>'
     )
 
@@ -54,7 +54,7 @@ def specifications():
 hero = (
     '<section class="frameless-hero" aria-labelledby="frameless-title">'
     + breadcrumbs([('../index.html', 'Главная'), ('../steklyannye-peregorodki/index.html', 'Стеклянные перегородки'), ('', D['title'])], True)
-    + '<div class="container"><h1 id="frameless-title">Безрамные <span>перегородки</span></h1>'
+    + '<div class="container"><h1 id="frameless-title">' + e(D['title']) + '</h1>'
     + '<div class="frameless-intro partition-copy">' + D['introHtml'] + '</div>'
     + '<div class="frameless-hero-grid">' + gallery() + specifications() + '</div></div></section>'
 )
