@@ -625,28 +625,13 @@
           "height": 1086,
           "alt": "Прозрачная стеклянная перегородка сауны",
           "source": "https://priorglass.ru/wp-content/uploads/peregorodki-dlya-sauny2.jpg"
-        },
-        {
-          "path": "assets/residential-gallery/sauna-3-hd.webp",
-          "width": 1448,
-          "height": 1086,
-          "alt": "Стеклянная дверь и перегородка парной",
-          "source": "https://priorglass.ru/wp-content/uploads/peregorodki-dlya-sauny1.jpg"
-        },
-        {
-          "path": "assets/residential-gallery/sauna-4-hd.webp",
-          "width": 1448,
-          "height": 1086,
-          "alt": "Стеклянные перегородки банного комплекса",
-          "source": "https://priorglass.ru/wp-content/uploads/peregorodki-dlya-sauny.jpg"
         }
       ],
       "projects": [
         "sauny"
       ],
       "projectFilter": "partitions",
-      "projectLabel": "ПЕРЕГОРОДКИ ДЛЯ САУНЫ",
-      "galleryColumns": 4
+      "projectLabel": "ПЕРЕГОРОДКИ ДЛЯ САУНЫ"
     },
     "steklyannye-peregorodki/steklyannye-peregorodki-v-dome": {
       "gallery": [
