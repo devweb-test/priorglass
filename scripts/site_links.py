@@ -7,9 +7,37 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 COMPANY_SLUGS = ('dostavka', 'partneram', 'o-nas/proizvodstvo', 'o-nas/sertifikaty', 'o-nas/otzyvy-o-kompanii', 'o-nas/vakansii', 'stat-i', 'prozrachnoe-steklo', 'steklo', 'prozrachnoe-steklo/steklo-optom', 'proizvodstvo-izdelij-iz-stekla', 'ofisnye-peregorodki')
 COMPANY_SLUGS += ('steklyannye-peregorodki/bezramnye-steklyannye-peregorodki',)
+PARTITION_DETAIL_SLUGS = (
+    'steklyannye-peregorodki/karkasnye-peregorodki',
+    'steklyannye-peregorodki/mezhkomnatnyie-dlya-zonirovaniya-v-kvartire',
+    'steklyannye-peregorodki/mobilnye-peregorodki',
+    'steklyannye-peregorodki/protivopozharnye-peregorodki-i-dveri',
+    'razdvizhnye-peregorodki-i-dveri',
+    'steklyannye-peregorodki/sdvizhnye-peregorodki',
+    'steklyannye-ograzhdeniya',
+    'steklyannye-peregorodki/peregorodki-iz-zakalennogo-stekla',
+    'steklyannye-peregorodki/santekhnicheskie-peregorodki',
+    'steklyannye-peregorodki/transformiruemye-peregorodki',
+    'steklyannye-peregorodki/steklyannye-peregorodki-dlya-magazinov',
+    'steklyannye-peregorodki/dekorativnye-steklyannye-peregorodki',
+    'steklyannye-peregorodki/steklyannye-peregorodki-v-studii',
+    'steklyannye-peregorodki/steklyannye-peregorodki-dlya-sauny',
+    'steklyannye-peregorodki/steklyannye-peregorodki-v-dome',
+    'steklyannye-peregorodki/steklyannye-peregorodki-dlya-garderobnoj',
+    'steklyannye-peregorodki/steklyannye-peregorodki-loft',
+    'steklyannye-peregorodki/matovye-steklyannye-peregorodki',
+)
+COMPANY_SLUGS += PARTITION_DETAIL_SLUGS
 GLASS_THICKNESS_SLUGS = tuple('prozrachnoe-steklo/' + slug for slug in ('steklo-2-mm', 'steklo-3-mm', 'steklo-4mm', 'steklo-5mm', 'steklo-6mm', 'steklo-8mm', 'steklo-10mm', 'steklo-12-mm', 'steklo-15-mm', 'steklo-19-mm'))
 FOOTER_ANCHORS = {'factory': 'o-nas/proizvodstvo', 'certificates': 'o-nas/sertifikaty', 'reviews': 'o-nas/otzyvy-o-kompanii', 'articles': 'stat-i'}
 LOCAL_PAGE_ALIASES = {'steklyannye-peregorodki/ofisnye': 'ofisnye-peregorodki'}
+LOCAL_PAGE_ALIASES.update({
+    'karkasnye-peregorodki': 'steklyannye-peregorodki/karkasnye-peregorodki',
+    'mobilnye-peregorodki': 'steklyannye-peregorodki/mobilnye-peregorodki',
+    'santekhnicheskie-peregorodki': 'steklyannye-peregorodki/santekhnicheskie-peregorodki',
+    'protivopozharnye-peregorodki-i-dveri': 'steklyannye-peregorodki/protivopozharnye-peregorodki-i-dveri',
+    'peregorodki-iz-stekla': 'steklyannye-peregorodki',
+})
 
 
 def company_links(html, path):

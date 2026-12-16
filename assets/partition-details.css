@@ -1,0 +1,17 @@
+/* The approved frameless stylesheet controls the first screen and common blocks. */
+.partition-detail-title{overflow-wrap:anywhere;hyphens:auto}
+.partition-editorial>div{min-width:0}
+.partition-editorial h2,.partition-detail-copy{overflow-wrap:anywhere}
+.partition-detail-subtitle{font-size:25px;line-height:1.45;letter-spacing:-.6px;font-weight:600;color:var(--ink);margin:28px 0 18px}
+.partition-detail-copy .product-price-table-wrap{background:#fff}
+.partition-detail-copy :is(p,ul,ol)+.product-price-table-wrap{margin-top:30px}
+.partition-detail-copy .product-price-table-wrap+:is(p,ul,ol){margin-top:30px}
+.partition-detail-photo{display:block;width:min(100%,var(--photo-width,800px));max-width:100%;margin:24px auto;overflow:hidden;border-radius:20px;background:#eefaff}
+.partition-detail-photo img{display:block;width:100%;max-width:100%;height:auto;max-height:650px;object-fit:contain}
+.partition-detail-photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-block:28px;align-items:start}
+.partition-detail-photo-grid .partition-detail-photo{width:100%;margin:0;border-radius:17px}
+.partition-detail-photo-grid img{width:100%;height:auto;aspect-ratio:1.4;object-fit:cover}
+.partition-detail-copy ul ul,.partition-detail-copy ol ul{margin-block:14px}
+.partition-detail-copy ol+p{margin-top:24px}
+@media(max-width:760px){.partition-detail-subtitle{font-size:23px;margin-top:24px}.partition-detail-photo-grid{gap:14px}}
+@media(max-width:540px){.partition-detail-photo-grid{grid-template-columns:1fr}.partition-detail-photo-grid img{aspect-ratio:auto;object-fit:contain}}

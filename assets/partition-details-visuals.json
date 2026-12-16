@@ -1,0 +1,604 @@
+{
+  "pages": {
+    "steklyannye-peregorodki/karkasnye-peregorodki": {
+      "gallery": [
+        {
+          "path": "assets/partitions/type-20-clean.webp",
+          "width": 1535,
+          "height": 1024,
+          "alt": "Каркасная стеклянная перегородка"
+        },
+        {
+          "path": "assets/office-partitions/sliding-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Раздвижная каркасная перегородка"
+        },
+        {
+          "path": "assets/office-partitions/frosted-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Перегородка из матового стекла"
+        }
+      ],
+      "projects": [
+        "kashirskoe-shosse-d-31",
+        "ofis-v-bts-na-ul-8-marta",
+        "ofis-promsvyazbanka",
+        "bts-yakor",
+        "mgtu-im-baumana",
+        "peregorodka-s-logotipom",
+        "myasokombinat-eko",
+        "shkola-gbou-integral"
+      ],
+      "projectFilter": "partitions",
+      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
+    },
+    "steklyannye-peregorodki/mezhkomnatnyie-dlya-zonirovaniya-v-kvartire": {
+      "gallery": [
+        {
+          "path": "assets/partition-details/residential-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Стеклянная перегородка для зонирования квартиры"
+        },
+        {
+          "path": "assets/tempered/product-loft-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Стеклянная перегородка лофт"
+        },
+        {
+          "path": "assets/frameless-partitions/sliding-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Раздвижная безрамная перегородка"
+        },
+        {
+          "path": "assets/partition-details/decorative-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Декоративная стеклянная перегородка с матовым рисунком"
+        }
+      ],
+      "projects": [
+        "tsvetnoj-bulvar-d-25",
+        "ul-3-ya-rybinskaya-d-18-str-4",
+        "tts-zelenopark",
+        "restoran-villa-pasta",
+        "salon-leny-leninoj",
+        "dmitrovskie-kolbasy",
+        "sports-ru",
+        "bts-7-one"
+      ],
+      "projectFilter": "partitions",
+      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
+    },
+    "steklyannye-peregorodki/mobilnye-peregorodki": {
+      "gallery": [
+        {
+          "path": "assets/office-partitions/mobile-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Мобильная стеклянная перегородка"
+        }
+      ],
+      "projects": [
+        "tsvetnoj-bulvar-d-25",
+        "ul-3-ya-rybinskaya-d-18-str-4",
+        "tts-zelenopark",
+        "restoran-villa-pasta",
+        "salon-leny-leninoj",
+        "dmitrovskie-kolbasy",
+        "sports-ru",
+        "bts-7-one"
+      ],
+      "projectFilter": "partitions",
+      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
+    },
+    "steklyannye-peregorodki/protivopozharnye-peregorodki-i-dveri": {
+      "gallery": [
+        {
+          "path": "assets/partition-details/fire-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Остеклённая перегородка с дверью и металлическим каркасом"
+        }
+      ],
+      "projects": [
+        "tsvetnoj-bulvar-d-25",
+        "ul-3-ya-rybinskaya-d-18-str-4",
+        "tts-zelenopark",
+        "restoran-villa-pasta",
+        "salon-leny-leninoj",
+        "dmitrovskie-kolbasy",
+        "sports-ru",
+        "bts-7-one"
+      ],
+      "projectFilter": "partitions",
+      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
+    },
+    "razdvizhnye-peregorodki-i-dveri": {
+      "gallery": [
+        {
+          "path": "assets/frameless-partitions/sliding-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Раздвижная безрамная перегородка"
+        },
+        {
+          "path": "assets/office-partitions/sliding-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Раздвижная каркасная перегородка"
+        },
+        {
+          "path": "assets/office-partitions/folding-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Трансформируемая складная перегородка"
+        }
+      ],
+      "projects": [
+        "tselnosteklyannye-i-karkasnye-peregorodki",
+        "razdvizhnye-alyuminievye-peregorodki"
+      ],
+      "projectFilter": "partitions",
+      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
+    },
+    "steklyannye-peregorodki/sdvizhnye-peregorodki": {
+      "gallery": [
+        {
+          "path": "assets/frameless-partitions/sliding-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Раздвижная безрамная перегородка"
+        },
+        {
+          "path": "assets/office-partitions/sliding-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Раздвижная каркасная перегородка"
+        }
+      ],
+      "projects": [
+        "tselnosteklyannye-i-karkasnye-peregorodki",
+        "razdvizhnye-alyuminievye-peregorodki"
+      ],
+      "projectFilter": "partitions",
+      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
+    },
+    "steklyannye-ograzhdeniya": {
+      "gallery": [
+        {
+          "path": "assets/partitions/type-12-clean.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Стеклянное ограждение лестницы"
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/2025/11/image-37.png",
+          "path": "assets/portfolio/9bc807cfcc5857bb.webp",
+          "width": 965,
+          "height": 420,
+          "sourceBytes": 465628,
+          "bytes": 38052,
+          "sourceSha256": "2a963e590e72dcd4804a4bd451a5c134c58528a9862df44c8cfaf6e6656c7262",
+          "alt": "ЖК РЭД 7"
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/2025/11/5307847234848682809.jpg",
+          "path": "assets/portfolio/dbb6e0b77317035b.webp",
+          "width": 1179,
+          "height": 877,
+          "sourceBytes": 142993,
+          "bytes": 139604,
+          "sourceSha256": "68bea147234e56e2551e12a809c1a60878a275317ee37173c3b62186cbf4058c",
+          "alt": "Freezone"
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/ograditelnoe-steklo-bronza-dlya-lestnici.jpg",
+          "path": "assets/portfolio/81fb66a94e365d78.webp",
+          "width": 800,
+          "height": 600,
+          "sourceBytes": 22291,
+          "bytes": 28184,
+          "sourceSha256": "fcee2990c730e38e651875190c2a37a2cbd5ab96113197c697fa0e15575433b5",
+          "alt": "Лестница бронза"
+        }
+      ],
+      "projects": [
+        "zhk-red-7",
+        "futuro-park",
+        "freezone",
+        "basmannyj-per-d-5",
+        "pirogovo",
+        "tts-zilart-moll",
+        "steklyannye-ograzhdeniya",
+        "lestnitsa-bronza"
+      ],
+      "projectFilter": "railings",
+      "projectLabel": "СТЕКЛЯННЫЕ ОГРАЖДЕНИЯ"
+    },
+    "steklyannye-peregorodki/peregorodki-iz-zakalennogo-stekla": {
+      "gallery": [
+        {
+          "path": "assets/office-partitions/frameless-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Цельностеклянная перегородка"
+        },
+        {
+          "path": "assets/frameless-partitions/privacy-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Стеклянная перегородка с матовыми полосами"
+        },
+        {
+          "path": "assets/frameless-partitions/hardware-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Крепления и стекло безрамной перегородки"
+        },
+        {
+          "path": "assets/frameless-partitions/sliding-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Раздвижная безрамная перегородка"
+        }
+      ],
+      "projects": [
+        "tsvetnoj-bulvar-d-25",
+        "ul-3-ya-rybinskaya-d-18-str-4",
+        "tts-zelenopark",
+        "restoran-villa-pasta",
+        "salon-leny-leninoj",
+        "dmitrovskie-kolbasy",
+        "sports-ru",
+        "bts-7-one"
+      ],
+      "projectFilter": "partitions",
+      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
+    },
+    "steklyannye-peregorodki/santekhnicheskie-peregorodki": {
+      "gallery": [
+        {
+          "path": "assets/partition-details/sanitary-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Сантехнические перегородки из матового стекла"
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/2025/10/5294510171688662191.jpg",
+          "path": "assets/portfolio/6d893615656ac364.webp",
+          "width": 1179,
+          "height": 1457,
+          "sourceBytes": 114965,
+          "bytes": 99390,
+          "sourceSha256": "329dae100c1b4096f97aa08fb52af94914c9d71250d261a21732c715a0ab8ebc",
+          "alt": "Центр Международной Торговли"
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/2025/10/5294510171688662230.jpg",
+          "path": "assets/portfolio/9bb987d98ee5dbcf.webp",
+          "width": 1179,
+          "height": 1452,
+          "sourceBytes": 154203,
+          "bytes": 169856,
+          "sourceSha256": "8d0b73042fe848b18a548a3c84dc007e467ef3be7b7abbbe80de7a3843905320",
+          "alt": "Сущевский Вал, д. 49"
+        }
+      ],
+      "projects": [
+        "tsentr-mezhdunarodnoj-torgovli",
+        "sushhevskij-val-d-49"
+      ],
+      "projectFilter": "showers",
+      "projectLabel": "ДУШЕВЫЕ ПЕРЕГОРОДКИ"
+    },
+    "steklyannye-peregorodki/transformiruemye-peregorodki": {
+      "gallery": [
+        {
+          "path": "assets/office-partitions/folding-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Трансформируемая складная перегородка"
+        }
+      ],
+      "projects": [
+        "tselnosteklyannye-i-karkasnye-peregorodki",
+        "razdvizhnye-alyuminievye-peregorodki"
+      ],
+      "projectFilter": "partitions",
+      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
+    },
+    "steklyannye-peregorodki/steklyannye-peregorodki-dlya-magazinov": {
+      "gallery": [
+        {
+          "path": "assets/partition-details/retail-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Стеклянная перегородка и вход в магазин"
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/2025/10/XXXL-_2_.jpg",
+          "path": "assets/portfolio/e6b5268a44fb3719.webp",
+          "width": 1280,
+          "height": 720,
+          "sourceBytes": 218361,
+          "bytes": 190832,
+          "sourceSha256": "5b471e1a4b26d6e79d597eaf5b7b2130e1c4978ff37b8b55a9ac29af77cefb8c",
+          "alt": "ТЦ Сокольники"
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/2025/11/5307847234848682327.jpg",
+          "path": "assets/portfolio/e13ee34254c02b96.webp",
+          "width": 1179,
+          "height": 1460,
+          "sourceBytes": 131658,
+          "bytes": 122734,
+          "sourceSha256": "f4e44a85d0f625642c7351960eb25c3e1092bdfe0e69fe32e2d79fcdd30443e3",
+          "alt": "ТЦ Зеленопарк"
+        }
+      ],
+      "projects": [
+        "tts-sokolniki",
+        "tts-zelenopark",
+        "tts-evropejskij",
+        "tts-l-siti",
+        "calona-svyazi-mts"
+      ],
+      "projectFilter": "partitions",
+      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
+    },
+    "steklyannye-peregorodki/dekorativnye-steklyannye-peregorodki": {
+      "gallery": [
+        {
+          "path": "assets/partition-details/decorative-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Декоративная стеклянная перегородка с матовым рисунком"
+        },
+        {
+          "path": "assets/frameless-partitions/privacy-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Стеклянная перегородка с матовыми полосами"
+        },
+        {
+          "path": "assets/office-partitions/frosted-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Перегородка из матового стекла"
+        }
+      ],
+      "projects": [
+        "tsvetnoj-bulvar-d-25",
+        "ul-3-ya-rybinskaya-d-18-str-4",
+        "tts-zelenopark",
+        "restoran-villa-pasta",
+        "salon-leny-leninoj",
+        "dmitrovskie-kolbasy",
+        "sports-ru",
+        "bts-7-one"
+      ],
+      "projectFilter": "partitions",
+      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
+    },
+    "steklyannye-peregorodki/steklyannye-peregorodki-v-studii": {
+      "gallery": [
+        {
+          "path": "assets/partition-details/residential-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Стеклянная перегородка для зонирования квартиры"
+        },
+        {
+          "path": "assets/tempered/product-loft-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Стеклянная перегородка лофт"
+        },
+        {
+          "path": "assets/frameless-partitions/sliding-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Раздвижная безрамная перегородка"
+        }
+      ],
+      "projects": [
+        "tsvetnoj-bulvar-d-25",
+        "ul-3-ya-rybinskaya-d-18-str-4",
+        "tts-zelenopark",
+        "restoran-villa-pasta",
+        "salon-leny-leninoj",
+        "dmitrovskie-kolbasy",
+        "sports-ru",
+        "bts-7-one"
+      ],
+      "projectFilter": "partitions",
+      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
+    },
+    "steklyannye-peregorodki/steklyannye-peregorodki-dlya-sauny": {
+      "gallery": [
+        {
+          "path": "assets/partition-details/sauna-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Стеклянная перегородка и дверь для сауны"
+        },
+        {
+          "source": "https://priorglass.ru/wp-content/uploads/2025/10/sauny-4.jpg",
+          "path": "assets/portfolio/efd7d94debf93c30.webp",
+          "width": 1080,
+          "height": 810,
+          "sourceBytes": 163849,
+          "bytes": 122504,
+          "sourceSha256": "e2d05f7d7463f4d8fe324577e1db6be4fe3b55fe4979587fcb8c5c9ef16b9ae1",
+          "alt": "Сауны"
+        }
+      ],
+      "projects": [
+        "sauny"
+      ],
+      "projectFilter": "partitions",
+      "projectLabel": "ПЕРЕГОРОДКИ ДЛЯ САУНЫ"
+    },
+    "steklyannye-peregorodki/steklyannye-peregorodki-v-dome": {
+      "gallery": [
+        {
+          "path": "assets/partition-details/residential-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Стеклянная перегородка для зонирования квартиры"
+        },
+        {
+          "path": "assets/tempered/product-loft-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Стеклянная перегородка лофт"
+        },
+        {
+          "path": "assets/partition-details/decorative-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Декоративная стеклянная перегородка с матовым рисунком"
+        }
+      ],
+      "projects": [
+        "tsvetnoj-bulvar-d-25",
+        "ul-3-ya-rybinskaya-d-18-str-4",
+        "tts-zelenopark",
+        "restoran-villa-pasta",
+        "salon-leny-leninoj",
+        "dmitrovskie-kolbasy",
+        "sports-ru",
+        "bts-7-one"
+      ],
+      "projectFilter": "partitions",
+      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
+    },
+    "steklyannye-peregorodki/steklyannye-peregorodki-dlya-garderobnoj": {
+      "gallery": [
+        {
+          "path": "assets/partition-details/wardrobe-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Стеклянная перегородка для гардеробной"
+        }
+      ],
+      "projects": [
+        "tsvetnoj-bulvar-d-25",
+        "ul-3-ya-rybinskaya-d-18-str-4",
+        "tts-zelenopark",
+        "restoran-villa-pasta",
+        "salon-leny-leninoj",
+        "dmitrovskie-kolbasy",
+        "sports-ru",
+        "bts-7-one"
+      ],
+      "projectFilter": "partitions",
+      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
+    },
+    "steklyannye-peregorodki/steklyannye-peregorodki-loft": {
+      "gallery": [
+        {
+          "path": "assets/tempered/product-loft-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Стеклянная перегородка лофт"
+        }
+      ],
+      "projects": [
+        "tsvetnoj-bulvar-d-25",
+        "ul-3-ya-rybinskaya-d-18-str-4",
+        "tts-zelenopark",
+        "restoran-villa-pasta",
+        "salon-leny-leninoj",
+        "dmitrovskie-kolbasy",
+        "sports-ru",
+        "bts-7-one"
+      ],
+      "projectFilter": "partitions",
+      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
+    },
+    "steklyannye-peregorodki/matovye-steklyannye-peregorodki": {
+      "gallery": [
+        {
+          "path": "assets/office-partitions/frosted-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Перегородка из матового стекла"
+        },
+        {
+          "path": "assets/frameless-partitions/privacy-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Стеклянная перегородка с матовыми полосами"
+        },
+        {
+          "path": "assets/partition-details/decorative-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Декоративная стеклянная перегородка с матовым рисунком"
+        }
+      ],
+      "projects": [
+        "tsvetnoj-bulvar-d-25",
+        "ul-3-ya-rybinskaya-d-18-str-4",
+        "tts-zelenopark",
+        "restoran-villa-pasta",
+        "salon-leny-leninoj",
+        "dmitrovskie-kolbasy",
+        "sports-ru",
+        "bts-7-one"
+      ],
+      "projectFilter": "partitions",
+      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
+    }
+  },
+  "generatedImages": [
+    {
+      "name": "residential",
+      "path": "assets/partition-details/residential-hd.webp",
+      "prompt": "Use case: product-mockup. Asset type: website product illustration for a glass partition manufacturer. Professional photorealistic architectural interior photograph, landscape 3:2, native high detail, bright clean natural light, realistic glass reflections and physically plausible precise construction details. No people, no text, no writing, no logos or watermark, no diagrams or ratings. This is a product illustration, not documentation of a completed customer project. Subject: A refined bright modern apartment with a clear full-height glass interior partition separating a living room from a quiet bedroom. Slim neutral perimeter channels, nearly invisible glass-to-glass joints, clear hinged glass door with realistic small patch fittings and handle. Warm pale wood floors and neutral furniture, natural daylight, wide three-quarter view showing complete glass panels and floor-ceiling junctions.",
+      "mode": "built-in imagegen"
+    },
+    {
+      "name": "wardrobe",
+      "path": "assets/partition-details/wardrobe-hd.webp",
+      "prompt": "Use case: product-mockup. Asset type: website product illustration for a glass partition manufacturer. Professional photorealistic architectural interior photograph, landscape 3:2, native high detail, bright clean natural light, realistic glass reflections and physically plausible precise construction details. No people, no text, no writing, no logos or watermark, no diagrams or ratings. This is a product illustration, not documentation of a completed customer project. Subject: A stylish contemporary walk-in wardrobe behind a floor-to-ceiling lightly smoke-tinted glass partition with slim dark metal frames and two sliding glass doors on believable ceiling track. Organized open wardrobe shelves and hanging clothing softly lit behind the glass, warm natural wood, clean bedroom foreground, precise hardware, clear credible transparent glass.",
+      "mode": "built-in imagegen"
+    },
+    {
+      "name": "sauna",
+      "path": "assets/partition-details/sauna-hd.webp",
+      "prompt": "Use case: product-mockup. Asset type: website product illustration for a glass partition manufacturer. Professional photorealistic architectural interior photograph, landscape 3:2, native high detail, bright clean natural light, realistic glass reflections and physically plausible precise construction details. No people, no text, no writing, no logos or watermark, no diagrams or ratings. This is a product illustration, not documentation of a completed customer project. Subject: A modern private sauna entrance with a full-height clear heat-resistant glass partition and closed frameless hinged glass door. Cedar benches and timber walls behind transparent glass, warm integrated light, cool stone floor outside, natural wooden vertical door pull and credible stainless hinges, clean complete floor and ceiling connections. No people, steam, fog or fire.",
+      "mode": "built-in imagegen"
+    },
+    {
+      "name": "sanitary",
+      "path": "assets/partition-details/sanitary-hd.webp",
+      "prompt": "Use case: product-mockup. Asset type: website product illustration for a glass partition manufacturer. Professional photorealistic architectural interior photograph, landscape 3:2, native high detail, bright clean natural light, realistic glass reflections and physically plausible precise construction details. No people, no text, no writing, no logos or watermark, no diagrams or ratings. This is a product illustration, not documentation of a completed customer project. Subject: A clean bright premium changing-room shower area divided by full-height satin-frosted glass sanitary partitions. Discreet stainless clamps and supports, simple hygienic stone tiles, correctly aligned shower cubicles with frosted glass hinged doors and stainless pulls, subtle daylight and realistic matte privacy glass. No people, branding or spa decorations.",
+      "mode": "built-in imagegen"
+    },
+    {
+      "name": "fire",
+      "path": "assets/partition-details/fire-hd.webp",
+      "prompt": "Use case: product-mockup. Asset type: website product illustration for a glass partition manufacturer. Professional photorealistic architectural interior photograph, landscape 3:2, native high detail, bright clean natural light, realistic glass reflections and physically plausible precise construction details. No people, no text, no writing, no logos or watermark, no diagrams or ratings. This is a product illustration, not documentation of a completed customer project. Subject: A modern clean commercial corridor with a fully glazed framed fire-barrier partition and one closed glazed hinged door. Slim sturdy dark steel frame, plausible perimeter seals, a restrained overhead door closer and stainless lever handle, natural clear glass, pale stone walls and daylight. No fire, smoke, evacuation symbols, labels or fire-resistance numbers; the image illustrates the construction visually and is not certification evidence.",
+      "mode": "built-in imagegen"
+    },
+    {
+      "name": "retail",
+      "path": "assets/partition-details/retail-hd.webp",
+      "prompt": "Use case: product-mockup. Asset type: website product illustration for a glass partition manufacturer. Professional photorealistic architectural interior photograph, landscape 3:2, native high detail, bright clean natural light, realistic glass reflections and physically plausible precise construction details. No people, no text, no writing, no logos or watermark, no diagrams or ratings. This is a product illustration, not documentation of a completed customer project. Subject: A modern shopping gallery with a tall clear all-glass shopfront partition and double glazed entry doors. Large transparent glass panes with minimal stainless patch fittings and neat floor channels, a softly lit understated fashion shop visible behind, bright natural atrium light, wide three-quarter angle. No signage, brand names, people, advertising or readable text.",
+      "mode": "built-in imagegen"
+    },
+    {
+      "name": "decorative",
+      "path": "assets/partition-details/decorative-hd.webp",
+      "prompt": "Use case: product-mockup. Asset type: website product illustration for a glass partition manufacturer. Professional photorealistic architectural interior photograph, landscape 3:2, native high detail, bright clean natural light, realistic glass reflections and physically plausible precise construction details. No people, no text, no writing, no logos or watermark, no diagrams or ratings. This is a product illustration, not documentation of a completed customer project. Subject: A bright modern living and dining interior separated by a refined decorative glass partition. Full-height clear glass panes with an elegant restrained abstract botanical satin-frosted pattern and subtle pale teal tinted accents, thin neutral top and bottom channels and a matching glass door, realistic polished edges and glass transparency. The pattern is decorative, with no words, letters, logos or symbols.",
+      "mode": "built-in imagegen"
+    }
+  ]
+}

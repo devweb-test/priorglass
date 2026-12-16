@@ -4,6 +4,7 @@
   if (!gallery) return;
   const buttons = [...gallery.querySelectorAll('[data-frameless-photo]')];
   const slides = [...gallery.querySelectorAll('.frameless-gallery-slide')];
+  if (!buttons.length) return;
   const select = index => {
     buttons.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
     slides.forEach((slide, i) => { slide.hidden = i !== index; });
