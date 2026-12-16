@@ -42,11 +42,11 @@ def specifications():
         for key, row in zip(keys, D['specifications'][:4])
     ) + '</dl>'
     deadline, price = D['specifications'][4:]
-    amount, unit = re.split(r'\s+(?=за\s)', price['value'], maxsplit=1)
+    amount = re.split(r'\s+(?=за\s)', price['value'], maxsplit=1)[0]
     return (
         '<div class="frameless-spec-card"><div class="visual-h3">Технические характеристики</div>' + specs
         + '<div class="frameless-offer"><div><span>' + e(deadline['label']) + '</span><div class="frameless-deadline">' + e(deadline['value']) + '</div></div>'
-        + '<div><span>Цена за м. кв.</span><div class="frameless-price"><span>' + e(amount) + '</span> <small>' + e(unit) + '</small></div></div></div>'
+        + '<div><span>Цена за м. кв.</span><div class="frameless-price"><span>' + e(amount) + '</span></div></div></div>'
         + '<button class="button" type="button" data-inquiry="Заказать безрамные стеклянные перегородки">Заказать' + ARROW + '</button></div>'
     )
 

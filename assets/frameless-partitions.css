@@ -29,7 +29,6 @@
 .frameless-deadline{font-size:24px;line-height:1.4;font-weight:600;color:var(--ink)}
 .frameless-price{font-size:26px;line-height:1.35;letter-spacing:-.6px;font-weight:700;color:var(--teal)}
 .frameless-price>span{white-space:nowrap}
-.frameless-price>small{display:block;font-size:15px;line-height:1.6;letter-spacing:0;font-weight:400;color:var(--muted)}
 .frameless-spec-card>.button{width:100%;justify-content:space-between;font-size:17px;min-height:57px}
 .frameless-partitions-page .frameless-spec-card>.button,.frameless-partitions-page .frameless-spec-card>.button:hover{color:#fff}
 .frameless-timeline-table th:first-child{width:auto}
