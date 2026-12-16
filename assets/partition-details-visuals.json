@@ -288,12 +288,9 @@
         },
         {
           "source": "https://priorglass.ru/wp-content/uploads/2025/11/image-37.png",
-          "path": "assets/portfolio/9bc807cfcc5857bb.webp",
-          "width": 965,
-          "height": 420,
-          "sourceBytes": 465628,
-          "bytes": 38052,
-          "sourceSha256": "2a963e590e72dcd4804a4bd451a5c134c58528a9862df44c8cfaf6e6656c7262",
+          "path": "assets/sliding-railing/railing-red7-hd.webp",
+          "width": 1902,
+          "height": 827,
           "alt": "ЖК РЭД 7"
         },
         {
@@ -512,46 +509,28 @@
     "steklyannye-peregorodki/dekorativnye-steklyannye-peregorodki": {
       "gallery": [
         {
-          "path": "assets/partition-details/decorative-hd.webp",
-          "width": 1536,
-          "height": 1024,
-          "alt": "Декоративная стеклянная перегородка с матовым рисунком"
-        },
-        {
-          "path": "assets/frameless-partitions/privacy-hd.webp",
-          "width": 1536,
-          "height": 1024,
-          "alt": "Стеклянная перегородка с матовыми полосами"
-        },
-        {
-          "path": "assets/office-partitions/frosted-hd.webp",
-          "width": 1536,
-          "height": 1024,
-          "alt": "Перегородка из матового стекла"
-        },
-        {
-          "path": "assets/residential-gallery/decorative-1-hd.webp",
+          "path": "assets/residential-gallery/decorative-1-interior-v2.webp",
           "width": 1448,
           "height": 1086,
           "alt": "Декоративная стеклянная перегородка с изображением бамбука",
           "source": "https://priorglass.ru/wp-content/uploads/Dekorativnye-steklyannye-peregorodki_1.jpg"
         },
         {
-          "path": "assets/residential-gallery/decorative-2-hd.webp",
+          "path": "assets/residential-gallery/decorative-2-interior-v2.webp",
           "width": 1448,
           "height": 1086,
           "alt": "Декоративная перегородка переговорной",
           "source": "https://priorglass.ru/wp-content/uploads/Dekorativnye-steklyannye-peregorodki_2.jpg"
         },
         {
-          "path": "assets/residential-gallery/decorative-3-hd.webp",
+          "path": "assets/residential-gallery/decorative-3-interior-v2.webp",
           "width": 1448,
           "height": 1086,
           "alt": "Стеклянная перегородка с рисунком деревьев",
           "source": "https://priorglass.ru/wp-content/uploads/Dekorativnye-steklyannye-peregorodki_3.jpg"
         },
         {
-          "path": "assets/residential-gallery/decorative-4-hd.webp",
+          "path": "assets/residential-gallery/decorative-4-interior-v2.webp",
           "width": 1448,
           "height": 1086,
           "alt": "Стеклянная перегородка с матовым геометрическим рисунком",
@@ -569,8 +548,7 @@
         "bts-7-one"
       ],
       "projectFilter": "partitions",
-      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ",
-      "galleryColumns": 4
+      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
     },
     "steklyannye-peregorodki/steklyannye-peregorodki-v-studii": {
       "gallery": [
@@ -879,6 +857,314 @@
           "height": 1122,
           "alt": "Каркасная перегородка из матового стекла",
           "source": "https://priorglass.ru/wp-content/uploads/Karkasnye-peregorodki-1.jpg"
+        }
+      ],
+      "projects": [
+        "tsvetnoj-bulvar-d-25",
+        "ul-3-ya-rybinskaya-d-18-str-4",
+        "tts-zelenopark",
+        "restoran-villa-pasta",
+        "salon-leny-leninoj",
+        "dmitrovskie-kolbasy",
+        "sports-ru",
+        "bts-7-one"
+      ],
+      "projectFilter": "partitions",
+      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
+    },
+    "steklyannye-peregorodki/tselnosteklyannye-peregorodki": {
+      "gallery": [
+        {
+          "path": "assets/remaining-partitions/statsionarnye-ofisnye-peregorodki-3-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Цельностеклянные перегородки",
+          "source": "https://priorglass.ru/wp-content/uploads/TSelnosteklyannye-peregorodki-750x600.jpg"
+        },
+        {
+          "path": "assets/remaining-partitions/tselnosteklyannye-peregorodki-2-hd.webp",
+          "width": 1512,
+          "height": 1040,
+          "alt": "Цельностеклянные перегородки на заказ",
+          "source": "https://priorglass.ru/wp-content/uploads/TSelnosteklyannye-peregorodki-iz-tonirovannogo-stekla-800x550.jpg"
+        },
+        {
+          "path": "assets/remaining-partitions/tselnosteklyannye-peregorodki-3-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Цельностеклянные перегородки в Москве",
+          "source": "https://priorglass.ru/wp-content/uploads/Steklyannye-peregorodki-9.jpg"
+        },
+        {
+          "path": "assets/remaining-partitions/tselnosteklyannye-peregorodki-4-hd.webp",
+          "width": 1450,
+          "height": 1085,
+          "alt": "Стеклянные перегородки с пескоструем",
+          "source": "https://priorglass.ru/wp-content/uploads/Steklyannye-peregorodki-s-peskostruem-800x599.jpg"
+        }
+      ],
+      "projects": [
+        "tsvetnoj-bulvar-d-25",
+        "ul-3-ya-rybinskaya-d-18-str-4",
+        "tts-zelenopark",
+        "restoran-villa-pasta",
+        "salon-leny-leninoj",
+        "dmitrovskie-kolbasy",
+        "sports-ru",
+        "bts-7-one"
+      ],
+      "projectFilter": "partitions",
+      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
+    },
+    "steklyannye-peregorodki/ofisnye/razdvizhnye-ofisnye-peregorodki": {
+      "gallery": [
+        {
+          "path": "assets/residential-gallery/transform-2-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Раздвижные офисные перегородки",
+          "source": "https://priorglass.ru/wp-content/uploads/razdvizhnye-ofisnye-peregorodki_1.png"
+        },
+        {
+          "path": "assets/remaining-partitions/razdvizhnye-ofisnye-peregorodki-2-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Раздвижные офисные перегородки",
+          "source": "https://priorglass.ru/wp-content/uploads/razdvizhnye-ofisnye-peregorodki_2.png"
+        },
+        {
+          "path": "assets/remaining-partitions/razdvizhnye-ofisnye-peregorodki-3-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Раздвижные офисные перегородки",
+          "source": "https://priorglass.ru/wp-content/uploads/razdvizhnye-ofisnye-peregorodki_3.png"
+        },
+        {
+          "path": "assets/remaining-partitions/razdvizhnye-ofisnye-peregorodki-4-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Раздвижные офисные перегородки",
+          "source": "https://priorglass.ru/wp-content/uploads/razdvizhnye-ofisnye-peregorodki_4.png"
+        }
+      ],
+      "projects": [
+        "tsvetnoj-bulvar-d-25",
+        "ul-3-ya-rybinskaya-d-18-str-4",
+        "tts-zelenopark",
+        "restoran-villa-pasta",
+        "salon-leny-leninoj",
+        "dmitrovskie-kolbasy",
+        "sports-ru",
+        "bts-7-one"
+      ],
+      "projectFilter": "partitions",
+      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
+    },
+    "steklyannye-peregorodki/ofisnye/peregorodki-ofisnye-shumostojkie": {
+      "gallery": [
+        {
+          "path": "assets/remaining-partitions/peregorodki-ofisnye-shumostojkie-1-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Изготовление офисных перегородок",
+          "source": "https://priorglass.ru/wp-content/uploads/Peregorodki-ofisnye.jpg"
+        },
+        {
+          "path": "assets/remaining-partitions/peregorodki-ofisnye-shumostojkie-2-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Перегородки офисные шумостойкие",
+          "source": "https://priorglass.ru/wp-content/uploads/2020/02/SHumoizolyacionnye-ofisnye-peregorodki_1-800x3662-1.jpg"
+        },
+        {
+          "path": "assets/remaining-partitions/peregorodki-ofisnye-shumostojkie-3-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Перегородки офисные шумостойкие -",
+          "source": "https://priorglass.ru/wp-content/uploads/2020/02/SHumoizolyacionnye-ofisnye-peregorodki_2-800x5342-1.jpg"
+        },
+        {
+          "path": "assets/remaining-partitions/peregorodki-ofisnye-shumostojkie-4-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Перегородки офисные шумостойкие -",
+          "source": "https://priorglass.ru/wp-content/uploads/2020/02/SHumoizolyacionnye-ofisnye-peregorodki_3-688x6002-1.jpg"
+        }
+      ],
+      "projects": [
+        "tsvetnoj-bulvar-d-25",
+        "ul-3-ya-rybinskaya-d-18-str-4",
+        "tts-zelenopark",
+        "restoran-villa-pasta",
+        "salon-leny-leninoj",
+        "dmitrovskie-kolbasy",
+        "sports-ru",
+        "bts-7-one"
+      ],
+      "projectFilter": "partitions",
+      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
+    },
+    "steklyannye-peregorodki/ofisnye/ofisnye-peregorodki-s-zhalyuzi": {
+      "gallery": [
+        {
+          "path": "assets/remaining-partitions/ofisnye-peregorodki-s-zhalyuzi-1-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Офисные перегородки с жалюзи",
+          "source": "https://priorglass.ru/wp-content/uploads/2020/02/ofisnye-peregorodki-s-zhalyuzi.jpg"
+        },
+        {
+          "path": "assets/remaining-partitions/ofisnye-peregorodki-s-zhalyuzi-2-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Офисные перегородки с жалюзи",
+          "source": "https://priorglass.ru/wp-content/uploads/2020/02/ofisnye-peregorodki-s-zhalyuzi_12-449x600-1.png"
+        },
+        {
+          "path": "assets/remaining-partitions/ofisnye-peregorodki-s-zhalyuzi-3-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Офисные перегородки с жалюзи",
+          "source": "https://priorglass.ru/wp-content/uploads/ofisnye-peregorodki-s-zhalyuzi_2-800x600.jpg"
+        },
+        {
+          "path": "assets/remaining-partitions/ofisnye-peregorodki-s-zhalyuzi-4-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Офисные перегородки с жалюзи",
+          "source": "https://priorglass.ru/wp-content/uploads/2020/02/ofisnye-peregorodki-s-zhalyuzi_32.jpg"
+        }
+      ],
+      "projects": [
+        "tsvetnoj-bulvar-d-25",
+        "ul-3-ya-rybinskaya-d-18-str-4",
+        "tts-zelenopark",
+        "restoran-villa-pasta",
+        "salon-leny-leninoj",
+        "dmitrovskie-kolbasy",
+        "sports-ru",
+        "bts-7-one"
+      ],
+      "projectFilter": "partitions",
+      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
+    },
+    "steklyannye-peregorodki/ofisnye/statsionarnye-ofisnye-peregorodki": {
+      "gallery": [
+        {
+          "path": "assets/remaining-partitions/statsionarnye-ofisnye-peregorodki-1-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Стационарные стеклянные перегородки",
+          "source": "https://priorglass.ru/wp-content/uploads/Peregorodki-v-ofis.jpg"
+        },
+        {
+          "path": "assets/remaining-partitions/statsionarnye-ofisnye-peregorodki-2-native.webp",
+          "width": 2700,
+          "height": 1800,
+          "alt": "Стационарные стеклянные перегородки",
+          "source": "https://priorglass.ru/wp-content/uploads/Stacionarnye-steklyannye-peregorodki_1-800x533.jpg"
+        },
+        {
+          "path": "assets/remaining-partitions/statsionarnye-ofisnye-peregorodki-3-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Стационарные стеклянные перегородки",
+          "source": "https://priorglass.ru/wp-content/uploads/Stacionarnye-steklyannye-peregorodki_2-800x533.jpg"
+        },
+        {
+          "path": "assets/remaining-partitions/statsionarnye-ofisnye-peregorodki-4-native.webp",
+          "width": 2240,
+          "height": 1500,
+          "alt": "Стационарные стеклянные перегородки",
+          "source": "https://priorglass.ru/wp-content/uploads/Stacionarnye-steklyannye-peregorodki_3-800x536.jpg"
+        }
+      ],
+      "projects": [
+        "tsvetnoj-bulvar-d-25",
+        "ul-3-ya-rybinskaya-d-18-str-4",
+        "tts-zelenopark",
+        "restoran-villa-pasta",
+        "salon-leny-leninoj",
+        "dmitrovskie-kolbasy",
+        "sports-ru",
+        "bts-7-one"
+      ],
+      "projectFilter": "partitions",
+      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
+    },
+    "steklyannye-peregorodki/ofisnye/alyuminievye-ofisnye-peregorodki": {
+      "gallery": [
+        {
+          "path": "assets/remaining-partitions/alyuminievye-ofisnye-peregorodki-1-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Алюминиевые офисные перегородки со стеклом",
+          "source": "https://priorglass.ru/wp-content/uploads/Peregorodki-dlya-ofisov.jpg"
+        },
+        {
+          "path": "assets/remaining-partitions/alyuminievye-ofisnye-peregorodki-2-hd.webp",
+          "width": 1539,
+          "height": 1022,
+          "alt": "Перегородки для офисов",
+          "source": "https://priorglass.ru/wp-content/uploads/Peregorodki-dlya-ofisov-1-800x532.jpg"
+        },
+        {
+          "path": "assets/remaining-partitions/statsionarnye-ofisnye-peregorodki-4-native.webp",
+          "width": 2240,
+          "height": 1500,
+          "alt": "Фото №1 Алюминиевые перегородки со стеклом",
+          "source": "https://priorglass.ru/wp-content/uploads/Alyuminievye-peregorodki-so-steklom_1-800x536.jpg"
+        },
+        {
+          "path": "assets/remaining-partitions/alyuminievye-ofisnye-peregorodki-4-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Алюминиевые перегородки со стеклом",
+          "source": "https://priorglass.ru/wp-content/uploads/Alyuminievye-peregorodki-so-steklom_2-800x533.jpg"
+        }
+      ],
+      "projects": [
+        "tsvetnoj-bulvar-d-25",
+        "ul-3-ya-rybinskaya-d-18-str-4",
+        "tts-zelenopark",
+        "restoran-villa-pasta",
+        "salon-leny-leninoj",
+        "dmitrovskie-kolbasy",
+        "sports-ru",
+        "bts-7-one"
+      ],
+      "projectFilter": "partitions",
+      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
+    },
+    "steklyannye-peregorodki/ofisnye/peregorodki-open-space": {
+      "gallery": [
+        {
+          "path": "assets/remaining-partitions/peregorodki-open-space-1-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Перегородки open space",
+          "source": "https://priorglass.ru/wp-content/uploads/2020/02/peregorodki-open-space-1.jpg"
+        },
+        {
+          "path": "assets/remaining-partitions/peregorodki-open-space-2-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Перегородки open space -",
+          "source": "https://priorglass.ru/wp-content/uploads/2020/02/peregorodki-OPEN-SPACE_12-800x394-1.jpg"
+        },
+        {
+          "path": "assets/remaining-partitions/peregorodki-open-space-3-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Перегородки open space -",
+          "source": "https://priorglass.ru/wp-content/uploads/2020/02/peregorodki-OPEN-SPACE_22-800x533-1.jpg"
+        },
+        {
+          "path": "assets/remaining-partitions/peregorodki-open-space-4-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Перегородки open space -",
+          "source": "https://priorglass.ru/wp-content/uploads/2020/02/peregorodki-OPEN-SPACE_32-644x600-1.jpg"
         }
       ],
       "projects": [
@@ -1659,6 +1945,399 @@
       "name": "mobile-gallery-main",
       "mode": "built-in image_gen edit",
       "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural product photo for a mobile glass partition slider. Input is the edit target. Refine this existing photograph at maximum native output resolution with landscape 3:2 framing (1536 x 1024 or greater). Improve optical sharpness, glass-edge definition, detailed realistic metalwork and surface textures. Preserve the exact layout of full-height freestanding frosted glass privacy screens with slim silver frames and T-shaped feet on castor wheels, open airy white office, timber desks, original office chairs, plants and ceiling lights. Do not redesign any screens, add new panes, enlarge panels or change frosting. Keep original daylight, white/grey/wood palette and calm composition. No new objects, no text, no watermark, no frame."
+    }
+  ],
+  "restoredRemainingPartitionImages": [
+    {
+      "path": "assets/remaining-partitions/tselnosteklyannye-peregorodki-2-hd.webp",
+      "width": 1512,
+      "height": 1040,
+      "alt": "Цельностеклянные перегородки на заказ",
+      "source": "https://priorglass.ru/wp-content/uploads/TSelnosteklyannye-peregorodki-iz-tonirovannogo-stekla-800x550.jpg",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/TSelnosteklyannye-peregorodki-iz-tonirovannogo-stekla.jpg",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality, preserving its original aspect ratio and entire field of view. Remove pixelation, blur, color noise and compression artifacts, make real glass edges and metal fittings crisp, balance exposure and white balance and retain natural textures. Remove every overlaid watermarked word/credit and translucent logo banner (including PRIORGLASS / ПРИОРГЛАСС and repeated faint lettering such as АТЭРИ) by reconstructing only the underlying real glass, walls, furniture or floor. Keep the actual camera viewpoint, perspective, room geometry, exact panel count, door and frame configuration, hinges, handles, supports, glass tint, frosting, decorative printing, integral blinds, furniture and all background objects unchanged. Do not invent extra panes, frames, objects or lettering. Do not make frosted glass clear. No new captions, watermark, frame or border. Preserve the dark smoke glass conference enclosure with rounded heavy dark top/side fascia, white office chairs, black floor and linear ceiling lights. Remove only overlaid tiled text and corner watermark; retain the dark tinted glass.\n\nSecond edit pass:\nEdit target: this restored glass conference room photograph. Remove ONLY the remaining faint repeated Cyrillic АТЭРИ lettering visible across the lower floor and glass, including lower centre and bottom right. Reconstruct uninterrupted natural stone floor texture and reflections behind all ghost letters. Leave every glass joint, ceiling, frame, chair and the full composition unchanged. No other changes. Keep this high resolution. No text or watermarks anywhere."
+    },
+    {
+      "path": "assets/remaining-partitions/tselnosteklyannye-peregorodki-3-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Цельностеклянные перегородки в Москве",
+      "source": "https://priorglass.ru/wp-content/uploads/Steklyannye-peregorodki-9.jpg",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/Steklyannye-peregorodki-9.jpg",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality, preserving its original aspect ratio and entire field of view. Remove pixelation, blur, color noise and compression artifacts, make real glass edges and metal fittings crisp, balance exposure and white balance and retain natural textures. Remove every overlaid watermarked word/credit and translucent logo banner (including PRIORGLASS / ПРИОРГЛАСС and repeated faint lettering such as АТЭРИ) by reconstructing only the underlying real glass, walls, furniture or floor. Keep the actual camera viewpoint, perspective, room geometry, exact panel count, door and frame configuration, hinges, handles, supports, glass tint, frosting, decorative printing, integral blinds, furniture and all background objects unchanged. Do not invent extra panes, frames, objects or lettering. Do not make frosted glass clear. No new captions, watermark, frame or border. Keep the exact clear frameless office corner with broad frosted stripe band and thin horizontal clear gaps at top/bottom, long metal door handles and grey carpet."
+    },
+    {
+      "path": "assets/remaining-partitions/tselnosteklyannye-peregorodki-4-hd.webp",
+      "width": 1450,
+      "height": 1085,
+      "alt": "Стеклянные перегородки с пескоструем",
+      "source": "https://priorglass.ru/wp-content/uploads/Steklyannye-peregorodki-s-peskostruem-800x599.jpg",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/Steklyannye-peregorodki-s-peskostruem.jpg",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality, preserving its original aspect ratio and entire field of view. Remove pixelation, blur, color noise and compression artifacts, make real glass edges and metal fittings crisp, balance exposure and white balance and retain natural textures. Remove every overlaid watermarked word/credit and translucent logo banner (including PRIORGLASS / ПРИОРГЛАСС and repeated faint lettering such as АТЭРИ) by reconstructing only the underlying real glass, walls, furniture or floor. Keep the actual camera viewpoint, perspective, room geometry, exact panel count, door and frame configuration, hinges, handles, supports, glass tint, frosting, decorative printing, integral blinds, furniture and all background objects unchanged. Do not invent extra panes, frames, objects or lettering. Do not make frosted glass clear. No new captions, watermark, frame or border. Keep the smooth frosted WAVE design on transparent glass walls and doors, existing chrome hinges, dark carpet and white office reception."
+    },
+    {
+      "path": "assets/remaining-partitions/tselnosteklyannye-peregorodki-body-1-hd.webp",
+      "width": 1516,
+      "height": 1038,
+      "alt": "Цельностеклянные офисные перегородки",
+      "source": "https://priorglass.ru/wp-content/uploads/Radiusnye-steklyannye-peregorodki.jpg",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/Radiusnye-steklyannye-peregorodki.jpg",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality, preserving its original aspect ratio and entire field of view. Remove pixelation, blur, color noise and compression artifacts, make real glass edges and metal fittings crisp, balance exposure and white balance and retain natural textures. Remove every overlaid watermarked word/credit and translucent logo banner (including PRIORGLASS / ПРИОРГЛАСС and repeated faint lettering such as АТЭРИ) by reconstructing only the underlying real glass, walls, furniture or floor. Keep the actual camera viewpoint, perspective, room geometry, exact panel count, door and frame configuration, hinges, handles, supports, glass tint, frosting, decorative printing, integral blinds, furniture and all background objects unchanged. Do not invent extra panes, frames, objects or lettering. Do not make frosted glass clear. No new captions, watermark, frame or border. Keep the actual CURVED frameless glass meeting room enclosure and curved overhead track, pale wood floor and black meeting chairs. Do not straighten curved glass."
+    },
+    {
+      "path": "assets/remaining-partitions/tselnosteklyannye-peregorodki-body-2-hd.webp",
+      "width": 1586,
+      "height": 992,
+      "alt": "Цельностеклянные офисные перегородки",
+      "source": "https://priorglass.ru/wp-content/uploads/Peregorodki-s-uf-pechatyu.jpg",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/Peregorodki-s-uf-pechatyu.jpg",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality, preserving its original aspect ratio and entire field of view. Remove pixelation, blur, color noise and compression artifacts, make real glass edges and metal fittings crisp, balance exposure and white balance and retain natural textures. Remove every overlaid watermarked word/credit and translucent logo banner (including PRIORGLASS / ПРИОРГЛАСС and repeated faint lettering such as АТЭРИ) by reconstructing only the underlying real glass, walls, furniture or floor. Keep the actual camera viewpoint, perspective, room geometry, exact panel count, door and frame configuration, hinges, handles, supports, glass tint, frosting, decorative printing, integral blinds, furniture and all background objects unchanged. Do not invent extra panes, frames, objects or lettering. Do not make frosted glass clear. No new captions, watermark, frame or border. The pink TULIPS with green stems are a printed image on the glass panels. Preserve their exact arrangement, transparent regions, office desks and chairs. Do not replace printed flowers with actual plants."
+    },
+    {
+      "path": "assets/remaining-partitions/tselnosteklyannye-peregorodki-body-3-hd.webp",
+      "width": 1539,
+      "height": 1022,
+      "alt": "Цельностеклянные офисные перегородки",
+      "source": "https://priorglass.ru/wp-content/uploads/Karkasnye-peregorodki-s-plenkoj.jpg",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/Karkasnye-peregorodki-s-plenkoj.jpg",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality, preserving its original aspect ratio and entire field of view. Remove pixelation, blur, color noise and compression artifacts, make real glass edges and metal fittings crisp, balance exposure and white balance and retain natural textures. Remove every overlaid watermarked word/credit and translucent logo banner (including PRIORGLASS / ПРИОРГЛАСС and repeated faint lettering such as АТЭРИ) by reconstructing only the underlying real glass, walls, furniture or floor. Keep the actual camera viewpoint, perspective, room geometry, exact panel count, door and frame configuration, hinges, handles, supports, glass tint, frosting, decorative printing, integral blinds, furniture and all background objects unchanged. Do not invent extra panes, frames, objects or lettering. Do not make frosted glass clear. No new captions, watermark, frame or border. Keep the blue-tinted film and horizontal clear stripe design of the framed glass office, corner mullion and door, carpet and adjacent desks."
+    },
+    {
+      "path": "assets/remaining-partitions/tselnosteklyannye-peregorodki-body-4-hd.webp",
+      "width": 1591,
+      "height": 988,
+      "alt": "Цельностеклянные офисные перегородки",
+      "source": "https://priorglass.ru/wp-content/uploads/Karkasnye-peregorodki-s-zhalyuzi.jpg",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/Karkasnye-peregorodki-s-zhalyuzi.jpg",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality, preserving its original aspect ratio and entire field of view. Remove pixelation, blur, color noise and compression artifacts, make real glass edges and metal fittings crisp, balance exposure and white balance and retain natural textures. Remove every overlaid watermarked word/credit and translucent logo banner (including PRIORGLASS / ПРИОРГЛАСС and repeated faint lettering such as АТЭРИ) by reconstructing only the underlying real glass, walls, furniture or floor. Keep the actual camera viewpoint, perspective, room geometry, exact panel count, door and frame configuration, hinges, handles, supports, glass tint, frosting, decorative printing, integral blinds, furniture and all background objects unchanged. Do not invent extra panes, frames, objects or lettering. Do not make frosted glass clear. No new captions, watermark, frame or border. Keep the grey framed glass with fine horizontal integrated Venetian blinds, original timber doors and corridor carpet. Restore blades precisely without merging them or replacing them with frosting."
+    },
+    {
+      "path": "assets/remaining-partitions/tselnosteklyannye-peregorodki-body-5-hd.webp",
+      "width": 1546,
+      "height": 1017,
+      "alt": "Цельностеклянные офисные перегородки",
+      "source": "https://priorglass.ru/wp-content/uploads/Karkasnye-peregorodki-s-dyurafortom.jpg",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/Karkasnye-peregorodki-s-dyurafortom.jpg",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality, preserving its original aspect ratio and entire field of view. Remove pixelation, blur, color noise and compression artifacts, make real glass edges and metal fittings crisp, balance exposure and white balance and retain natural textures. Remove every overlaid watermarked word/credit and translucent logo banner (including PRIORGLASS / ПРИОРГЛАСС and repeated faint lettering such as АТЭРИ) by reconstructing only the underlying real glass, walls, furniture or floor. Keep the actual camera viewpoint, perspective, room geometry, exact panel count, door and frame configuration, hinges, handles, supports, glass tint, frosting, decorative printing, integral blinds, furniture and all background objects unchanged. Do not invent extra panes, frames, objects or lettering. Do not make frosted glass clear. No new captions, watermark, frame or border. Preserve the black frame, clear upper glass and white OPAQUE solid lower infill panels, original timber floor and green plant. Do not convert lower panels to glass."
+    },
+    {
+      "path": "assets/remaining-partitions/tselnosteklyannye-peregorodki-body-6-hd.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Цельностеклянные офисные перегородки",
+      "source": "https://priorglass.ru/wp-content/uploads/Karkasnye-peregorodki-kombinirovannye.jpg",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/Karkasnye-peregorodki-kombinirovannye.jpg",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality, preserving its original aspect ratio and entire field of view. Remove pixelation, blur, color noise and compression artifacts, make real glass edges and metal fittings crisp, balance exposure and white balance and retain natural textures. Remove every overlaid watermarked word/credit and translucent logo banner (including PRIORGLASS / ПРИОРГЛАСС and repeated faint lettering such as АТЭРИ) by reconstructing only the underlying real glass, walls, furniture or floor. Keep the actual camera viewpoint, perspective, room geometry, exact panel count, door and frame configuration, hinges, handles, supports, glass tint, frosting, decorative printing, integral blinds, furniture and all background objects unchanged. Do not invent extra panes, frames, objects or lettering. Do not make frosted glass clear. No new captions, watermark, frame or border. Preserve the grey metal frame, horizontally striped frosted glass and dark opaque lower infill panels, metal framed door and carpet."
+    },
+    {
+      "path": "assets/residential-gallery/transform-2-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Раздвижные офисные перегородки",
+      "source": "https://priorglass.ru/wp-content/uploads/razdvizhnye-ofisnye-peregorodki_1.png",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/razdvizhnye-ofisnye-peregorodki_1.png",
+      "mode": "reused-enhanced-photo",
+      "prompt": "See docs-residential-gallery.md: transform-2."
+    },
+    {
+      "path": "assets/remaining-partitions/razdvizhnye-ofisnye-peregorodki-2-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Раздвижные офисные перегородки",
+      "source": "https://priorglass.ru/wp-content/uploads/razdvizhnye-ofisnye-peregorodki_2.png",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/razdvizhnye-ofisnye-peregorodki_2.png",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality, preserving its original aspect ratio and entire field of view. Remove pixelation, blur, color noise and compression artifacts, make real glass edges and metal fittings crisp, balance exposure and white balance and retain natural textures. Remove every overlaid watermarked word/credit and translucent logo banner (including PRIORGLASS / ПРИОРГЛАСС and repeated faint lettering such as АТЭРИ) by reconstructing only the underlying real glass, walls, furniture or floor. Keep the actual camera viewpoint, perspective, room geometry, exact panel count, door and frame configuration, hinges, handles, supports, glass tint, frosting, decorative printing, integral blinds, furniture and all background objects unchanged. Do not invent extra panes, frames, objects or lettering. Do not make frosted glass clear. No new captions, watermark, frame or border. Preserve the pale yellow decorative glass panels with the original white concentric CIRCLE FLOWER print, sliding arrangement, lower horizontal stripes and meeting table/chairs."
+    },
+    {
+      "path": "assets/remaining-partitions/razdvizhnye-ofisnye-peregorodki-3-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Раздвижные офисные перегородки",
+      "source": "https://priorglass.ru/wp-content/uploads/razdvizhnye-ofisnye-peregorodki_3.png",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/razdvizhnye-ofisnye-peregorodki_3.png",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality, preserving its original aspect ratio and entire field of view. Remove pixelation, blur, color noise and compression artifacts, make real glass edges and metal fittings crisp, balance exposure and white balance and retain natural textures. Remove every overlaid watermarked word/credit and translucent logo banner (including PRIORGLASS / ПРИОРГЛАСС and repeated faint lettering such as АТЭРИ) by reconstructing only the underlying real glass, walls, furniture or floor. Keep the actual camera viewpoint, perspective, room geometry, exact panel count, door and frame configuration, hinges, handles, supports, glass tint, frosting, decorative printing, integral blinds, furniture and all background objects unchanged. Do not invent extra panes, frames, objects or lettering. Do not make frosted glass clear. No new captions, watermark, frame or border. Preserve the original BROWN OPAQUE FOLDING ACOUSTIC WALL panels parked at the right, chairs and black teaching board. Do not change their material to glass."
+    },
+    {
+      "path": "assets/remaining-partitions/razdvizhnye-ofisnye-peregorodki-4-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Раздвижные офисные перегородки",
+      "source": "https://priorglass.ru/wp-content/uploads/razdvizhnye-ofisnye-peregorodki_4.png",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/razdvizhnye-ofisnye-peregorodki_4.png",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality, preserving its original aspect ratio and entire field of view. Remove pixelation, blur, color noise and compression artifacts, make real glass edges and metal fittings crisp, balance exposure and white balance and retain natural textures. Remove every overlaid watermarked word/credit and translucent logo banner (including PRIORGLASS / ПРИОРГЛАСС and repeated faint lettering such as АТЭРИ) by reconstructing only the underlying real glass, walls, furniture or floor. Keep the actual camera viewpoint, perspective, room geometry, exact panel count, door and frame configuration, hinges, handles, supports, glass tint, frosting, decorative printing, integral blinds, furniture and all background objects unchanged. Do not invent extra panes, frames, objects or lettering. Do not make frosted glass clear. No new captions, watermark, frame or border. Preserve the symmetrical frosted glass double sliding doors, long paired handles, top roller mechanism and surrounding diagonal clear geometric pattern."
+    },
+    {
+      "path": "assets/remaining-partitions/peregorodki-ofisnye-shumostojkie-1-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Изготовление офисных перегородок",
+      "source": "https://priorglass.ru/wp-content/uploads/Peregorodki-ofisnye.jpg",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/Peregorodki-ofisnye.jpg",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality, preserving its original aspect ratio and entire field of view. Remove pixelation, blur, color noise and compression artifacts, make real glass edges and metal fittings crisp, balance exposure and white balance and retain natural textures. Remove every overlaid watermarked word/credit and translucent logo banner (including PRIORGLASS / ПРИОРГЛАСС and repeated faint lettering such as АТЭРИ) by reconstructing only the underlying real glass, walls, furniture or floor. Keep the actual camera viewpoint, perspective, room geometry, exact panel count, door and frame configuration, hinges, handles, supports, glass tint, frosting, decorative printing, integral blinds, furniture and all background objects unchanged. Do not invent extra panes, frames, objects or lettering. Do not make frosted glass clear. No new captions, watermark, frame or border. Preserve the exact original office partition construction, original glass finish, doors and all surrounding furniture."
+    },
+    {
+      "path": "assets/remaining-partitions/peregorodki-ofisnye-shumostojkie-2-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Перегородки офисные шумостойкие",
+      "source": "https://priorglass.ru/wp-content/uploads/2020/02/SHumoizolyacionnye-ofisnye-peregorodki_1-800x3662-1.jpg",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/2020/02/SHumoizolyacionnye-ofisnye-peregorodki_1-800x3662-1.jpg",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality, preserving its original aspect ratio and entire field of view. Remove pixelation, blur, color noise and compression artifacts, make real glass edges and metal fittings crisp, balance exposure and white balance and retain natural textures. Remove every overlaid watermarked word/credit and translucent logo banner (including PRIORGLASS / ПРИОРГЛАСС and repeated faint lettering such as АТЭРИ) by reconstructing only the underlying real glass, walls, furniture or floor. Keep the actual camera viewpoint, perspective, room geometry, exact panel count, door and frame configuration, hinges, handles, supports, glass tint, frosting, decorative printing, integral blinds, furniture and all background objects unchanged. Do not invent extra panes, frames, objects or lettering. Do not make frosted glass clear. No new captions, watermark, frame or border. Preserve the exact original office partition construction, original glass finish, doors and all surrounding furniture."
+    },
+    {
+      "path": "assets/remaining-partitions/peregorodki-ofisnye-shumostojkie-3-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Перегородки офисные шумостойкие -",
+      "source": "https://priorglass.ru/wp-content/uploads/2020/02/SHumoizolyacionnye-ofisnye-peregorodki_2-800x5342-1.jpg",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/2020/02/SHumoizolyacionnye-ofisnye-peregorodki_2-800x5342-1.jpg",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality, preserving its original aspect ratio and entire field of view. Remove pixelation, blur, color noise and compression artifacts, make real glass edges and metal fittings crisp, balance exposure and white balance and retain natural textures. Remove every overlaid watermarked word/credit and translucent logo banner (including PRIORGLASS / ПРИОРГЛАСС and repeated faint lettering such as АТЭРИ) by reconstructing only the underlying real glass, walls, furniture or floor. Keep the actual camera viewpoint, perspective, room geometry, exact panel count, door and frame configuration, hinges, handles, supports, glass tint, frosting, decorative printing, integral blinds, furniture and all background objects unchanged. Do not invent extra panes, frames, objects or lettering. Do not make frosted glass clear. No new captions, watermark, frame or border. Preserve the exact overhead sliding rail and roller carriages, broad horizontal frosted privacy stripe on clear glass, office chairs and timber floor."
+    },
+    {
+      "path": "assets/remaining-partitions/peregorodki-ofisnye-shumostojkie-4-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Перегородки офисные шумостойкие -",
+      "source": "https://priorglass.ru/wp-content/uploads/2020/02/SHumoizolyacionnye-ofisnye-peregorodki_3-688x6002-1.jpg",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/2020/02/SHumoizolyacionnye-ofisnye-peregorodki_3-688x6002-1.jpg",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality, preserving its original aspect ratio and entire field of view. Remove pixelation, blur, color noise and compression artifacts, make real glass edges and metal fittings crisp, balance exposure and white balance and retain natural textures. Remove every overlaid watermarked word/credit and translucent logo banner (including PRIORGLASS / ПРИОРГЛАСС and repeated faint lettering such as АТЭРИ) by reconstructing only the underlying real glass, walls, furniture or floor. Keep the actual camera viewpoint, perspective, room geometry, exact panel count, door and frame configuration, hinges, handles, supports, glass tint, frosting, decorative printing, integral blinds, furniture and all background objects unchanged. Do not invent extra panes, frames, objects or lettering. Do not make frosted glass clear. No new captions, watermark, frame or border. Preserve the green-tinted frosted glass corridor, doors, panel joints and tiled floor; keep the original door number if legible, with no new invented text."
+    },
+    {
+      "path": "assets/remaining-partitions/ofisnye-peregorodki-s-zhalyuzi-1-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Офисные перегородки с жалюзи",
+      "source": "https://priorglass.ru/wp-content/uploads/2020/02/ofisnye-peregorodki-s-zhalyuzi.jpg",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/2020/02/ofisnye-peregorodki-s-zhalyuzi.jpg",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality, preserving its original aspect ratio and entire field of view. Remove pixelation, blur, color noise and compression artifacts, make real glass edges and metal fittings crisp, balance exposure and white balance and retain natural textures. Remove every overlaid watermarked word/credit and translucent logo banner (including PRIORGLASS / ПРИОРГЛАСС and repeated faint lettering such as АТЭРИ) by reconstructing only the underlying real glass, walls, furniture or floor. Keep the actual camera viewpoint, perspective, room geometry, exact panel count, door and frame configuration, hinges, handles, supports, glass tint, frosting, decorative printing, integral blinds, furniture and all background objects unchanged. Do not invent extra panes, frames, objects or lettering. Do not make frosted glass clear. No new captions, watermark, frame or border. Preserve the silver/dark grey framed office glass with horizontal integrated Venetian blinds, white frosted-glass door and light wood floor."
+    },
+    {
+      "path": "assets/remaining-partitions/ofisnye-peregorodki-s-zhalyuzi-2-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Офисные перегородки с жалюзи",
+      "source": "https://priorglass.ru/wp-content/uploads/2020/02/ofisnye-peregorodki-s-zhalyuzi_12-449x600-1.png",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/2020/02/ofisnye-peregorodki-s-zhalyuzi_12-449x600-1.png",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality, preserving its original aspect ratio and entire field of view. Remove pixelation, blur, color noise and compression artifacts, make real glass edges and metal fittings crisp, balance exposure and white balance and retain natural textures. Remove every overlaid watermarked word/credit and translucent logo banner (including PRIORGLASS / ПРИОРГЛАСС and repeated faint lettering such as АТЭРИ) by reconstructing only the underlying real glass, walls, furniture or floor. Keep the actual camera viewpoint, perspective, room geometry, exact panel count, door and frame configuration, hinges, handles, supports, glass tint, frosting, decorative printing, integral blinds, furniture and all background objects unchanged. Do not invent extra panes, frames, objects or lettering. Do not make frosted glass clear. No new captions, watermark, frame or border. Preserve the close perspective of fine horizontal Venetian blinds in framed glass and timber doors along a warm office corridor. Do not turn blinds into etched stripes."
+    },
+    {
+      "path": "assets/remaining-partitions/ofisnye-peregorodki-s-zhalyuzi-3-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Офисные перегородки с жалюзи",
+      "source": "https://priorglass.ru/wp-content/uploads/ofisnye-peregorodki-s-zhalyuzi_2-800x600.jpg",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/ofisnye-peregorodki-s-zhalyuzi_2.jpg",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality, preserving its original aspect ratio and entire field of view. Remove pixelation, blur, color noise and compression artifacts, make real glass edges and metal fittings crisp, balance exposure and white balance and retain natural textures. Remove every overlaid watermarked word/credit and translucent logo banner (including PRIORGLASS / ПРИОРГЛАСС and repeated faint lettering such as АТЭРИ) by reconstructing only the underlying real glass, walls, furniture or floor. Keep the actual camera viewpoint, perspective, room geometry, exact panel count, door and frame configuration, hinges, handles, supports, glass tint, frosting, decorative printing, integral blinds, furniture and all background objects unchanged. Do not invent extra panes, frames, objects or lettering. Do not make frosted glass clear. No new captions, watermark, frame or border. Preserve all fine real Venetian blind slats, corner frame, original conference table/chairs, open timber-framed doorway and blue chairs. Remove the faint repeated overlaid credit lettering from the surfaces only."
+    },
+    {
+      "path": "assets/remaining-partitions/ofisnye-peregorodki-s-zhalyuzi-4-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Офисные перегородки с жалюзи",
+      "source": "https://priorglass.ru/wp-content/uploads/2020/02/ofisnye-peregorodki-s-zhalyuzi_32.jpg",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/2020/02/ofisnye-peregorodki-s-zhalyuzi_32.jpg",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality, preserving its original aspect ratio and entire field of view. Remove pixelation, blur, color noise and compression artifacts, make real glass edges and metal fittings crisp, balance exposure and white balance and retain natural textures. Remove every overlaid watermarked word/credit and translucent logo banner (including PRIORGLASS / ПРИОРГЛАСС and repeated faint lettering such as АТЭРИ) by reconstructing only the underlying real glass, walls, furniture or floor. Keep the actual camera viewpoint, perspective, room geometry, exact panel count, door and frame configuration, hinges, handles, supports, glass tint, frosting, decorative printing, integral blinds, furniture and all background objects unchanged. Do not invent extra panes, frames, objects or lettering. Do not make frosted glass clear. No new captions, watermark, frame or border. Preserve the dark grey corner profiles, thin horizontal Venetian blinds inside glass, conference room furniture and warm timber floor."
+    },
+    {
+      "path": "assets/remaining-partitions/statsionarnye-ofisnye-peregorodki-1-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Стационарные стеклянные перегородки",
+      "source": "https://priorglass.ru/wp-content/uploads/Peregorodki-v-ofis.jpg",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/Peregorodki-v-ofis.jpg",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality, preserving its original aspect ratio and entire field of view. Remove pixelation, blur, color noise and compression artifacts, make real glass edges and metal fittings crisp, balance exposure and white balance and retain natural textures. Remove every overlaid watermarked word/credit and translucent logo banner (including PRIORGLASS / ПРИОРГЛАСС and repeated faint lettering such as АТЭРИ) by reconstructing only the underlying real glass, walls, furniture or floor. Keep the actual camera viewpoint, perspective, room geometry, exact panel count, door and frame configuration, hinges, handles, supports, glass tint, frosting, decorative printing, integral blinds, furniture and all background objects unchanged. Do not invent extra panes, frames, objects or lettering. Do not make frosted glass clear. No new captions, watermark, frame or border. Preserve the exact aluminium-framed office corner, frosted glass with alternating horizontal clear bands, framed glass doors, tiled floor and suspended ceiling."
+    },
+    {
+      "path": "assets/remaining-partitions/statsionarnye-ofisnye-peregorodki-2-native.webp",
+      "width": 2700,
+      "height": 1800,
+      "alt": "Стационарные стеклянные перегородки",
+      "source": "https://priorglass.ru/wp-content/uploads/Stacionarnye-steklyannye-peregorodki_1-800x533.jpg",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/Stacionarnye-steklyannye-peregorodki_1.jpg",
+      "mode": "native-original",
+      "prompt": ""
+    },
+    {
+      "path": "assets/remaining-partitions/statsionarnye-ofisnye-peregorodki-3-hd.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Стационарные стеклянные перегородки",
+      "source": "https://priorglass.ru/wp-content/uploads/Stacionarnye-steklyannye-peregorodki_2-800x533.jpg",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/Stacionarnye-steklyannye-peregorodki_2.jpg",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality, preserving its original aspect ratio and entire field of view. Remove pixelation, blur, color noise and compression artifacts, make real glass edges and metal fittings crisp, balance exposure and white balance and retain natural textures. Remove every overlaid watermarked word/credit and translucent logo banner (including PRIORGLASS / ПРИОРГЛАСС and repeated faint lettering such as АТЭРИ) by reconstructing only the underlying real glass, walls, furniture or floor. Keep the actual camera viewpoint, perspective, room geometry, exact panel count, door and frame configuration, hinges, handles, supports, glass tint, frosting, decorative printing, integral blinds, furniture and all background objects unchanged. Do not invent extra panes, frames, objects or lettering. Do not make frosted glass clear. No new captions, watermark, frame or border. Preserve the complete wide view of the original frameless office glass corner and long corridor, slim clear door, suspended ceiling, desk/cabinet arrangement and brown carpet. No cropping to a detail."
+    },
+    {
+      "path": "assets/remaining-partitions/statsionarnye-ofisnye-peregorodki-4-native.webp",
+      "width": 2240,
+      "height": 1500,
+      "alt": "Стационарные стеклянные перегородки",
+      "source": "https://priorglass.ru/wp-content/uploads/Stacionarnye-steklyannye-peregorodki_3-800x536.jpg",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/Stacionarnye-steklyannye-peregorodki_3.jpg",
+      "mode": "native-original",
+      "prompt": ""
+    },
+    {
+      "path": "assets/remaining-partitions/alyuminievye-ofisnye-peregorodki-1-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Алюминиевые офисные перегородки со стеклом",
+      "source": "https://priorglass.ru/wp-content/uploads/Peregorodki-dlya-ofisov.jpg",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/Peregorodki-dlya-ofisov.jpg",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality, preserving its original aspect ratio and entire field of view. Remove pixelation, blur, color noise and compression artifacts, make real glass edges and metal fittings crisp, balance exposure and white balance and retain natural textures. Remove every overlaid watermarked word/credit and translucent logo banner (including PRIORGLASS / ПРИОРГЛАСС and repeated faint lettering such as АТЭРИ) by reconstructing only the underlying real glass, walls, furniture or floor. Keep the actual camera viewpoint, perspective, room geometry, exact panel count, door and frame configuration, hinges, handles, supports, glass tint, frosting, decorative printing, integral blinds, furniture and all background objects unchanged. Do not invent extra panes, frames, objects or lettering. Do not make frosted glass clear. No new captions, watermark, frame or border. Preserve the pale cyan frosted glass in slim aluminium frames and two doors around a central beige square column, striped dark carpet and original ceiling."
+    },
+    {
+      "path": "assets/remaining-partitions/alyuminievye-ofisnye-peregorodki-2-hd.webp",
+      "width": 1539,
+      "height": 1022,
+      "alt": "Перегородки для офисов",
+      "source": "https://priorglass.ru/wp-content/uploads/Peregorodki-dlya-ofisov-1-800x532.jpg",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/Peregorodki-dlya-ofisov-1.jpg",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality, preserving its original aspect ratio and entire field of view. Remove pixelation, blur, color noise and compression artifacts, make real glass edges and metal fittings crisp, balance exposure and white balance and retain natural textures. Remove every overlaid watermarked word/credit and translucent logo banner (including PRIORGLASS / ПРИОРГЛАСС and repeated faint lettering such as АТЭРИ) by reconstructing only the underlying real glass, walls, furniture or floor. Keep the actual camera viewpoint, perspective, room geometry, exact panel count, door and frame configuration, hinges, handles, supports, glass tint, frosting, decorative printing, integral blinds, furniture and all background objects unchanged. Do not invent extra panes, frames, objects or lettering. Do not make frosted glass clear. No new captions, watermark, frame or border. Preserve the grey aluminium frames and long corridor of frosted glass with thin clear horizontal bands, full-height door and pale glossy floor."
+    },
+    {
+      "path": "assets/remaining-partitions/alyuminievye-ofisnye-peregorodki-4-hd.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Алюминиевые перегородки со стеклом",
+      "source": "https://priorglass.ru/wp-content/uploads/Alyuminievye-peregorodki-so-steklom_2-800x533.jpg",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/Alyuminievye-peregorodki-so-steklom_2.jpg",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality, preserving its original aspect ratio and entire field of view. Remove pixelation, blur, color noise and compression artifacts, make real glass edges and metal fittings crisp, balance exposure and white balance and retain natural textures. Remove every overlaid watermarked word/credit and translucent logo banner (including PRIORGLASS / ПРИОРГЛАСС and repeated faint lettering such as АТЭРИ) by reconstructing only the underlying real glass, walls, furniture or floor. Keep the actual camera viewpoint, perspective, room geometry, exact panel count, door and frame configuration, hinges, handles, supports, glass tint, frosting, decorative printing, integral blinds, furniture and all background objects unchanged. Do not invent extra panes, frames, objects or lettering. Do not make frosted glass clear. No new captions, watermark, frame or border. Preserve the clear glass office enclosure with slim silver frames, frosted central band and two rows of round dots, grey modular carpet and original tall metal shelving."
+    },
+    {
+      "path": "assets/remaining-partitions/peregorodki-open-space-1-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Перегородки open space",
+      "source": "https://priorglass.ru/wp-content/uploads/2020/02/peregorodki-open-space-1.jpg",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/2020/02/peregorodki-open-space-1.jpg",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality, preserving its original aspect ratio and entire field of view. Remove pixelation, blur, color noise and compression artifacts, make real glass edges and metal fittings crisp, balance exposure and white balance and retain natural textures. Remove every overlaid watermarked word/credit and translucent logo banner (including PRIORGLASS / ПРИОРГЛАСС and repeated faint lettering such as АТЭРИ) by reconstructing only the underlying real glass, walls, furniture or floor. Keep the actual camera viewpoint, perspective, room geometry, exact panel count, door and frame configuration, hinges, handles, supports, glass tint, frosting, decorative printing, integral blinds, furniture and all background objects unchanged. Do not invent extra panes, frames, objects or lettering. Do not make frosted glass clear. No new captions, watermark, frame or border. Preserve the freestanding modular open-plan office cubicles with grey/dark blue frames, pale opaque lower panels, frosted upper glass, doorway openings and pale carpet."
+    },
+    {
+      "path": "assets/remaining-partitions/peregorodki-open-space-2-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Перегородки open space -",
+      "source": "https://priorglass.ru/wp-content/uploads/2020/02/peregorodki-OPEN-SPACE_12-800x394-1.jpg",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/2020/02/peregorodki-OPEN-SPACE_12-800x394-1.jpg",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality, preserving its original aspect ratio and entire field of view. Remove pixelation, blur, color noise and compression artifacts, make real glass edges and metal fittings crisp, balance exposure and white balance and retain natural textures. Remove every overlaid watermarked word/credit and translucent logo banner (including PRIORGLASS / ПРИОРГЛАСС and repeated faint lettering such as АТЭРИ) by reconstructing only the underlying real glass, walls, furniture or floor. Keep the actual camera viewpoint, perspective, room geometry, exact panel count, door and frame configuration, hinges, handles, supports, glass tint, frosting, decorative printing, integral blinds, furniture and all background objects unchanged. Do not invent extra panes, frames, objects or lettering. Do not make frosted glass clear. No new captions, watermark, frame or border. Preserve the original white/grey glass office screens and angled YELLOW/BROWN printed ribbon pattern. Retain all exact printed stripes, desk chairs and clear glass regions."
+    },
+    {
+      "path": "assets/remaining-partitions/peregorodki-open-space-3-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Перегородки open space -",
+      "source": "https://priorglass.ru/wp-content/uploads/2020/02/peregorodki-OPEN-SPACE_22-800x533-1.jpg",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/2020/02/peregorodki-OPEN-SPACE_22-800x533-1.jpg",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality, preserving its original aspect ratio and entire field of view. Remove pixelation, blur, color noise and compression artifacts, make real glass edges and metal fittings crisp, balance exposure and white balance and retain natural textures. Remove every overlaid watermarked word/credit and translucent logo banner (including PRIORGLASS / ПРИОРГЛАСС and repeated faint lettering such as АТЭРИ) by reconstructing only the underlying real glass, walls, furniture or floor. Keep the actual camera viewpoint, perspective, room geometry, exact panel count, door and frame configuration, hinges, handles, supports, glass tint, frosting, decorative printing, integral blinds, furniture and all background objects unchanged. Do not invent extra panes, frames, objects or lettering. Do not make frosted glass clear. No new captions, watermark, frame or border. Preserve the black framed glass meeting cube, adjacent orange floor area and pale timber high table/stools by the original large window. No additional panels."
+    },
+    {
+      "path": "assets/remaining-partitions/peregorodki-open-space-4-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Перегородки open space -",
+      "source": "https://priorglass.ru/wp-content/uploads/2020/02/peregorodki-OPEN-SPACE_32-644x600-1.jpg",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/2020/02/peregorodki-OPEN-SPACE_32-644x600-1.jpg",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality, preserving its original aspect ratio and entire field of view. Remove pixelation, blur, color noise and compression artifacts, make real glass edges and metal fittings crisp, balance exposure and white balance and retain natural textures. Remove every overlaid watermarked word/credit and translucent logo banner (including PRIORGLASS / ПРИОРГЛАСС and repeated faint lettering such as АТЭРИ) by reconstructing only the underlying real glass, walls, furniture or floor. Keep the actual camera viewpoint, perspective, room geometry, exact panel count, door and frame configuration, hinges, handles, supports, glass tint, frosting, decorative printing, integral blinds, furniture and all background objects unchanged. Do not invent extra panes, frames, objects or lettering. Do not make frosted glass clear. No new captions, watermark, frame or border. Preserve the freestanding low frosted glass cubicles with exposed glass edges and square frosted/clear upper pattern, chair, warm timber floor and curved window wall. Do not turn low screens into full-height walls."
+    },
+    {
+      "path": "assets/remaining-partitions/statsionarnye-ofisnye-peregorodki-3-hd.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Цельностеклянные перегородки",
+      "source": "https://priorglass.ru/wp-content/uploads/TSelnosteklyannye-peregorodki-750x600.jpg",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/TSelnosteklyannye-peregorodki.jpg",
+      "mode": "reused-original-view",
+      "prompt": "Reuses https://priorglass.ru/wp-content/uploads/Stacionarnye-steklyannye-peregorodki_2-800x533.jpg"
+    },
+    {
+      "path": "assets/remaining-partitions/statsionarnye-ofisnye-peregorodki-4-native.webp",
+      "width": 2240,
+      "height": 1500,
+      "alt": "Фото №1 Алюминиевые перегородки со стеклом",
+      "source": "https://priorglass.ru/wp-content/uploads/Alyuminievye-peregorodki-so-steklom_1-800x536.jpg",
+      "downloadedSource": "https://priorglass.ru/wp-content/uploads/Alyuminievye-peregorodki-so-steklom_1.jpg",
+      "mode": "reused-original-view",
+      "prompt": "Reuses https://priorglass.ru/wp-content/uploads/Stacionarnye-steklyannye-peregorodki_3-800x536.jpg"
+    }
+  ],
+  "restoredRed7GalleryImage": {
+    "source": "https://priorglass.ru/wp-content/uploads/2025/11/image-37.png",
+    "path": "assets/sliding-railing/railing-red7-hd.webp",
+    "width": 1902,
+    "height": 827,
+    "alt": "ЖК РЭД 7",
+    "mode": "built-in image_gen edit",
+    "prompt": "Use case: precise-object-edit. Asset type: high quality large website gallery photograph. Input image is the edit target, an existing photograph of the real RED7 building with red terraced facade and glass balcony railings. Restore and enhance this exact photo to maximum native output quality and size, preferably 3072 pixels wide. Keep the same wide approximately 2.3:1 composition, building geometry, window positions, terraced silhouette, red facade colours, balcony glass layout and rooftop equipment unchanged. Recover clean fine architectural detail, sharp glass edges, realistic transparency, reflections and facade texture; reduce pixelation, blur and compression artifacts without oversharpening or synthetic patterns. Natural daylight, photorealistic architectural photography. Keep all existing structures, no new floors, windows or balconies. No text, logo, watermark, UI or border. Return one finished large photograph."
+  },
+  "restyledDecorativeGallery": [
+    {
+      "path": "assets/residential-gallery/decorative-1-interior-v2.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Декоративная стеклянная перегородка с изображением бамбука",
+      "source": "https://priorglass.ru/wp-content/uploads/Dekorativnye-steklyannye-peregorodki_1.jpg",
+      "editTarget": "assets/residential-gallery/decorative-1-hd.webp",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: realistic interior website gallery illustration. Input image is the edit target. Update the colours, shades and interior furnishings as requested while preserving the photographed decorative glass construction. Keep the tall bamboo print on glass but shift its saturated neon green palette to sophisticated muted jade, sage and teal tones, with warm cream ceilings and pale oak floor. Replace the dark meeting chairs behind the glass with contemporary cream upholstered chairs and change the hanging lights to slim brass circular pendants. Preserve the glass wall geometry, bamboo pattern subject, daylight and camera position. High quality photorealistic architectural interior photography, crisp glass edges, realistic transparency and reflections, natural materials. Wide landscape image at maximum native size, no border, no added text, no watermark. Do not remove the decorative glass or change its opening geometry."
+    },
+    {
+      "path": "assets/residential-gallery/decorative-2-interior-v2.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Декоративная перегородка переговорной",
+      "source": "https://priorglass.ru/wp-content/uploads/Dekorativnye-steklyannye-peregorodki_2.jpg",
+      "editTarget": "assets/residential-gallery/decorative-2-hd.webp",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: realistic interior website gallery illustration. Input image is the edit target. Update the colours, shades and interior furnishings as requested while preserving the photographed decorative glass construction. Replace the vivid orange acoustic panels inside the glass meeting room with dusty teal textured panels. Change the dark walnut interior cladding to warm light oak and the meeting chairs to sand beige upholstery, retaining their type and arrangement. Replace the lime green lounge chair outside the glass with a modern deep teal rounded armchair. Preserve the decorative frosted abstract pattern and glass partition dimensions. High quality photorealistic architectural interior photography, crisp glass edges, realistic transparency and reflections, natural materials. Wide landscape image at maximum native size, no border, no added text, no watermark. Do not remove the decorative glass or change its opening geometry."
+    },
+    {
+      "path": "assets/residential-gallery/decorative-3-interior-v2.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Стеклянная перегородка с рисунком деревьев",
+      "source": "https://priorglass.ru/wp-content/uploads/Dekorativnye-steklyannye-peregorodki_3.jpg",
+      "editTarget": "assets/residential-gallery/decorative-3-hd.webp",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: realistic interior website gallery illustration. Input image is the edit target. Update the colours, shades and interior furnishings as requested while preserving the photographed decorative glass construction. Give the corridor a brighter warm neutral palette: change charcoal walls to pale greige, black frames to medium graphite, and carpet to warm sand. Keep the forest print on the glass but tint it subtle sage grey rather than stark black. Add one modern slim bench and a small leafy plant in a clay pot along the corridor without blocking glass doors. Preserve glass panel layout, forest print detail and perspective. High quality photorealistic architectural interior photography, crisp glass edges, realistic transparency and reflections, natural materials. Wide landscape image at maximum native size, no border, no added text, no watermark. Do not remove the decorative glass or change its opening geometry."
+    },
+    {
+      "path": "assets/residential-gallery/decorative-4-interior-v2.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Стеклянная перегородка с матовым геометрическим рисунком",
+      "source": "https://priorglass.ru/wp-content/uploads/Dekorativnye-steklyannye-peregorodki_4.jpg",
+      "editTarget": "assets/residential-gallery/decorative-4-hd.webp",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: realistic interior website gallery illustration. Input image is the edit target. Update the colours, shades and interior furnishings as requested while preserving the photographed decorative glass construction. Modernize the interior behind the patterned glass: change beige walls to soft warm white with a subtle sage accent, timber door to light oak, dark floor to pale warm stone, and black frames to charcoal grey. Replace the old wall clock with a clean round minimalist clock and the small tree with a contemporary tall plant in a light ceramic pot. Replace the left lettered sign with a plain frosted pane without text. Keep the broad intersecting frosted wave glass pattern, glass panel layout and viewpoint. High quality photorealistic architectural interior photography, crisp glass edges, realistic transparency and reflections, natural materials. Wide landscape image at maximum native size, no border, no added text, no watermark. Do not remove the decorative glass or change its opening geometry."
     }
   ]
 }

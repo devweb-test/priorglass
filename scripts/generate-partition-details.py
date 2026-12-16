@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render non-office partition pages in the approved frameless detail template."""
+"""Render partition pages in the approved frameless detail template."""
 from copy import deepcopy
 import json
 from pathlib import Path
@@ -159,8 +159,9 @@ def build(page):
             + contacts(page['title'] + ': изготовление и монтаж') + '</section>' + str(portfolio)
             + str(local(HOME.select_one('#certificates'))) + str(process)
             + str(local(HOME.select_one('#benefits'))) + str(local(HOME.select_one('.clients-section'))) + str(questions))
-    if len(Path(page['slug']).parts) == 2:
-        main = str(local(fragment(main), '../'))
+    depth = len(Path(page['slug']).parts)
+    if depth > 1:
+        main = str(local(fragment(main), '../' * (depth - 1)))
     write_page(page['slug'], 'frameless-partitions', page['title'], '', main,
                extra_styles=('frameless-partitions.css', 'partition-details.css'),
                extra_scripts=('frameless-partitions.js',))
@@ -169,4 +170,4 @@ def build(page):
 
 for page in DATA['pages']:
     build(page)
-print('Rendered', len(DATA['pages']), 'non-office pages without rewriting source copy.')
+print('Rendered', len(DATA['pages']), 'partition pages without rewriting source copy.')

@@ -27,11 +27,21 @@ PARTITION_DETAIL_SLUGS = (
     'steklyannye-peregorodki/steklyannye-peregorodki-loft',
     'steklyannye-peregorodki/matovye-steklyannye-peregorodki',
 )
+PARTITION_DETAIL_SLUGS += (
+    'steklyannye-peregorodki/tselnosteklyannye-peregorodki',
+    'steklyannye-peregorodki/ofisnye/razdvizhnye-ofisnye-peregorodki',
+    'steklyannye-peregorodki/ofisnye/peregorodki-ofisnye-shumostojkie',
+    'steklyannye-peregorodki/ofisnye/ofisnye-peregorodki-s-zhalyuzi',
+    'steklyannye-peregorodki/ofisnye/statsionarnye-ofisnye-peregorodki',
+    'steklyannye-peregorodki/ofisnye/alyuminievye-ofisnye-peregorodki',
+    'steklyannye-peregorodki/ofisnye/peregorodki-open-space',
+)
 COMPANY_SLUGS += PARTITION_DETAIL_SLUGS
 GLASS_THICKNESS_SLUGS = tuple('prozrachnoe-steklo/' + slug for slug in ('steklo-2-mm', 'steklo-3-mm', 'steklo-4mm', 'steklo-5mm', 'steklo-6mm', 'steklo-8mm', 'steklo-10mm', 'steklo-12-mm', 'steklo-15-mm', 'steklo-19-mm'))
 FOOTER_ANCHORS = {'factory': 'o-nas/proizvodstvo', 'certificates': 'o-nas/sertifikaty', 'reviews': 'o-nas/otzyvy-o-kompanii', 'articles': 'stat-i'}
 LOCAL_PAGE_ALIASES = {'steklyannye-peregorodki/ofisnye': 'ofisnye-peregorodki'}
 LOCAL_PAGE_ALIASES.update({
+    'mobilnye-peregorodki/peregorodki-open-space': 'steklyannye-peregorodki/ofisnye/peregorodki-open-space',
     'karkasnye-peregorodki': 'steklyannye-peregorodki/karkasnye-peregorodki',
     'mobilnye-peregorodki': 'steklyannye-peregorodki/mobilnye-peregorodki',
     'santekhnicheskie-peregorodki': 'steklyannye-peregorodki/santekhnicheskie-peregorodki',
