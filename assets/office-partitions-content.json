@@ -1,0 +1,416 @@
+{
+  "source": "https://priorglass.ru/ofisnye-peregorodki/",
+  "title": "Офисные перегородки",
+  "introHtml": "<p>Для быстрого и бюджетного решения по разграничению пространства используются офисные перегородки. Они возводятся из разных материалов, включая стекло. Такой вариант выглядит современно и эстетично. С помощью стеклянных ограждений можно организовать рабочие места, отделить зоны отдыха, отделить переговорные комнаты и кабинеты.</p><p>Стены из стекла создают комфортные условия для работы, они не затемняют пространство, но при этом изолируют от лишнего шума. Сквозь прозрачные перегородки видно, чем заняты сотрудники, что облегчает контроль над работой.</p><p>Производство конструкций из стекла востребовано благодаря широким дизайнерским возможностям. Поверхность стеклополотна может быть задекорирована цветными пленками, принтами, рисунками. На нее можно наносить орнаменты разными методами, включая пескоструйную обработку, фотопечать, лазерную гравировку.</p>",
+  "types": [
+    {
+      "index": 0,
+      "title": "Цельностеклянные",
+      "sourceHref": "https://priorglass.ru/steklyannye-peregorodki/tselnosteklyannye-peregorodki/",
+      "href": "https://priorglass.ru/steklyannye-peregorodki/tselnosteklyannye-peregorodki/",
+      "priceHtml": "от <b>6 000 руб.</b> за кв. м",
+      "priceText": "от 6 000 руб. за кв. м",
+      "deadline": "Сроки от 3 дней",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/TSelnosteklyannye-peregorodki-360x230.jpg",
+      "photo": {
+        "path": "assets/partitions/type-01-clean.webp",
+        "width": 1402,
+        "height": 1122
+      }
+    },
+    {
+      "index": 1,
+      "title": "Раздвижные",
+      "sourceHref": "https://priorglass.ru/steklyannye-peregorodki/ofisnye/razdvizhnye-ofisnye-peregorodki/",
+      "href": "https://priorglass.ru/steklyannye-peregorodki/ofisnye/razdvizhnye-ofisnye-peregorodki/",
+      "priceHtml": "от <b>7 000 руб.</b> за кв. м",
+      "priceText": "от 7 000 руб. за кв. м",
+      "deadline": "Сроки от 2 дней",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/razdvizhnye-ofisnye-peregorodki_1-360x230.png",
+      "photo": {
+        "path": "assets/office-partitions/sliding-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 2,
+      "title": "Шумоизоляционные",
+      "sourceHref": "https://priorglass.ru/steklyannye-peregorodki/ofisnye/peregorodki-ofisnye-shumostojkie/",
+      "href": "https://priorglass.ru/steklyannye-peregorodki/ofisnye/peregorodki-ofisnye-shumostojkie/",
+      "priceHtml": "от <b>6 500 руб.</b> за кв. м",
+      "priceText": "от 6 500 руб. за кв. м",
+      "deadline": "Сроки от 1 дня",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/Peregorodki-dlya-ofisov-360x230.jpg",
+      "photo": {
+        "path": "assets/office-partitions/soundproof-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 3,
+      "title": "Перегородки с жалюзи",
+      "sourceHref": "https://priorglass.ru/steklyannye-peregorodki/ofisnye/ofisnye-peregorodki-s-zhalyuzi/",
+      "href": "https://priorglass.ru/steklyannye-peregorodki/ofisnye/ofisnye-peregorodki-s-zhalyuzi/",
+      "priceHtml": "от <b>7 500 руб.</b> за кв. м",
+      "priceText": "от 7 500 руб. за кв. м",
+      "deadline": "Сроки от 4 дней",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/ofisnye-peregorodki-s-zhalyuzi_2-360x230.jpg",
+      "photo": {
+        "path": "assets/partitions/type-05.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    },
+    {
+      "index": 4,
+      "title": "Стационарные",
+      "sourceHref": "https://priorglass.ru/steklyannye-peregorodki/ofisnye/statsionarnye-ofisnye-peregorodki/",
+      "href": "https://priorglass.ru/steklyannye-peregorodki/ofisnye/statsionarnye-ofisnye-peregorodki/",
+      "priceHtml": "от <b>6 000 руб.</b> за кв. м",
+      "priceText": "от 6 000 руб. за кв. м",
+      "deadline": "Сроки от 1 дня",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/Peregorodki-v-ofis-360x230.jpg",
+      "photo": {
+        "path": "assets/partitions/type-08.webp",
+        "width": 2240,
+        "height": 1500
+      }
+    },
+    {
+      "index": 5,
+      "title": "Из закаленного стекла",
+      "sourceHref": "https://priorglass.ru/steklyannye-peregorodki/peregorodki-iz-zakalennogo-stekla/",
+      "href": "https://priorglass.ru/steklyannye-peregorodki/peregorodki-iz-zakalennogo-stekla/",
+      "priceHtml": "от <b>6 500 руб.</b> за кв. м",
+      "priceText": "от 6 500 руб. за кв. м",
+      "deadline": "Сроки от 3 дней",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/Peregorodki_iz-zakalenogo-stekla_3-360x230.png",
+      "photo": {
+        "path": "assets/presentations/office-partitions-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 6,
+      "title": "Open Space",
+      "sourceHref": "https://priorglass.ru/steklyannye-peregorodki/ofisnye/peregorodki-open-space/",
+      "href": "https://priorglass.ru/steklyannye-peregorodki/ofisnye/peregorodki-open-space/",
+      "priceHtml": "от <b>6 500 руб.</b> за кв. м",
+      "priceText": "от 6 500 руб. за кв. м",
+      "deadline": "Сроки от 1 дня",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/Mobilnye-peregorodki-4-360x230.jpg",
+      "photo": {
+        "path": "assets/partitions/type-10-clean.webp",
+        "width": 1445,
+        "height": 1088
+      }
+    },
+    {
+      "index": 7,
+      "title": "Безрамные",
+      "sourceHref": "https://priorglass.ru/steklyannye-peregorodki/bezramnye-steklyannye-peregorodki/",
+      "href": "https://priorglass.ru/steklyannye-peregorodki/bezramnye-steklyannye-peregorodki/",
+      "priceHtml": "от <b>6 000 руб.</b> за кв. м",
+      "priceText": "от 6 000 руб. за кв. м",
+      "deadline": "Сроки от 3 дней",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/Peregorodki_bezramnye-1-360x230.jpg",
+      "photo": {
+        "path": "assets/office-partitions/frameless-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 8,
+      "title": "Трансформируемые",
+      "sourceHref": "https://priorglass.ru/steklyannye-peregorodki/transformiruemye-peregorodki/",
+      "href": "https://priorglass.ru/steklyannye-peregorodki/transformiruemye-peregorodki/",
+      "priceHtml": "от <b>15 000 руб.</b> за кв. м",
+      "priceText": "от 15 000 руб. за кв. м",
+      "deadline": "Сроки от 9 дней",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/Peregorodki_transformiruemye-360x230.jpg",
+      "photo": {
+        "path": "assets/office-partitions/folding-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 9,
+      "title": "Раздвижные",
+      "sourceHref": "https://priorglass.ru/razdvizhnye-peregorodki-i-dveri/",
+      "href": "https://priorglass.ru/razdvizhnye-peregorodki-i-dveri/",
+      "priceHtml": "от <b>15 000 руб.</b> за кв. м",
+      "priceText": "от 15 000 руб. за кв. м",
+      "deadline": "Сроки от 3 дней",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/Razdvizhnye-peregorodki-F-Prior-360x230.jpg",
+      "photo": {
+        "path": "assets/partitions/type-19.webp",
+        "width": 800,
+        "height": 584
+      }
+    },
+    {
+      "index": 10,
+      "title": "Каркасные",
+      "sourceHref": "https://priorglass.ru/karkasnye-peregorodki/",
+      "href": "https://priorglass.ru/karkasnye-peregorodki/",
+      "priceHtml": "от <b>5 500 руб.</b> за кв. м",
+      "priceText": "от 5 500 руб. за кв. м",
+      "deadline": "Сроки от 1 дня",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/Steklyannye-peregorodki-s-plenkoj-360x230.jpg",
+      "photo": {
+        "path": "assets/partitions/type-20-clean.webp",
+        "width": 1535,
+        "height": 1024
+      }
+    },
+    {
+      "index": 11,
+      "title": "Мобильные",
+      "sourceHref": "https://priorglass.ru/mobilnye-peregorodki/",
+      "href": "https://priorglass.ru/mobilnye-peregorodki/",
+      "priceHtml": "от <b>5 500 руб.</b> за кв. м",
+      "priceText": "от 5 500 руб. за кв. м",
+      "deadline": "Сроки от 1 дня",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/2015/06/Mobilnye-peregorodki-8-360x230.jpg",
+      "photo": {
+        "path": "assets/office-partitions/mobile-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 12,
+      "title": "Противопожарные",
+      "sourceHref": "https://priorglass.ru/protivopozharnye-peregorodki-i-dveri/",
+      "href": "https://priorglass.ru/protivopozharnye-peregorodki-i-dveri/",
+      "priceHtml": "от <b>30 000 руб.</b> за кв. м",
+      "priceText": "от 30 000 руб. за кв. м",
+      "deadline": "Сроки от 7 дней",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/Peregorodka-protivopozharnaya-360x230.jpg",
+      "photo": {
+        "path": "assets/glass-catalog/fire-glass-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    {
+      "index": 13,
+      "title": "Матовые",
+      "sourceHref": "https://priorglass.ru/steklyannye-peregorodki/matovye-steklyannye-peregorodki/",
+      "href": "https://priorglass.ru/steklyannye-peregorodki/matovye-steklyannye-peregorodki/",
+      "priceHtml": "от <b>6 000 руб.</b> за кв. м",
+      "priceText": "от 6 000 руб. за кв. м",
+      "deadline": "Сроки от 3 дней",
+      "sourceImage": "https://priorglass.ru/wp-content/uploads/Karkasnye-peregorodki-1-360x230.jpg",
+      "photo": {
+        "path": "assets/office-partitions/frosted-hd.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    }
+  ],
+  "sections": [
+    {
+      "title": "Стоимость и каталог офисных перегородок",
+      "html": "<p>Изготовление офисных перегородок — сравнительно бюджетный вариант, особенно если сравнивать с возведением капитальных стен. Дешевле обойдутся лишь пластиковые аналоги и тканевые завесы, которые по эстетичности и практичности сильно проигрывают стеклу.</p><p>Стоимость офисных перегородок зависит от множества факторов:</p><ul>\n<li>размер;</li>\n<li>толщина и тип стекла (закаленное, триплекс, энергосберегающее);</li>\n<li>декоративные элементы;</li>\n<li>варианты конструкции (цельностеклянные, многосоставные, закрывающие все пространство от потолка до пола или лишь часть его, и др.);</li>\n<li>виды крепления.</li>\n</ul><table class=\"table-new-design\">\n<thead>\n<tr>\n<th>Тип</th>\n<th>Стоимость за кв. метр в рублях</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Стеклянные перегородки</td>\n<td>от 6 000 до 15 000</td>\n</tr>\n<tr>\n<td>Офисные перегородки</td>\n<td>от 6 000 до 15 000</td>\n</tr>\n<tr>\n<td>Мобильные перегородки</td>\n<td>от 4 000 до 15 000</td>\n</tr>\n<tr>\n<td>Раздвижные перегородки</td>\n<td>от 15 000 до 45 000</td>\n</tr>\n<tr>\n<td>Противопожарные стеклянные перегородки</td>\n<td>от 30 000 до 70 000</td>\n</tr>\n<tr>\n<td>Секлянные душевые перегородки</td>\n<td>от 7 000 до 15 000</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "title": "Перегородки для офиса на заказ",
+      "html": "<p>В компании «Приоргласс» можно заказать перегородки для офиса, выполненные из закаленного стекла или триплекса. Первый вариант отличается высокой прочностью и термостойкостью. Второе безопасно, поскольку его сложно разбить, а если это все же случится, то оно распадется на мелкие неострые кусочки.</p><p>На заказ доступны следующие варианты офисных перегородок в Москве:</p><ul>\n<li>цельностеклянные;</li>\n<li>каркасные (главное отличие — наличие обрамления не из стекла, которое берет на себя всю нагрузку, в качестве профиля могут быть алюминиевые, стальные или деревянные элементы);</li>\n<li>стационарные (надежно крепятся к потолку и полу, чтобы служить долгие годы);</li>\n<li>мобильные (системы модулей, удобные для перемещения с места на место);</li>\n<li>трансформируемые (удобные для быстрых перепланировок, могут быть складными и раздвижными).</li>\n</ul><p>Купить можно не только прозрачные перегородки из стекла, но цветные, матовые, тонированные и даже зеркальные.</p>"
+    },
+    {
+      "title": "Преимущества использования",
+      "html": "<p>У перегородок для офиса, как цельностеклянных, так и каркасных, есть множество преимуществ:</p><ul>\n<li>выгодная цена;</li>\n<li>удобство эксплуатации и ухода;</li>\n<li>легкость установки;</li>\n<li>долговечность;</li>\n<li>безопасность, надежность, прочность;</li>\n<li>сравнительно легкий вес;</li>\n<li>функциональность;</li>\n<li>большой дизайнерский потенциал.</li>\n</ul>"
+    },
+    {
+      "title": "Офисные перегородки от производителя",
+      "html": "<p>В Москве производством офисных перегородок занимается компания «Приоргласс». Предприятие выполняет полный цикл работ, начиная от замеров и заканчивая выпуском подходящего стеклополотна, декорированием и последующим монтажом.</p><p>Плюсы сотрудничества:</p><ul>\n<li>цены от производителя (ниже, чем у многочисленных посредников);</li>\n<li>разнообразие вариантов стеклянных стен;</li>\n<li>гарантия качества;</li>\n<li>соблюдение сроков;</li>\n<li>бесплатные консультации.</li>\n</ul><p>Чтобы заказать перегородки для офиса, узнать о вариантах монтажа и сроках изготовления, обращайтесь к менеджерам по телефону. Технически грамотные специалисты готовы доступно рассказать обо всех нюансах создания офисного пространства нового поколения. Визуально оценить наши работы, увидеть, какие варианты исполнения возможны, можно, заглянув в портфолио на нашем сайте.</p>"
+    }
+  ],
+  "advantages": [
+    {
+      "title": "Выгодная цена",
+      "icon": "assets/partitions/advantages/vygodnaya-cena.svg"
+    },
+    {
+      "title": "Удобство эксплуатации и ухода",
+      "icon": "assets/partitions/advantages/udobstvo.svg"
+    },
+    {
+      "title": "Легкость установки",
+      "icon": "assets/partitions/advantages/legkost-ustanovki.svg"
+    },
+    {
+      "title": "Долговечность",
+      "icon": "assets/partitions/advantages/dolgovechnost.svg"
+    },
+    {
+      "title": "Сравнительно легкий вес",
+      "icon": "assets/partitions/advantages/sravnitelno-legkij-ves.svg"
+    },
+    {
+      "title": "Безопасность, надежность, прочность",
+      "icon": "assets/partitions/advantages/bezopasnost-nadezhnost-prochnost.svg"
+    },
+    {
+      "title": "Большой дизайнерский потенциал",
+      "icon": "assets/partitions/advantages/bolshoj-dizajnerskij-potencial.svg"
+    },
+    {
+      "title": "Функциональность",
+      "icon": "assets/partitions/advantages/funkcionalnost.svg"
+    }
+  ],
+  "advantagesTitle": "Преимущества использования офисных перегородок",
+  "advantagesIntro": "У перегородок, как цельностеклянных, так и каркасных, есть множество преимуществ:",
+  "reviewsTitle": "Отзывы клиентов",
+  "reviews": [
+    {
+      "name": "Марина Сорокина",
+      "text": "Заказывали стеклянные перегородки для нашего офиса. Приятно, что ребята не только аккуратно всё установили, но и действительно учли все наши пожелания: стекло ровное, профиль нигде не зазубренный, выглядит всё очень достойно. После установки заметили, что стало намного тише, даже в большом открытом пространстве, так что работать теперь гораздо комфортнее.",
+      "sourceAvatar": "https://priorglass.ru/wp-content/themes/priorglass/img/main/marina-sorokina.png",
+      "index": 0,
+      "avatar": {
+        "path": "assets/office-partitions/review-avatar-1.webp",
+        "width": 500,
+        "height": 500
+      }
+    },
+    {
+      "name": "Андрей Коннов",
+      "text": "Нужны были раздвижные перегородки для выделения зон в общем офисе. Сразу впечатлило то, что конструкцию сделали чётко по нашим размерам — ничего не пришлось доделывать или подгонять. Механизм открывается и закрывается плавно, никаких усилий не требуется, всё работает идеально. К тому же монтаж прошёл быстро и без каких-либо неприятных сюрпризов, а для нас это было критично, чтобы работа в офисе не останавливалась.",
+      "sourceAvatar": "https://priorglass.ru/wp-content/themes/priorglass/img/main/andrej-konnov.png",
+      "index": 1,
+      "avatar": {
+        "path": "assets/office-partitions/review-avatar-2.webp",
+        "width": 500,
+        "height": 500
+      }
+    },
+    {
+      "name": "Софья Чуйкина",
+      "text": "Долго думали, как обустроить переговорные комнаты, чтобы они смотрелись современно и в то же время были функциональными. В результате остановились на стеклянных перегородках с повышенной звукоизоляцией. Очень порадовало, что проект подготовили с учётом наших пожеланий, а результат оправдал ожидания: перегородки выглядят аккуратно, все швы ровные, а шумоизоляция действительно работает.",
+      "sourceAvatar": "https://priorglass.ru/wp-content/themes/priorglass/img/main/sofya-chujkina.png",
+      "index": 2,
+      "avatar": {
+        "path": "assets/office-partitions/review-avatar-3.webp",
+        "width": 500,
+        "height": 500
+      }
+    },
+    {
+      "name": "Антон Безвестных",
+      "text": "У нас в офисе стояла задача разделить open space на зоны, но так, чтобы не терять ощущения пространства. Решили заказать перегородки с жалюзи, и это оказалось отличным решением. Жалюзи легко регулируются, так что можно настроить их под разное освещение. Понравилось, что монтажники работали очень аккуратно, ничего не испортили и все работы завершили точно в указанный срок.",
+      "sourceAvatar": "https://priorglass.ru/wp-content/themes/priorglass/img/main/anton-bezvestnyh.png",
+      "index": 3,
+      "avatar": {
+        "path": "assets/office-partitions/review-avatar-4.webp",
+        "width": 500,
+        "height": 500
+      }
+    },
+    {
+      "name": "Дмитрий Глухов",
+      "text": "В нашем офисе нужно было срочно установить перегородки, чтобы выделить отдельные кабинеты для руководства. Самое важное для нас было, чтобы конструкции были прочными и при этом хорошо выглядели. Перегородки сделали на заказ, идеально под наши размеры, и установили всё быстро. Стекло отличного качества, без каких-либо повреждений, а замки и двери работают чётко, без заеданий.",
+      "sourceAvatar": "https://priorglass.ru/wp-content/themes/priorglass/img/main/dmitrij-gluhov.png",
+      "index": 4,
+      "avatar": {
+        "path": "assets/office-partitions/review-avatar-5.webp",
+        "width": 500,
+        "height": 500
+      }
+    },
+    {
+      "name": "Тимофей Данилов",
+      "text": "Устроило, что здесь предложили индивидуальный проект и смогли оперативно его реализовать. Перегородки выглядят добротно, стекло идеально ровное, а профили надёжные, без малейших дефектов. Работы выполнили чуть дольше, чем рассчитывали, но это было связано с особенностями нашего помещения.",
+      "sourceAvatar": "https://priorglass.ru/wp-content/themes/priorglass/img/main/timofej-danilov.png",
+      "index": 5,
+      "avatar": {
+        "path": "assets/office-partitions/review-avatar-6.webp",
+        "width": 500,
+        "height": 500
+      }
+    },
+    {
+      "name": "Алина Дюмина",
+      "text": "Устанавливали стеклянные перегородки с алюминиевым профилем для разделения рабочих зон. Конструкции подошли идеально, никаких щелей или зазоров, всё ровно. Жалюзи управляются без проблем, а сами перегородки выглядят достаточно стильно. Единственное, хотелось бы, чтобы монтаж занял чуть меньше времени, но качество выполненных работ это компенсировало.",
+      "sourceAvatar": "https://priorglass.ru/wp-content/themes/priorglass/img/main/alina-dyumina.png",
+      "index": 6,
+      "avatar": {
+        "path": "assets/office-partitions/review-avatar-7.webp",
+        "width": 500,
+        "height": 500
+      }
+    }
+  ],
+  "hero": {
+    "path": "assets/presentations/office-partitions-hd.webp",
+    "width": 1536,
+    "height": 1024
+  },
+  "projects": [
+    "kashirskoe-shosse-d-31",
+    "ul-3-ya-rybinskaya-d-18-str-4",
+    "ofis-v-bts-na-ul-8-marta",
+    "ofis-mosenergosbyt",
+    "ofis-promsvyazbanka",
+    "sports-ru",
+    "bolshoj-savvinskij-pereulok-12",
+    "bts-7-one"
+  ],
+  "generation": [
+    {
+      "name": "sliding",
+      "mode": "built-in imagegen",
+      "prompt": "Professional photorealistic architectural interior photography for a glass partition manufacturer, bright modern office, premium precise construction details and believable real glass reflections, daylight, restrained neutral and pale cyan palette, landscape 3:2 composition, no people, no text, no labels, no logos or watermark. Subject: a full-height clear-glass sliding partition separating an office meeting room from an open-plan work area. Slim dark anodized aluminum perimeter frames and a clearly visible overhead sliding rail, one large glass sliding door half open, understated stainless steel handle, realistic track and moving panel geometry, broad clear glass panes, ceiling and floor connections clean and plausible.",
+      "path": "assets/office-partitions/sliding-hd.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "name": "soundproof",
+      "mode": "built-in imagegen",
+      "prompt": "Professional photorealistic architectural interior photography for a glass partition manufacturer, bright modern office, premium precise construction details and believable real glass reflections, daylight, restrained neutral and pale cyan palette, landscape 3:2 composition, no people, no text, no labels, no logos or watermark. Subject: an acoustically insulated office meeting room with a double-glazed glass partition system. Show two separate clear glass sheets with a real air gap visible in a close three-quarter corner, slim sturdy aluminum frames, a closed hinged glazed door with perimeter seals and lever handle. Neutral meeting table and upholstered chairs beyond. No acoustic ratings, no diagrams or graphics. The photograph illustrates double glazing and sealed construction, not a laboratory certification.",
+      "path": "assets/office-partitions/soundproof-hd.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "name": "frameless",
+      "mode": "built-in imagegen",
+      "prompt": "Professional photorealistic architectural interior photography for a glass partition manufacturer, bright modern office, premium precise construction details and believable real glass reflections, daylight, restrained neutral and pale cyan palette, landscape 3:2 composition, no people, no text, no labels, no logos or watermark. Subject: floor-to-ceiling fully frameless glass office partition with almost invisible vertical glass-to-glass joints, discreet top and bottom U-channels, clear hinged glass door with small polished patch fittings and a vertical pull handle. Absolutely no vertical aluminum mullions between fixed panes. Bright elegant office meeting area, precise polished glass edges and natural realistic reflections.",
+      "path": "assets/office-partitions/frameless-hd.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "name": "folding",
+      "mode": "built-in imagegen",
+      "prompt": "Professional photorealistic architectural interior photography for a glass partition manufacturer, bright modern office, premium precise construction details and believable real glass reflections, daylight, restrained neutral and pale cyan palette, landscape 3:2 composition, no people, no text, no labels, no logos or watermark. Subject: a transformable glass partition in an office conference area, several full-height framed glass panels partly folded accordion-style to one side along a visible top-mounted track. Accurately articulated hinged panels, plausible upper rollers and floor guides, clearly showing that the conference room can open into the adjacent office. No intersecting panels or impossible support geometry.",
+      "path": "assets/office-partitions/folding-hd.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "name": "mobile",
+      "mode": "built-in imagegen",
+      "prompt": "Professional photorealistic architectural interior photography for a glass partition manufacturer, bright modern office, premium precise construction details and believable real glass reflections, daylight, restrained neutral and pale cyan palette, landscape 3:2 composition, no people, no text, no labels, no logos or watermark. Subject: two freestanding mobile office dividers made of translucent frosted safety glass in sturdy slim aluminum frames. Each screen stands upright on two wide horizontal T-feet with small lockable casters, physically stable and portable. Positioned between office work desks, desk chairs and plants in the background. Show full screens including their wheeled bases, no floor-to-ceiling wall, no opaque fabric.",
+      "path": "assets/office-partitions/mobile-hd.webp",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "name": "frosted",
+      "mode": "built-in imagegen",
+      "prompt": "Professional photorealistic architectural interior photography for a glass partition manufacturer, bright modern office, premium precise construction details and believable real glass reflections, daylight, restrained neutral and pale cyan palette, landscape 3:2 composition, no people, no text, no labels, no logos or watermark. Subject: a full-height office glass partition and a glazed door with a wide uniform satin-frosted privacy band across the middle, clear glass above and below, slim neutral aluminum perimeter frame. Soft silhouettes of meeting-room furniture behind the frosted band without people. Beautiful believable scattering of daylight, precise even frosted finish, modern neutral office corridor, no decorative wording or logos.",
+      "path": "assets/office-partitions/frosted-hd.webp",
+      "width": 1536,
+      "height": 1024
+    }
+  ]
+}

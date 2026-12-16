@@ -4514,6 +4514,38 @@
         }
       ],
       "sourceSha256": "c39e31762d8a6f63e9951b220285583bf2ceb11b3a03a57856d37c58daa19e4d"
+    },
+    "ofisnye-peregorodki/index.html": {
+      "source": "https://priorglass.ru/ofisnye-peregorodki/",
+      "resolvedSource": "https://priorglass.ru/ofisnye-peregorodki/",
+      "title": "Офисные перегородки в Москве - купить, цена за кв. метр в каталоге - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Офисные перегородки"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/ofisnye-peregorodki/"
+        },
+        {
+          "name": "description",
+          "content": "Офисные перегородки от производителя в Москве. Проектирование и изготовление офисных перегородок. В наличии и под заказ по низким ценам. Доставка и монтаж."
+        },
+        {
+          "name": "keywords",
+          "content": "офисные перегородки,офисные перегородки цена,офисные перегородки купить,перегородки для офиса"
+        }
+      ],
+      "sourceSha256": "667742915bd5ee81e142362b2aa181cb226373dbacb20fb10f4ba241205bb181"
     }
   }
 }

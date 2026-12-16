@@ -1,0 +1,24 @@
+/* The glass-partition page supplies hero, card, heading and shared section styles. */
+.office-partitions-page .eyebrow{text-transform:uppercase}
+.office-partitions-page .hero-visual>img{object-position:center}
+.office-price-notes{margin-top:38px}
+.office-price-notes .product-price-table-wrap{background:#fff}
+.office-price-notes .product-price-table td{font-weight:400}
+.office-price-notes .product-price-table td:last-child{font-weight:600}
+.office-intro-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.office-intro-grid .partition-intro-card .partition-copy{font-size:17px}
+.office-advantages-original-title{font-size:25px;line-height:1.45;margin-top:35px;margin-bottom:20px}
+#office-advantages .partition-feature-intro{margin:0 0 30px}
+.office-project-contact{margin-top:30px}
+.office-review-track{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 48px)/3);gap:24px;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x mandatory;padding:4px 0 15px;min-width:0}
+.office-review-track::-webkit-scrollbar{display:none}
+.office-review-card{display:flex;flex-direction:column;gap:28px;min-width:0;padding:30px;border-radius:24px;background:#eefaff;scroll-snap-align:start;box-shadow:0 4px 15px #12627c03;transition:box-shadow .25s}
+.office-review-card:hover{box-shadow:0 12px 25px #12627c10}
+.office-review-card blockquote{margin:0;color:var(--ink);font-size:17px;line-height:1.85}
+.office-review-author{display:flex;align-items:center;gap:15px;margin-top:auto;font-size:17px;font-weight:600;color:var(--ink)}
+.office-review-avatar{width:52px;height:52px;border-radius:50%;object-fit:cover;flex-shrink:0}
+@media(max-width:1100px){.office-review-track{grid-auto-columns:calc((100% - 24px)/2)}}
+@media(max-width:1000px){.office-intro-grid{grid-template-columns:1fr}.office-review-card{padding:27px}}
+@media(max-width:700px){.office-review-track{grid-auto-columns:100%;gap:20px}.office-review-card{padding:26px}.office-review-card blockquote{font-size:16px}.office-advantages-original-title{font-size:23px}}
+@media(max-width:400px){.office-review-card{padding:24px 22px}.office-review-author{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.office-review-card{transition:none}}
