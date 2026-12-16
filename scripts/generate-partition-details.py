@@ -85,6 +85,7 @@ def copy_html(html, page):
 def gallery(page, view):
     photos = []
     thumbs = []
+    many_photos = len(view['gallery']) > 4
     for index, photo in enumerate(view['gallery']):
         alt = photo.get('alt') or page['title']
         photos.append(
@@ -95,10 +96,11 @@ def gallery(page, view):
             + image(photo, alt).replace('loading="lazy"', 'loading="eager" fetchpriority="high"' if index == 0 else 'loading="lazy"')
             + '<span class="frameless-gallery-zoom">' + ZOOM + '</span></a>'
         )
-        thumbs.append('<button type="button" class="frameless-gallery-thumb" data-frameless-photo="' + str(index)
+        thumbs.append('<button type="button" class="frameless-gallery-thumb"' + (' style="min-height:44px"' if many_photos else '') + ' data-frameless-photo="' + str(index)
                       + '" aria-controls="detail-photo-' + str(index) + '" aria-pressed="' + ('false' if index else 'true')
                       + '" aria-label="Показать: ' + e(alt) + '">' + image(photo, '') + '</button>')
-    return '<div class="frameless-gallery" tabindex="0" role="region" aria-label="' + e(page['title']) + '"><div class="frameless-gallery-stage">' + ''.join(photos) + '</div>' + ('<div class="frameless-gallery-thumbs" role="group" aria-label="Выбор изображения">' + ''.join(thumbs) + '</div>' if len(thumbs) > 1 else '') + '</div>'
+    columns = ' style="grid-template-columns:repeat(' + str(len(thumbs)) + ',minmax(0,1fr))"' if many_photos else ''
+    return '<div class="frameless-gallery" tabindex="0" role="region" aria-label="' + e(page['title']) + '"><div class="frameless-gallery-stage">' + ''.join(photos) + '</div>' + ('<div class="frameless-gallery-thumbs"' + columns + ' role="group" aria-label="Выбор изображения">' + ''.join(thumbs) + '</div>' if len(thumbs) > 1 else '') + '</div>'
 
 
 def specifications(page):
