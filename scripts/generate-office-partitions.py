@@ -67,7 +67,25 @@ questions=deepcopy(PARTITIONS.select_one('#questions'))
 questions.select_one('.partition-questions-copy p').string='Задайте их нашему специалисту!'
 questions.select_one('textarea')['placeholder']='Ваш вопрос об офисных перегородках, размерах или монтаже'
 questions.form['data-subject']='Вопрос об офисных перегородках'
-reviews='<section class="section container" id="office-reviews"><div class="section-head"><div><span class="eyebrow">Обратная связь</span><h2>'+e(D['reviewsTitle'])+'</h2></div><div class="section-aside"><div class="project-controls"><button type="button" data-office-review-dir="-1" aria-label="Предыдущие отзывы">←</button><button type="button" data-office-review-dir="1" aria-label="Следующие отзывы">→</button></div></div></div><div class="office-review-track" tabindex="0" role="region" aria-label="'+e(D['reviewsTitle'])+'">'+''.join('<article class="office-review-card"><blockquote>'+e(row['text'])+'</blockquote><div class="office-review-author"><img class="office-review-avatar" src="../'+e(row['avatar']['path'])+'" width="'+str(row['avatar']['width'])+'" height="'+str(row['avatar']['height'])+'" alt="'+e(row['name'])+'" loading="lazy" decoding="async"/><div>'+e(row['name'])+'</div></div></article>' for row in D['reviews'])+'</div></section>'
+reviews = (
+    '<section class="section pale-section" id="office-reviews"><div class="container">'
+    '<div class="section-head"><div><span class="eyebrow">Опыт наших заказчиков</span><h2>'
+    + e(D['reviewsTitle'])
+    + '</h2></div><div class="project-controls">'
+    '<button type="button" data-office-review-dir="-1" aria-label="Предыдущий отзыв">←</button>'
+    '<button type="button" data-office-review-dir="1" aria-label="Следующий отзыв">→</button>'
+    '</div></div><div class="office-review-track" tabindex="0" role="region" aria-label="'
+    + e(D['reviewsTitle']) + '">'
+    + ''.join(
+        '<article class="office-review-card"><p>' + e(row['text'])
+        + '</p><div class="office-review-author"><img class="office-review-avatar" src="../'
+        + e(row['avatar']['path']) + '" width="' + str(row['avatar']['width'])
+        + '" height="' + str(row['avatar']['height']) + '" alt="' + e(row['name'])
+        + '" loading="lazy" decoding="async"/><div class="office-review-author-name">'
+        + e(row['name']) + '</div></div></article>' for row in D['reviews']
+    )
+    + '</div></div></section>'
+)
 main=str(hero)+prices+introduction+order+advantages+manufacturer+str(portfolio)+certificates+reviews+str(process)+why+clients+str(questions)
 write_page('ofisnye-peregorodki','office-partitions',D['title'],'',main,extra_styles=('office-partitions.css',),extra_scripts=('office-partitions.js',))
 # The glass-partition page is the visual reference; avoid product-page card overrides.
