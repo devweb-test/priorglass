@@ -4546,6 +4546,38 @@
         }
       ],
       "sourceSha256": "667742915bd5ee81e142362b2aa181cb226373dbacb20fb10f4ba241205bb181"
+    },
+    "steklyannye-peregorodki/bezramnye-steklyannye-peregorodki/index.html": {
+      "source": "https://priorglass.ru/steklyannye-peregorodki/bezramnye-steklyannye-peregorodki/",
+      "resolvedSource": "https://priorglass.ru/steklyannye-peregorodki/bezramnye-steklyannye-peregorodki/",
+      "title": "Безрамные стеклянные перегородки - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Безрамные перегородки"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/steklyannye-peregorodki/bezramnye-steklyannye-peregorodki/"
+        },
+        {
+          "name": "description",
+          "content": "Безрамные перегородки пользуются огромной популярностью у современных архитекторов. Безрамные стеклянные перегородки из каленого стекла сложно разбить, осколки не травмируют людей."
+        },
+        {
+          "name": "keywords",
+          "content": "безрамные перегородки,безрамные стеклянные перегородки,бескаркасные стеклянные перегородки"
+        }
+      ],
+      "sourceSha256": "b2d5d6244e58c0f789afd7c44c8671f9efc2a385f61b93b2834ef4b9d8e8e009"
     }
   }
 }
