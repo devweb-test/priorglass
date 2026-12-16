@@ -133,6 +133,30 @@
           "width": 1536,
           "height": 1024,
           "alt": "Остеклённая перегородка с дверью и металлическим каркасом"
+        },
+        {
+          "path": "assets/partition-details/fire-source-1-hd.webp",
+          "width": 1586,
+          "height": 992,
+          "alt": "Огнестойкие двери"
+        },
+        {
+          "path": "assets/partition-details/fire-source-2-hd.webp",
+          "width": 1553,
+          "height": 1013,
+          "alt": "Перегородка огнестойкая"
+        },
+        {
+          "path": "assets/partition-details/fire-source-3-hd.webp",
+          "width": 1535,
+          "height": 1024,
+          "alt": "Перегородка противопожарная"
+        },
+        {
+          "path": "assets/partition-details/fire-source-4-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Противопожарная перегородка"
         }
       ],
       "projects": [
@@ -629,6 +653,52 @@
       "path": "assets/partition-details/decorative-hd.webp",
       "prompt": "Use case: product-mockup. Asset type: website product illustration for a glass partition manufacturer. Professional photorealistic architectural interior photograph, landscape 3:2, native high detail, bright clean natural light, realistic glass reflections and physically plausible precise construction details. No people, no text, no writing, no logos or watermark, no diagrams or ratings. This is a product illustration, not documentation of a completed customer project. Subject: A bright modern living and dining interior separated by a refined decorative glass partition. Full-height clear glass panes with an elegant restrained abstract botanical satin-frosted pattern and subtle pale teal tinted accents, thin neutral top and bottom channels and a matching glass door, realistic polished edges and glass transparency. The pattern is decorative, with no words, letters, logos or symbols.",
       "mode": "built-in imagegen"
+    }
+  ],
+  "restoredFireImages": [
+    {
+      "path": "assets/partition-details/fire-source-1-hd.webp",
+      "width": 1586,
+      "height": 992,
+      "alt": "Огнестойкие двери",
+      "source": "https://priorglass.ru/wp-content/uploads/Ognestoykie-dveri.png",
+      "originalWidth": 800,
+      "originalHeight": 500,
+      "mode": "built-in imagegen edit",
+      "prompt": "Use case: precise-object-edit. Task: high-resolution conservative restoration of the provided original architectural photograph for a manufacturer's website gallery. The input is the edit target, not a loose style reference. Preserve the same real scene, composition, camera viewpoint, perspective, every wall, ceiling, floor, glass pane, door, frame, handle and furnishing, and their positions and proportions. Preserve the full original image content with no crop. Improve photographic clarity and tonal balance, reduce JPEG/compression artifacts and blur, reconstruct clean natural straight edges and realistic restrained texture. Maximum available native resolution, aim for a 2K or larger restored photograph, preserve the original aspect ratio. Do not redesign, restage, add people or add/remove doors, glass panels, furniture, signs, equipment or architectural features. Do not invent text, safety ratings or certification markings. Existing signs must remain in their original positions; restore only what is visibly supported by the input. Avoid plastic over-sharpening, halos and fake detail. No new watermark or logo. Specific invariants: Keep the corridor vanishing point to the rear right, the wooden door at the left edge, the continuous slim grey framed glass partitions with Venetian blinds on the left, the second wooden door deeper in the corridor, the carpet floor and plain white wall on the right. Keep the warm wood tone and believable blinds detail."
+    },
+    {
+      "path": "assets/partition-details/fire-source-2-hd.webp",
+      "width": 1553,
+      "height": 1013,
+      "alt": "Перегородка огнестойкая",
+      "source": "https://priorglass.ru/wp-content/uploads/Peregorodka-ognestoykaya-.jpg",
+      "originalWidth": 800,
+      "originalHeight": 522,
+      "mode": "built-in imagegen edit",
+      "prompt": "Use case: precise-object-edit. Task: high-resolution conservative restoration of the provided original architectural photograph for a manufacturer's website gallery. The input is the edit target, not a loose style reference. Preserve the same real scene, composition, camera viewpoint, perspective, every wall, ceiling, floor, glass pane, door, frame, handle and furnishing, and their positions and proportions. Preserve the full original image content with no crop. Improve photographic clarity and tonal balance, reduce JPEG/compression artifacts and blur, reconstruct clean natural straight edges and realistic restrained texture. Maximum available native resolution, aim for a 2K or larger restored photograph, preserve the original aspect ratio. Do not redesign, restage, add people or add/remove doors, glass panels, furniture, signs, equipment or architectural features. Do not invent text, safety ratings or certification markings. Existing signs must remain in their original positions; restore only what is visibly supported by the input. Avoid plastic over-sharpening, halos and fake detail. No new watermark or logo. Specific invariants: Keep the dark-framed glazed door and fixed glass sidelights, green exit sign above in its original location, door closer, grey carpet, white walls, plant at the left, and picture visible through the glazing. Keep the existing office layout and all glass/frame proportions. Retain the existing natural cool-light balance without adding any new words or signs."
+    },
+    {
+      "path": "assets/partition-details/fire-source-3-hd.webp",
+      "width": 1535,
+      "height": 1024,
+      "alt": "Перегородка противопожарная",
+      "source": "https://priorglass.ru/wp-content/uploads/Peregorodka-protivopozharnaya.jpg",
+      "originalWidth": 800,
+      "originalHeight": 534,
+      "mode": "built-in imagegen edit",
+      "prompt": "Use case: precise-object-edit. Task: high-resolution conservative restoration of the provided original architectural photograph for a manufacturer's website gallery. The input is the edit target, not a loose style reference. Preserve the same real scene, composition, camera viewpoint, perspective, every wall, ceiling, floor, glass pane, door, frame, handle and furnishing, and their positions and proportions. Preserve the full original image content with no crop. Improve photographic clarity and tonal balance, reduce JPEG/compression artifacts and blur, reconstruct clean natural straight edges and realistic restrained texture. Maximum available native resolution, aim for a 2K or larger restored photograph, preserve the original aspect ratio. Do not redesign, restage, add people or add/remove doors, glass panels, furniture, signs, equipment or architectural features. Do not invent text, safety ratings or certification markings. Existing signs must remain in their original positions; restore only what is visibly supported by the input. Avoid plastic over-sharpening, halos and fake detail. No new watermark or logo. Specific invariants: Keep the long bright corridor, silver framed glass partitions and open light-wood door at the left, tiled floor, grid ceiling, curved red wall toward the rear and solid blue wall on the right. Preserve the exact door openings and curved-wall geometry and original daylight. Do not introduce more rooms or change the construction."
+    },
+    {
+      "path": "assets/partition-details/fire-source-4-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Противопожарная перегородка",
+      "source": "https://priorglass.ru/wp-content/uploads/Protivopozharnaya-peregorodka.jpg",
+      "originalWidth": 800,
+      "originalHeight": 600,
+      "mode": "built-in imagegen edit",
+      "prompt": "Use case: precise-object-edit. Task: high-resolution conservative restoration of the provided original architectural photograph for a manufacturer's website gallery. The input is the edit target, not a loose style reference. Preserve the same real scene, composition, camera viewpoint, perspective, every wall, ceiling, floor, glass pane, door, frame, handle and furnishing, and their positions and proportions. Preserve the full original image content with no crop. Improve photographic clarity and tonal balance, reduce JPEG/compression artifacts and blur, reconstruct clean natural straight edges and realistic restrained texture. Maximum available native resolution, aim for a 2K or larger restored photograph, preserve the original aspect ratio. Do not redesign, restage, add people or add/remove doors, glass panels, furniture, signs, equipment or architectural features. Do not invent text, safety ratings or certification markings. Existing signs must remain in their original positions; restore only what is visibly supported by the input. Avoid plastic over-sharpening, halos and fake detail. No new watermark or logo. Specific invariants: Keep the industrial corridor with white painted block walls, exposed cable trays and fluorescent fixtures, grey metal fire door at the left with its existing small labels, narrow grey door in the middle, yellow open door and dark frame at the rear right. Keep all existing closers, handles and signs in their locations. Improve dim exposure naturally without changing the utilitarian materials. Do not replace these metal doors with glass, and do not invent legible safety text."
     }
   ]
 }
