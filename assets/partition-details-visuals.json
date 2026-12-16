@@ -83,34 +83,39 @@
     "steklyannye-peregorodki/mobilnye-peregorodki": {
       "gallery": [
         {
-          "path": "assets/office-partitions/mobile-hd.webp",
+          "path": "assets/mobile-loft/mobile-gallery-main-hd.webp",
           "width": 1536,
           "height": 1024,
-          "alt": "Мобильная стеклянная перегородка"
+          "alt": "Мобильная стеклянная перегородка",
+          "source": "assets/office-partitions/mobile-hd.webp"
         },
         {
-          "path": "assets/partition-details/source-112f241065256b.webp",
-          "width": 800,
-          "height": 600,
-          "alt": "Мобильные перегородки фото №5"
+          "path": "assets/mobile-loft/mobile-gallery-1-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Мобильные перегородки рабочего места с жалюзи",
+          "source": "https://priorglass.ru/wp-content/uploads/2015/06/Mobilnye-peregorodki-24.jpg"
         },
         {
-          "path": "assets/partition-details/source-cdd261937899e6.webp",
-          "width": 800,
-          "height": 600,
-          "alt": "Мобильные перегородки фото №6"
+          "path": "assets/mobile-loft/mobile-gallery-2-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Мобильные перегородки офисных кабин",
+          "source": "https://priorglass.ru/wp-content/uploads/2015/06/Mobilnye-peregorodki-9.jpg"
         },
         {
-          "path": "assets/partition-details/source-5e6370a864d8ea.webp",
-          "width": 800,
-          "height": 600,
-          "alt": "Мобильные перегородки фото №7"
+          "path": "assets/mobile-loft/mobile-gallery-3-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Мобильные матовые перегородки офиса",
+          "source": "https://priorglass.ru/wp-content/uploads/2015/06/Mobilnye-peregorodki-11.jpg"
         },
         {
-          "path": "assets/partition-details/source-047ab5586edf8c.webp",
-          "width": 800,
-          "height": 600,
-          "alt": "Мобильные перегородки фото №8"
+          "path": "assets/mobile-loft/mobile-gallery-4-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Мобильные стеклянные перегородки в алюминиевом профиле",
+          "source": "https://priorglass.ru/wp-content/uploads/2015/06/Mobilnye-peregorodki-14.jpg"
         }
       ],
       "projects": [
@@ -329,30 +334,6 @@
     "steklyannye-peregorodki/peregorodki-iz-zakalennogo-stekla": {
       "gallery": [
         {
-          "path": "assets/office-partitions/frameless-hd.webp",
-          "width": 1536,
-          "height": 1024,
-          "alt": "Цельностеклянная перегородка"
-        },
-        {
-          "path": "assets/frameless-partitions/privacy-hd.webp",
-          "width": 1536,
-          "height": 1024,
-          "alt": "Стеклянная перегородка с матовыми полосами"
-        },
-        {
-          "path": "assets/frameless-partitions/hardware-hd.webp",
-          "width": 1536,
-          "height": 1024,
-          "alt": "Крепления и стекло безрамной перегородки"
-        },
-        {
-          "path": "assets/frameless-partitions/sliding-hd.webp",
-          "width": 1536,
-          "height": 1024,
-          "alt": "Раздвижная безрамная перегородка"
-        },
-        {
           "path": "assets/tempered-sanitary/tempered-gallery-1-hd.webp",
           "width": 1448,
           "height": 1086,
@@ -392,8 +373,7 @@
         "bts-7-one"
       ],
       "projectFilter": "partitions",
-      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ",
-      "galleryColumns": 4
+      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
     },
     "steklyannye-peregorodki/santekhnicheskie-peregorodki": {
       "gallery": [
@@ -447,17 +427,32 @@
     "steklyannye-peregorodki/transformiruemye-peregorodki": {
       "gallery": [
         {
-          "path": "assets/office-partitions/folding-hd.webp",
-          "width": 1536,
-          "height": 1024,
-          "alt": "Трансформируемая складная перегородка"
-        },
-        {
           "path": "assets/tempered-sanitary/transform-gallery-1-hd.webp",
           "width": 1448,
           "height": 1086,
           "alt": "Трансформируемые перегородки",
           "source": "https://priorglass.ru/wp-content/uploads/Peregorodki_transformiruemye.jpg"
+        },
+        {
+          "path": "assets/residential-gallery/transform-2-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Трансформируемая перегородка из матового стекла",
+          "source": "https://priorglass.ru/wp-content/uploads/Peregorodki_transformiruemye_2.jpg"
+        },
+        {
+          "path": "assets/residential-gallery/transform-3-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Парковочная зона трансформируемой перегородки",
+          "source": "https://priorglass.ru/wp-content/uploads/Peregorodki_transformiruemye_3.jpg"
+        },
+        {
+          "path": "assets/residential-gallery/transform-4-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Складная трансформируемая перегородка",
+          "source": "https://priorglass.ru/wp-content/uploads/Peregorodki_transformiruemye_4.jpg"
         }
       ],
       "projects": [
@@ -533,6 +528,34 @@
           "width": 1536,
           "height": 1024,
           "alt": "Перегородка из матового стекла"
+        },
+        {
+          "path": "assets/residential-gallery/decorative-1-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Декоративная стеклянная перегородка с изображением бамбука",
+          "source": "https://priorglass.ru/wp-content/uploads/Dekorativnye-steklyannye-peregorodki_1.jpg"
+        },
+        {
+          "path": "assets/residential-gallery/decorative-2-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Декоративная перегородка переговорной",
+          "source": "https://priorglass.ru/wp-content/uploads/Dekorativnye-steklyannye-peregorodki_2.jpg"
+        },
+        {
+          "path": "assets/residential-gallery/decorative-3-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Стеклянная перегородка с рисунком деревьев",
+          "source": "https://priorglass.ru/wp-content/uploads/Dekorativnye-steklyannye-peregorodki_3.jpg"
+        },
+        {
+          "path": "assets/residential-gallery/decorative-4-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Стеклянная перегородка с матовым геометрическим рисунком",
+          "source": "https://priorglass.ru/wp-content/uploads/Dekorativnye-steklyannye-peregorodki_4.jpg"
         }
       ],
       "projects": [
@@ -546,7 +569,8 @@
         "bts-7-one"
       ],
       "projectFilter": "partitions",
-      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
+      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ",
+      "galleryColumns": 4
     },
     "steklyannye-peregorodki/steklyannye-peregorodki-v-studii": {
       "gallery": [
@@ -567,6 +591,34 @@
           "width": 1536,
           "height": 1024,
           "alt": "Раздвижная безрамная перегородка"
+        },
+        {
+          "path": "assets/residential-gallery/studio-1-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Стеклянная перегородка гардеробной в студии",
+          "source": "https://priorglass.ru/wp-content/uploads/peregorodki-v-studii.jpg"
+        },
+        {
+          "path": "assets/residential-gallery/studio-2-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Раздвижная перегородка с декоративным рисунком",
+          "source": "https://priorglass.ru/wp-content/uploads/peregorodki-v-studii1.jpg"
+        },
+        {
+          "path": "assets/residential-gallery/studio-3-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Стеклянная перегородка спальни в студии",
+          "source": "https://priorglass.ru/wp-content/uploads/peregorodki-v-studii2.jpg"
+        },
+        {
+          "path": "assets/residential-gallery/studio-4-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Стеклянная перегородка с абстрактным рисунком",
+          "source": "https://priorglass.ru/wp-content/uploads/peregorodki-v-studii3.jpg"
         }
       ],
       "projects": [
@@ -580,7 +632,8 @@
         "bts-7-one"
       ],
       "projectFilter": "partitions",
-      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
+      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ",
+      "galleryColumns": 4
     },
     "steklyannye-peregorodki/steklyannye-peregorodki-dlya-sauny": {
       "gallery": [
@@ -599,13 +652,42 @@
           "bytes": 122504,
           "sourceSha256": "e2d05f7d7463f4d8fe324577e1db6be4fe3b55fe4979587fcb8c5c9ef16b9ae1",
           "alt": "Сауны"
+        },
+        {
+          "path": "assets/residential-gallery/sauna-1-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Стеклянные перегородки сауны и парной",
+          "source": "https://priorglass.ru/wp-content/uploads/peregorodki-dlya-sauny3.jpg"
+        },
+        {
+          "path": "assets/residential-gallery/sauna-2-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Прозрачная стеклянная перегородка сауны",
+          "source": "https://priorglass.ru/wp-content/uploads/peregorodki-dlya-sauny2.jpg"
+        },
+        {
+          "path": "assets/residential-gallery/sauna-3-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Стеклянная дверь и перегородка парной",
+          "source": "https://priorglass.ru/wp-content/uploads/peregorodki-dlya-sauny1.jpg"
+        },
+        {
+          "path": "assets/residential-gallery/sauna-4-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Стеклянные перегородки банного комплекса",
+          "source": "https://priorglass.ru/wp-content/uploads/peregorodki-dlya-sauny.jpg"
         }
       ],
       "projects": [
         "sauny"
       ],
       "projectFilter": "partitions",
-      "projectLabel": "ПЕРЕГОРОДКИ ДЛЯ САУНЫ"
+      "projectLabel": "ПЕРЕГОРОДКИ ДЛЯ САУНЫ",
+      "galleryColumns": 4
     },
     "steklyannye-peregorodki/steklyannye-peregorodki-v-dome": {
       "gallery": [
@@ -626,6 +708,34 @@
           "width": 1536,
           "height": 1024,
           "alt": "Декоративная стеклянная перегородка с матовым рисунком"
+        },
+        {
+          "path": "assets/residential-gallery/house-1-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Стеклянная перегородка кухни и гостиной",
+          "source": "https://priorglass.ru/wp-content/uploads/peregorodki-v-dome.jpg"
+        },
+        {
+          "path": "assets/residential-gallery/house-2-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Стеклянная перегородка в интерьере лофт",
+          "source": "https://priorglass.ru/wp-content/uploads/peregorodki-v-dome2.jpg"
+        },
+        {
+          "path": "assets/residential-gallery/house-3-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Стеклянная перегородка спальни и гостиной",
+          "source": "https://priorglass.ru/wp-content/uploads/peregorodki-v-dome3.jpg"
+        },
+        {
+          "path": "assets/residential-gallery/house-4-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Матовая стеклянная перегородка спальни",
+          "source": "https://priorglass.ru/wp-content/uploads/peregorodki-v-dome4.jpg"
         }
       ],
       "projects": [
@@ -639,7 +749,8 @@
         "bts-7-one"
       ],
       "projectFilter": "partitions",
-      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
+      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ",
+      "galleryColumns": 4
     },
     "steklyannye-peregorodki/steklyannye-peregorodki-dlya-garderobnoj": {
       "gallery": [
@@ -648,6 +759,34 @@
           "width": 1536,
           "height": 1024,
           "alt": "Стеклянная перегородка для гардеробной"
+        },
+        {
+          "path": "assets/residential-gallery/wardrobe-1-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Стеклянная перегородка гардеробной с фактурным стеклом",
+          "source": "https://priorglass.ru/wp-content/uploads/peregorodki-dlya-garderobnoj.jpg"
+        },
+        {
+          "path": "assets/residential-gallery/wardrobe-2-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Раздвижная стеклянная перегородка гардеробной",
+          "source": "https://priorglass.ru/wp-content/uploads/peregorodki-dlya-garderobnoj1.jpg"
+        },
+        {
+          "path": "assets/residential-gallery/wardrobe-3-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Стеклянная перегородка гардеробной в чёрном профиле",
+          "source": "https://priorglass.ru/wp-content/uploads/peregorodki-dlya-garderobnoj2.jpg"
+        },
+        {
+          "path": "assets/residential-gallery/wardrobe-4-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Угловая стеклянная перегородка гардеробной",
+          "source": "https://priorglass.ru/wp-content/uploads/peregorodki-dlya-garderobnoj3.jpg"
         }
       ],
       "projects": [
@@ -661,7 +800,8 @@
         "bts-7-one"
       ],
       "projectFilter": "partitions",
-      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
+      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ",
+      "galleryColumns": 4
     },
     "steklyannye-peregorodki/steklyannye-peregorodki-loft": {
       "gallery": [
@@ -670,6 +810,34 @@
           "width": 1536,
           "height": 1024,
           "alt": "Стеклянная перегородка лофт"
+        },
+        {
+          "path": "assets/mobile-loft/loft-1-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Стеклянная перегородка лофт между спальней и кабинетом",
+          "source": "https://priorglass.ru/wp-content/uploads/Steklyannye-peregorodki-loft.jpg"
+        },
+        {
+          "path": "assets/mobile-loft/loft-2-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Стеклянная перегородка кухни и гостиной в стиле лофт",
+          "source": "https://priorglass.ru/wp-content/uploads/Steklyannye-peregorodki-loft1.jpg"
+        },
+        {
+          "path": "assets/mobile-loft/loft-3-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Раздвижная стеклянная перегородка лофт",
+          "source": "https://priorglass.ru/wp-content/uploads/Steklyannye-peregorodki-loft2.jpg"
+        },
+        {
+          "path": "assets/mobile-loft/loft-4-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Стеклянная перегородка лофт для переговорной",
+          "source": "https://priorglass.ru/wp-content/uploads/LOFT-20-800x533.jpg"
         }
       ],
       "projects": [
@@ -704,6 +872,13 @@
           "width": 1536,
           "height": 1024,
           "alt": "Декоративная стеклянная перегородка с матовым рисунком"
+        },
+        {
+          "path": "assets/mobile-loft/frosted-1-hd.webp",
+          "width": 1402,
+          "height": 1122,
+          "alt": "Каркасная перегородка из матового стекла",
+          "source": "https://priorglass.ru/wp-content/uploads/Karkasnye-peregorodki-1.jpg"
         }
       ],
       "projects": [
@@ -1110,6 +1285,380 @@
       "mode": "built-in image_gen edit",
       "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for a glass partition website. Input image is the edit target, not a style reference. Restore this exact photograph at the highest native output resolution. Remove blur, compression artifacts, pixel stair-stepping, haze and excessive noise; make real glazing edges and metal fittings crisp, exposure balanced and surfaces natural. Preserve the actual architecture, camera position, partition layout, panel count, glass type, hinges, handles, supports, furniture and all background objects. Keep the same composition and aspect ratio. Do not invent extra objects, text, patterns, watermarks or construction details. No decorative frame, no border, no captions. This is a real completed project. Preserve portrait orientation and exact frosted glass shower cabins with dark metal frames, wood-effect back wall, trays and grey tiled walls. Remove the thin dark vertical camera/gallery overlay at the extreme right edge only; keep installation unchanged.",
       "materialChanged": false
+    }
+  ],
+  "restoredResidentialGalleryImages": [
+    {
+      "path": "assets/residential-gallery/transform-2-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Трансформируемая перегородка из матового стекла",
+      "source": "https://priorglass.ru/wp-content/uploads/Peregorodki_transformiruemye_2.jpg",
+      "name": "transform-2",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website slider. The input is the edit target. Restore this exact image at the highest native output resolution and maximum photographic quality. Correct compression blocks, pixelated edges, blur, color noise and muddy detail; recover crisp straight glass edges, realistic fittings, natural surface texture and balanced exposure. Keep the same landscape 4:3 composition and exact camera position, room geometry, existing objects, partition layout, panel count, materials, glass tint, patterns and transparency. Do not redesign the installation or invent extra objects, text or fittings. Do not turn patterned glass into clear glass. No decorative frame, no border, no watermark, no captions. Preserve the loft with timber roof, white steel trusses, skylights, curved windows, individually parked frosted glass panels and overhead track."
+    },
+    {
+      "path": "assets/residential-gallery/transform-3-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Парковочная зона трансформируемой перегородки",
+      "source": "https://priorglass.ru/wp-content/uploads/Peregorodki_transformiruemye_3.jpg",
+      "name": "transform-3",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website slider. The input is the edit target. Restore this exact image at the highest native output resolution and maximum photographic quality. Correct compression blocks, pixelated edges, blur, color noise and muddy detail; recover crisp straight glass edges, realistic fittings, natural surface texture and balanced exposure. Keep the same landscape 4:3 composition and exact camera position, room geometry, existing objects, partition layout, panel count, materials, glass tint, patterns and transparency. Do not redesign the installation or invent extra objects, text or fittings. Do not turn patterned glass into clear glass. No decorative frame, no border, no watermark, no captions. Preserve the CLOSE-UP of the overhead rail and tightly parked stack of vertical glass leaves: exact stack count, black rollers and metal track geometry. Do not replace the close-up with a whole room."
+    },
+    {
+      "path": "assets/residential-gallery/transform-4-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Складная трансформируемая перегородка",
+      "source": "https://priorglass.ru/wp-content/uploads/Peregorodki_transformiruemye_4.jpg",
+      "name": "transform-4",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website slider. The input is the edit target. Restore this exact image at the highest native output resolution and maximum photographic quality. Correct compression blocks, pixelated edges, blur, color noise and muddy detail; recover crisp straight glass edges, realistic fittings, natural surface texture and balanced exposure. Keep the same landscape 4:3 composition and exact camera position, room geometry, existing objects, partition layout, panel count, materials, glass tint, patterns and transparency. Do not redesign the installation or invent extra objects, text or fittings. Do not turn patterned glass into clear glass. No decorative frame, no border, no watermark, no captions. Preserve the zigzag partially folded transparent glass panels with slim silver frames and TWO horizontal rows of round frosted dots, the blue-green carpet and window blinds."
+    },
+    {
+      "path": "assets/residential-gallery/decorative-1-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Декоративная стеклянная перегородка с изображением бамбука",
+      "source": "https://priorglass.ru/wp-content/uploads/Dekorativnye-steklyannye-peregorodki_1.jpg",
+      "name": "decorative-1",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website slider. The input is the edit target. Restore this exact image at the highest native output resolution and maximum photographic quality. Correct compression blocks, pixelated edges, blur, color noise and muddy detail; recover crisp straight glass edges, realistic fittings, natural surface texture and balanced exposure. Keep the same landscape 4:3 composition and exact camera position, room geometry, existing objects, partition layout, panel count, materials, glass tint, patterns and transparency. Do not redesign the installation or invent extra objects, text or fittings. Do not turn patterned glass into clear glass. No decorative frame, no border, no watermark, no captions. Preserve the vivid green BAMBOO print as a decorative print on the large glass wall, dining chairs behind it, white ceiling and clear balustrade at right. Do not substitute real bamboo stalks or plain glass."
+    },
+    {
+      "path": "assets/residential-gallery/decorative-2-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Декоративная перегородка переговорной",
+      "source": "https://priorglass.ru/wp-content/uploads/Dekorativnye-steklyannye-peregorodki_2.jpg",
+      "name": "decorative-2",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website slider. The input is the edit target. Restore this exact image at the highest native output resolution and maximum photographic quality. Correct compression blocks, pixelated edges, blur, color noise and muddy detail; recover crisp straight glass edges, realistic fittings, natural surface texture and balanced exposure. Keep the same landscape 4:3 composition and exact camera position, room geometry, existing objects, partition layout, panel count, materials, glass tint, patterns and transparency. Do not redesign the installation or invent extra objects, text or fittings. Do not turn patterned glass into clear glass. No decorative frame, no border, no watermark, no captions. Preserve the dark framed meeting-room glass with original frosted graphic pattern, red wall panels, conference chairs and bright green lounge seat."
+    },
+    {
+      "path": "assets/residential-gallery/decorative-3-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Стеклянная перегородка с рисунком деревьев",
+      "source": "https://priorglass.ru/wp-content/uploads/Dekorativnye-steklyannye-peregorodki_3.jpg",
+      "name": "decorative-3",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website slider. The input is the edit target. Restore this exact image at the highest native output resolution and maximum photographic quality. Correct compression blocks, pixelated edges, blur, color noise and muddy detail; recover crisp straight glass edges, realistic fittings, natural surface texture and balanced exposure. Keep the same landscape 4:3 composition and exact camera position, room geometry, existing objects, partition layout, panel count, materials, glass tint, patterns and transparency. Do not redesign the installation or invent extra objects, text or fittings. Do not turn patterned glass into clear glass. No decorative frame, no border, no watermark, no captions. Preserve the monochrome photographic FOREST print on the near glass panels, black frame, full office corridor and repeated doors. Keep trees as a print on glass, not a real landscape."
+    },
+    {
+      "path": "assets/residential-gallery/decorative-4-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Стеклянная перегородка с матовым геометрическим рисунком",
+      "source": "https://priorglass.ru/wp-content/uploads/Dekorativnye-steklyannye-peregorodki_4.jpg",
+      "name": "decorative-4",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website slider. The input is the edit target. Restore this exact image at the highest native output resolution and maximum photographic quality. Correct compression blocks, pixelated edges, blur, color noise and muddy detail; recover crisp straight glass edges, realistic fittings, natural surface texture and balanced exposure. Keep the same landscape 4:3 composition and exact camera position, room geometry, existing objects, partition layout, panel count, materials, glass tint, patterns and transparency. Do not redesign the installation or invent extra objects, text or fittings. Do not turn patterned glass into clear glass. No decorative frame, no border, no watermark, no captions. Preserve the exact white/grey frosted crossing WAVE and diamond pattern on black framed glass, existing office reception and indoor plant. Keep the geometric design unchanged."
+    },
+    {
+      "path": "assets/residential-gallery/studio-1-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Стеклянная перегородка гардеробной в студии",
+      "source": "https://priorglass.ru/wp-content/uploads/peregorodki-v-studii.jpg",
+      "name": "studio-1",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website slider. The input is the edit target. Restore this exact image at the highest native output resolution and maximum photographic quality. Correct compression blocks, pixelated edges, blur, color noise and muddy detail; recover crisp straight glass edges, realistic fittings, natural surface texture and balanced exposure. Keep the same landscape 4:3 composition and exact camera position, room geometry, existing objects, partition layout, panel count, materials, glass tint, patterns and transparency. Do not redesign the installation or invent extra objects, text or fittings. Do not turn patterned glass into clear glass. No decorative frame, no border, no watermark, no captions. Preserve the frontal view of the black framed glass wardrobe, open center doorway, hanging clothes, wood drawers, bright yellow chair and multicolor striped rug."
+    },
+    {
+      "path": "assets/residential-gallery/studio-2-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Раздвижная перегородка с декоративным рисунком",
+      "source": "https://priorglass.ru/wp-content/uploads/peregorodki-v-studii1.jpg",
+      "name": "studio-2",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website slider. The input is the edit target. Restore this exact image at the highest native output resolution and maximum photographic quality. Correct compression blocks, pixelated edges, blur, color noise and muddy detail; recover crisp straight glass edges, realistic fittings, natural surface texture and balanced exposure. Keep the same landscape 4:3 composition and exact camera position, room geometry, existing objects, partition layout, panel count, materials, glass tint, patterns and transparency. Do not redesign the installation or invent extra objects, text or fittings. Do not turn patterned glass into clear glass. No decorative frame, no border, no watermark, no captions. Preserve the two open sliding glass leaves and their dense vertical white wavy line pattern, long handles, sofa behind and yellow circular floor lamp at right."
+    },
+    {
+      "path": "assets/residential-gallery/studio-3-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Стеклянная перегородка спальни в студии",
+      "source": "https://priorglass.ru/wp-content/uploads/peregorodki-v-studii2.jpg",
+      "name": "studio-3",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website slider. The input is the edit target. Restore this exact image at the highest native output resolution and maximum photographic quality. Correct compression blocks, pixelated edges, blur, color noise and muddy detail; recover crisp straight glass edges, realistic fittings, natural surface texture and balanced exposure. Keep the same landscape 4:3 composition and exact camera position, room geometry, existing objects, partition layout, panel count, materials, glass tint, patterns and transparency. Do not redesign the installation or invent extra objects, text or fittings. Do not turn patterned glass into clear glass. No decorative frame, no border, no watermark, no captions. Preserve the small apartment with wood framed clear glass sliding bedroom enclosure at LEFT, two grey chairs, wooden coffee table and small kitchen at rear. Do not change bedroom layout."
+    },
+    {
+      "path": "assets/residential-gallery/studio-4-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Стеклянная перегородка с абстрактным рисунком",
+      "source": "https://priorglass.ru/wp-content/uploads/peregorodki-v-studii3.jpg",
+      "name": "studio-4",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website slider. The input is the edit target. Restore this exact image at the highest native output resolution and maximum photographic quality. Correct compression blocks, pixelated edges, blur, color noise and muddy detail; recover crisp straight glass edges, realistic fittings, natural surface texture and balanced exposure. Keep the same landscape 4:3 composition and exact camera position, room geometry, existing objects, partition layout, panel count, materials, glass tint, patterns and transparency. Do not redesign the installation or invent extra objects, text or fittings. Do not turn patterned glass into clear glass. No decorative frame, no border, no watermark, no captions. Preserve the exact large abstract crossing RIBBON pattern in brown and frosted clear regions on the glass wall and door, pale room, timber floor and circular vents. This is printed/etched glass."
+    },
+    {
+      "path": "assets/residential-gallery/sauna-1-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Стеклянные перегородки сауны и парной",
+      "source": "https://priorglass.ru/wp-content/uploads/peregorodki-dlya-sauny3.jpg",
+      "name": "sauna-1",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website slider. The input is the edit target. Restore this exact image at the highest native output resolution and maximum photographic quality. Correct compression blocks, pixelated edges, blur, color noise and muddy detail; recover crisp straight glass edges, realistic fittings, natural surface texture and balanced exposure. Keep the same landscape 4:3 composition and exact camera position, room geometry, existing objects, partition layout, panel count, materials, glass tint, patterns and transparency. Do not redesign the installation or invent extra objects, text or fittings. Do not turn patterned glass into clear glass. No decorative frame, no border, no watermark, no captions. Preserve the two adjacent enclosures: bronze glass timber sauna at LEFT and clear glass marble steam room at RIGHT. Keep glass door hinges, long handles, marble bench and all plumbing/fixtures unchanged."
+    },
+    {
+      "path": "assets/residential-gallery/sauna-2-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Прозрачная стеклянная перегородка сауны",
+      "source": "https://priorglass.ru/wp-content/uploads/peregorodki-dlya-sauny2.jpg",
+      "name": "sauna-2",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website slider. The input is the edit target. Restore this exact image at the highest native output resolution and maximum photographic quality. Correct compression blocks, pixelated edges, blur, color noise and muddy detail; recover crisp straight glass edges, realistic fittings, natural surface texture and balanced exposure. Keep the same landscape 4:3 composition and exact camera position, room geometry, existing objects, partition layout, panel count, materials, glass tint, patterns and transparency. Do not redesign the installation or invent extra objects, text or fittings. Do not turn patterned glass into clear glass. No decorative frame, no border, no watermark, no captions. Preserve the panoramic timber sauna separated from the bathroom by transparent glass, original bench layout, heater, wooden dipper, bathtub at right, city windows and chandelier. Do not change heater or glass-door hardware."
+    },
+    {
+      "path": "assets/residential-gallery/sauna-3-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Стеклянная дверь и перегородка парной",
+      "source": "https://priorglass.ru/wp-content/uploads/peregorodki-dlya-sauny1.jpg",
+      "name": "sauna-3",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website slider. The input is the edit target. Restore this exact image at the highest native output resolution and maximum photographic quality. Correct compression blocks, pixelated edges, blur, color noise and muddy detail; recover crisp straight glass edges, realistic fittings, natural surface texture and balanced exposure. Keep the same landscape 4:3 composition and exact camera position, room geometry, existing objects, partition layout, panel count, materials, glass tint, patterns and transparency. Do not redesign the installation or invent extra objects, text or fittings. Do not turn patterned glass into clear glass. No decorative frame, no border, no watermark, no captions. Preserve the close view of clear glass sauna door with dark long handle, warm horizontal timber boards and stepped wooden benches, adjacent pale marble wall."
+    },
+    {
+      "path": "assets/residential-gallery/sauna-4-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Стеклянные перегородки банного комплекса",
+      "source": "https://priorglass.ru/wp-content/uploads/peregorodki-dlya-sauny.jpg",
+      "name": "sauna-4",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website slider. The input is the edit target. Restore this exact image at the highest native output resolution and maximum photographic quality. Correct compression blocks, pixelated edges, blur, color noise and muddy detail; recover crisp straight glass edges, realistic fittings, natural surface texture and balanced exposure. Keep the same landscape 4:3 composition and exact camera position, room geometry, existing objects, partition layout, panel count, materials, glass tint, patterns and transparency. Do not redesign the installation or invent extra objects, text or fittings. Do not turn patterned glass into clear glass. No decorative frame, no border, no watermark, no captions. Preserve adjacent framed spa/sauna glass enclosures, central vertical timber divider, horizontal frosted stripes on right glass, original hinges, handles and benches. Keep natural glass reflection."
+    },
+    {
+      "path": "assets/residential-gallery/house-1-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Стеклянная перегородка кухни и гостиной",
+      "source": "https://priorglass.ru/wp-content/uploads/peregorodki-v-dome.jpg",
+      "name": "house-1",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website slider. The input is the edit target. Restore this exact image at the highest native output resolution and maximum photographic quality. Correct compression blocks, pixelated edges, blur, color noise and muddy detail; recover crisp straight glass edges, realistic fittings, natural surface texture and balanced exposure. Keep the same landscape 4:3 composition and exact camera position, room geometry, existing objects, partition layout, panel count, materials, glass tint, patterns and transparency. Do not redesign the installation or invent extra objects, text or fittings. Do not turn patterned glass into clear glass. No decorative frame, no border, no watermark, no captions. Preserve the apartment interior with a brown tinted glass enclosure on top of a low timber divider, dining area left and pale sofa right. Keep all existing furniture and proportions."
+    },
+    {
+      "path": "assets/residential-gallery/house-2-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Стеклянная перегородка в интерьере лофт",
+      "source": "https://priorglass.ru/wp-content/uploads/peregorodki-v-dome2.jpg",
+      "name": "house-2",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website slider. The input is the edit target. Restore this exact image at the highest native output resolution and maximum photographic quality. Correct compression blocks, pixelated edges, blur, color noise and muddy detail; recover crisp straight glass edges, realistic fittings, natural surface texture and balanced exposure. Keep the same landscape 4:3 composition and exact camera position, room geometry, existing objects, partition layout, panel count, materials, glass tint, patterns and transparency. Do not redesign the installation or invent extra objects, text or fittings. Do not turn patterned glass into clear glass. No decorative frame, no border, no watermark, no captions. Preserve the apartment with black framed glass room enclosure to the left, exposed brick wall right, bar stools, grey sofa, armchairs, striped rug and original ceiling tracks."
+    },
+    {
+      "path": "assets/residential-gallery/house-3-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Стеклянная перегородка спальни и гостиной",
+      "source": "https://priorglass.ru/wp-content/uploads/peregorodki-v-dome3.jpg",
+      "name": "house-3",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website slider. The input is the edit target. Restore this exact image at the highest native output resolution and maximum photographic quality. Correct compression blocks, pixelated edges, blur, color noise and muddy detail; recover crisp straight glass edges, realistic fittings, natural surface texture and balanced exposure. Keep the same landscape 4:3 composition and exact camera position, room geometry, existing objects, partition layout, panel count, materials, glass tint, patterns and transparency. Do not redesign the installation or invent extra objects, text or fittings. Do not turn patterned glass into clear glass. No decorative frame, no border, no watermark, no captions. Preserve the black framed glass bedroom enclosure at left, walnut floor, central grey TV wall and bright living room windows on right."
+    },
+    {
+      "path": "assets/residential-gallery/house-4-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Матовая стеклянная перегородка спальни",
+      "source": "https://priorglass.ru/wp-content/uploads/peregorodki-v-dome4.jpg",
+      "name": "house-4",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website slider. The input is the edit target. Restore this exact image at the highest native output resolution and maximum photographic quality. Correct compression blocks, pixelated edges, blur, color noise and muddy detail; recover crisp straight glass edges, realistic fittings, natural surface texture and balanced exposure. Keep the same landscape 4:3 composition and exact camera position, room geometry, existing objects, partition layout, panel count, materials, glass tint, patterns and transparency. Do not redesign the installation or invent extra objects, text or fittings. Do not turn patterned glass into clear glass. No decorative frame, no border, no watermark, no captions. Preserve the large frosted sliding glass panel on left in foreground, bed on raised platform, full-height windows, blue evening light and TV on dark wall. The glass must remain strongly frosted."
+    },
+    {
+      "path": "assets/residential-gallery/wardrobe-1-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Стеклянная перегородка гардеробной с фактурным стеклом",
+      "source": "https://priorglass.ru/wp-content/uploads/peregorodki-dlya-garderobnoj.jpg",
+      "name": "wardrobe-1",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website slider. The input is the edit target. Restore this exact image at the highest native output resolution and maximum photographic quality. Correct compression blocks, pixelated edges, blur, color noise and muddy detail; recover crisp straight glass edges, realistic fittings, natural surface texture and balanced exposure. Keep the same landscape 4:3 composition and exact camera position, room geometry, existing objects, partition layout, panel count, materials, glass tint, patterns and transparency. Do not redesign the installation or invent extra objects, text or fittings. Do not turn patterned glass into clear glass. No decorative frame, no border, no watermark, no captions. Preserve the bronze/slate tint and fine woven TEXTURE in the glass sliding wardrobe doors, center opening, hanging coats, dark cabinetry, light armchair and marble coffee table."
+    },
+    {
+      "path": "assets/residential-gallery/wardrobe-2-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Раздвижная стеклянная перегородка гардеробной",
+      "source": "https://priorglass.ru/wp-content/uploads/peregorodki-dlya-garderobnoj1.jpg",
+      "name": "wardrobe-2",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website slider. The input is the edit target. Restore this exact image at the highest native output resolution and maximum photographic quality. Correct compression blocks, pixelated edges, blur, color noise and muddy detail; recover crisp straight glass edges, realistic fittings, natural surface texture and balanced exposure. Keep the same landscape 4:3 composition and exact camera position, room geometry, existing objects, partition layout, panel count, materials, glass tint, patterns and transparency. Do not redesign the installation or invent extra objects, text or fittings. Do not turn patterned glass into clear glass. No decorative frame, no border, no watermark, no captions. Preserve the warm timber dressing room and bedroom beyond, full-height clear glass sliding doors in slim metal frame and mirror reflection on right. Keep all shelving and clothing layout."
+    },
+    {
+      "path": "assets/residential-gallery/wardrobe-3-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Стеклянная перегородка гардеробной в чёрном профиле",
+      "source": "https://priorglass.ru/wp-content/uploads/peregorodki-dlya-garderobnoj2.jpg",
+      "name": "wardrobe-3",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website slider. The input is the edit target. Restore this exact image at the highest native output resolution and maximum photographic quality. Correct compression blocks, pixelated edges, blur, color noise and muddy detail; recover crisp straight glass edges, realistic fittings, natural surface texture and balanced exposure. Keep the same landscape 4:3 composition and exact camera position, room geometry, existing objects, partition layout, panel count, materials, glass tint, patterns and transparency. Do not redesign the installation or invent extra objects, text or fittings. Do not turn patterned glass into clear glass. No decorative frame, no border, no watermark, no captions. Preserve the frontal black framed glass wardrobe with horizontal dividing bars, slightly open center, white drawers, hanging clothes and stack of books on floor at left."
+    },
+    {
+      "path": "assets/residential-gallery/wardrobe-4-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Угловая стеклянная перегородка гардеробной",
+      "source": "https://priorglass.ru/wp-content/uploads/peregorodki-dlya-garderobnoj3.jpg",
+      "name": "wardrobe-4",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural photograph for the original glass-partition website slider. The input is the edit target. Restore this exact image at the highest native output resolution and maximum photographic quality. Correct compression blocks, pixelated edges, blur, color noise and muddy detail; recover crisp straight glass edges, realistic fittings, natural surface texture and balanced exposure. Keep the same landscape 4:3 composition and exact camera position, room geometry, existing objects, partition layout, panel count, materials, glass tint, patterns and transparency. Do not redesign the installation or invent extra objects, text or fittings. Do not turn patterned glass into clear glass. No decorative frame, no border, no watermark, no captions. Preserve the corner wardrobe enclosure with dark smoke tinted glass, slim black frames, open glass leaf at left, dark shelves, hanging clothing and black textured rug. Do not turn smoke glass completely opaque or fully clear."
+    }
+  ],
+  "restoredMobileLoftImages": [
+    {
+      "path": "assets/mobile-loft/loft-1-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Стеклянная перегородка лофт между спальней и кабинетом",
+      "source": "https://priorglass.ru/wp-content/uploads/Steklyannye-peregorodki-loft.jpg",
+      "name": "loft-1",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural product photograph for a glass partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality: remove compression artifacts, pixel stair-stepping, haze, noise and blur, enhance real edges, fittings and natural textures, balance exposure and color. Preserve original camera position, aspect ratio, exact room geometry, glass layout, pane count, profile grid, glass transparency, existing furniture, decorative patterns and all real construction details. No invented objects, no extra posts or panels, no text, captions, borders or watermark. Preserve the brick loft bedroom and study beyond black thin framed clear glass sliding partition, arched window, grey bedspread and pendant lamp."
+    },
+    {
+      "path": "assets/mobile-loft/loft-2-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Стеклянная перегородка кухни и гостиной в стиле лофт",
+      "source": "https://priorglass.ru/wp-content/uploads/Steklyannye-peregorodki-loft1.jpg",
+      "name": "loft-2",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural product photograph for a glass partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality: remove compression artifacts, pixel stair-stepping, haze, noise and blur, enhance real edges, fittings and natural textures, balance exposure and color. Preserve original camera position, aspect ratio, exact room geometry, glass layout, pane count, profile grid, glass transparency, existing furniture, decorative patterns and all real construction details. No invented objects, no extra posts or panels, no text, captions, borders or watermark. Preserve the tall grey framed glass divider between sitting room at left and dining room at right, timber floor and original metal chandelier. Remove only the tiny CORNAS credit at the extreme bottom right, reconstructing the underlying floor/chair edge naturally."
+    },
+    {
+      "path": "assets/mobile-loft/loft-3-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Раздвижная стеклянная перегородка лофт",
+      "source": "https://priorglass.ru/wp-content/uploads/Steklyannye-peregorodki-loft2.jpg",
+      "name": "loft-3",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural product photograph for a glass partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality: remove compression artifacts, pixel stair-stepping, haze, noise and blur, enhance real edges, fittings and natural textures, balance exposure and color. Preserve original camera position, aspect ratio, exact room geometry, glass layout, pane count, profile grid, glass transparency, existing furniture, decorative patterns and all real construction details. No invented objects, no extra posts or panels, no text, captions, borders or watermark. Preserve the paired full-height dark grid-framed sliding glass leaves and open center, suspended top track, black ceiling beams, bar trolley and yellow chair."
+    },
+    {
+      "path": "assets/mobile-loft/loft-4-hd.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Стеклянная перегородка лофт для переговорной",
+      "source": "https://priorglass.ru/wp-content/uploads/LOFT-20-800x533.jpg",
+      "name": "loft-4",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural product photograph for a glass partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality: remove compression artifacts, pixel stair-stepping, haze, noise and blur, enhance real edges, fittings and natural textures, balance exposure and color. Preserve original camera position, aspect ratio, exact room geometry, glass layout, pane count, profile grid, glass transparency, existing furniture, decorative patterns and all real construction details. No invented objects, no extra posts or panels, no text, captions, borders or watermark. Preserve the original dark grid-framed office glass partition and open hinged door, white chairs around red-leg table, TV on grey wall, corridor and ceiling lights."
+    },
+    {
+      "path": "assets/mobile-loft/frosted-1-hd.webp",
+      "width": 1402,
+      "height": 1122,
+      "alt": "Каркасная перегородка из матового стекла",
+      "source": "https://priorglass.ru/wp-content/uploads/Karkasnye-peregorodki-1.jpg",
+      "name": "frosted-1",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural product photograph for a glass partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality: remove compression artifacts, pixel stair-stepping, haze, noise and blur, enhance real edges, fittings and natural textures, balance exposure and color. Preserve original camera position, aspect ratio, exact room geometry, glass layout, pane count, profile grid, glass transparency, existing furniture, decorative patterns and all real construction details. No invented objects, no extra posts or panels, no text, captions, borders or watermark. Preserve the corner framed office partition with fully frosted glass, horizontally striped frosted glass along corridor, pale timber door, greenish frame, tan carpet and suspended ceiling. Keep frosted privacy glass opaque/translucent, not clear."
+    },
+    {
+      "path": "assets/mobile-loft/mobile-body-1-hd.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Мобильные перегородки с жалюзи для рабочих мест",
+      "source": "https://priorglass.ru/wp-content/uploads/2015/06/Mobilnye-peregorodki-22-1024x682.jpg",
+      "name": "mobile-body-1",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural product photograph for a glass partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality: remove compression artifacts, pixel stair-stepping, haze, noise and blur, enhance real edges, fittings and natural textures, balance exposure and color. Preserve original camera position, aspect ratio, exact room geometry, glass layout, pane count, profile grid, glass transparency, existing furniture, decorative patterns and all real construction details. No invented objects, no extra posts or panels, no text, captions, borders or watermark. Preserve the office with facing rows of timber desks and drawers, mobile glass screens with integrated horizontal blinds, red brick wall sections and suspended ceiling. Do not remove blinds or change screen heights."
+    },
+    {
+      "path": "assets/mobile-loft/mobile-body-2-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Мобильные офисные перегородки и стеклянная стена",
+      "source": "https://priorglass.ru/wp-content/uploads/2015/06/Mobilnye-peregorodki-23.jpg",
+      "name": "mobile-body-2",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural product photograph for a glass partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality: remove compression artifacts, pixel stair-stepping, haze, noise and blur, enhance real edges, fittings and natural textures, balance exposure and color. Preserve original camera position, aspect ratio, exact room geometry, glass layout, pane count, profile grid, glass transparency, existing furniture, decorative patterns and all real construction details. No invented objects, no extra posts or panels, no text, captions, borders or watermark. Preserve low frosted glass office cubicles, tall clear glass wall behind, brown storage cabinet foreground and black office chairs. Do not turn low cubicles into full-height walls."
+    },
+    {
+      "path": "assets/mobile-loft/mobile-body-3-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Комбинированные мобильные перегородки для офиса",
+      "source": "https://priorglass.ru/wp-content/uploads/2015/06/Mobilnye-peregorodki.jpg",
+      "name": "mobile-body-3",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural product photograph for a glass partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality: remove compression artifacts, pixel stair-stepping, haze, noise and blur, enhance real edges, fittings and natural textures, balance exposure and color. Preserve original camera position, aspect ratio, exact room geometry, glass layout, pane count, profile grid, glass transparency, existing furniture, decorative patterns and all real construction details. No invented objects, no extra posts or panels, no text, captions, borders or watermark. Preserve the combined wood lower panels and horizontally frosted glass upper panels, aluminium frames, desks and blue chair. Do not replace timber sections or alter the panel configuration."
+    },
+    {
+      "path": "assets/mobile-loft/mobile-body-4-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Мобильные перегородки для зонирования офиса",
+      "source": "https://priorglass.ru/wp-content/uploads/2015/06/Mobilnye-peregorodki-12.jpg",
+      "name": "mobile-body-4",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural product photograph for a glass partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality: remove compression artifacts, pixel stair-stepping, haze, noise and blur, enhance real edges, fittings and natural textures, balance exposure and color. Preserve original camera position, aspect ratio, exact room geometry, glass layout, pane count, profile grid, glass transparency, existing furniture, decorative patterns and all real construction details. No invented objects, no extra posts or panels, no text, captions, borders or watermark. Preserve the freestanding beige screens with grey metal frames and T-shaped feet, sunlit pale office and fixed glass partition at rear. Do not change the opaque beige panels into glass: the original mobile screen type must stay identical."
+    },
+    {
+      "path": "assets/mobile-loft/mobile-gallery-1-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Мобильные перегородки рабочего места с жалюзи",
+      "source": "https://priorglass.ru/wp-content/uploads/2015/06/Mobilnye-peregorodki-24.jpg",
+      "name": "mobile-gallery-1",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural product photograph for a glass partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality: remove compression artifacts, pixel stair-stepping, haze, noise and blur, enhance real edges, fittings and natural textures, balance exposure and color. Preserve original camera position, aspect ratio, exact room geometry, glass layout, pane count, profile grid, glass transparency, existing furniture, decorative patterns and all real construction details. No invented objects, no extra posts or panels, no text, captions, borders or watermark. Preserve original L-shaped timber office desks, mobile screens with clear glass and integrated horizontal blinds above timber lower sections, grey aluminium frames and chairs."
+    },
+    {
+      "path": "assets/mobile-loft/mobile-gallery-2-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Мобильные перегородки офисных кабин",
+      "source": "https://priorglass.ru/wp-content/uploads/2015/06/Mobilnye-peregorodki-9.jpg",
+      "name": "mobile-gallery-2",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural product photograph for a glass partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality: remove compression artifacts, pixel stair-stepping, haze, noise and blur, enhance real edges, fittings and natural textures, balance exposure and color. Preserve original camera position, aspect ratio, exact room geometry, glass layout, pane count, profile grid, glass transparency, existing furniture, decorative patterns and all real construction details. No invented objects, no extra posts or panels, no text, captions, borders or watermark. Preserve the low combined partitions with clear glass upper, teal fabric center band and light timber lower panels, corner cubicle desk, grey carpet and city window. Keep all original materials and colors."
+    },
+    {
+      "path": "assets/mobile-loft/mobile-gallery-3-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Мобильные матовые перегородки офиса",
+      "source": "https://priorglass.ru/wp-content/uploads/2015/06/Mobilnye-peregorodki-11.jpg",
+      "name": "mobile-gallery-3",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural product photograph for a glass partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality: remove compression artifacts, pixel stair-stepping, haze, noise and blur, enhance real edges, fittings and natural textures, balance exposure and color. Preserve original camera position, aspect ratio, exact room geometry, glass layout, pane count, profile grid, glass transparency, existing furniture, decorative patterns and all real construction details. No invented objects, no extra posts or panels, no text, captions, borders or watermark. Preserve low cubicles with pale mint frosted panels and horizontally striped glass tops, grey frames, black chairs, white desks and filing drawers. Preserve exact height and original frosted design."
+    },
+    {
+      "path": "assets/mobile-loft/mobile-gallery-4-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Мобильные стеклянные перегородки в алюминиевом профиле",
+      "source": "https://priorglass.ru/wp-content/uploads/2015/06/Mobilnye-peregorodki-14.jpg",
+      "name": "mobile-gallery-4",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural product photograph for a glass partition website. Input is the edit target. Restore this exact photograph at maximum native output resolution and maximum photographic quality: remove compression artifacts, pixel stair-stepping, haze, noise and blur, enhance real edges, fittings and natural textures, balance exposure and color. Preserve original camera position, aspect ratio, exact room geometry, glass layout, pane count, profile grid, glass transparency, existing furniture, decorative patterns and all real construction details. No invented objects, no extra posts or panels, no text, captions, borders or watermark. Preserve freestanding office screens with silver frames, integrated horizontal blinds in clear glass upper panels and solid grey lower panels, beige carpet, original desks and black chairs. Do not remove the lower solid panels."
+    },
+    {
+      "path": "assets/mobile-loft/mobile-gallery-main-hd.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Мобильная стеклянная перегородка",
+      "source": "assets/office-partitions/mobile-hd.webp",
+      "name": "mobile-gallery-main",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: high-resolution architectural product photo for a mobile glass partition slider. Input is the edit target. Refine this existing photograph at maximum native output resolution with landscape 3:2 framing (1536 x 1024 or greater). Improve optical sharpness, glass-edge definition, detailed realistic metalwork and surface textures. Preserve the exact layout of full-height freestanding frosted glass privacy screens with slim silver frames and T-shaped feet on castor wheels, open airy white office, timber desks, original office chairs, plants and ceiling lights. Do not redesign any screens, add new panes, enlarge panels or change frosting. Keep original daylight, white/grey/wood palette and calm composition. No new objects, no text, no watermark, no frame."
     }
   ]
 }
