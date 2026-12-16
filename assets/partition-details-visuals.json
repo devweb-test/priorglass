@@ -677,34 +677,27 @@
     "steklyannye-peregorodki/steklyannye-peregorodki-dlya-garderobnoj": {
       "gallery": [
         {
-          "path": "assets/partition-details/wardrobe-hd.webp",
+          "path": "assets/residential-gallery/wardrobe-main-interior-v2.webp",
           "width": 1536,
           "height": 1024,
           "alt": "Стеклянная перегородка для гардеробной"
         },
         {
-          "path": "assets/residential-gallery/wardrobe-1-hd.webp",
-          "width": 1448,
-          "height": 1086,
-          "alt": "Стеклянная перегородка гардеробной с фактурным стеклом",
-          "source": "https://priorglass.ru/wp-content/uploads/peregorodki-dlya-garderobnoj.jpg"
-        },
-        {
-          "path": "assets/residential-gallery/wardrobe-2-hd.webp",
+          "path": "assets/residential-gallery/wardrobe-2-interior-v2.webp",
           "width": 1448,
           "height": 1086,
           "alt": "Раздвижная стеклянная перегородка гардеробной",
           "source": "https://priorglass.ru/wp-content/uploads/peregorodki-dlya-garderobnoj1.jpg"
         },
         {
-          "path": "assets/residential-gallery/wardrobe-3-hd.webp",
+          "path": "assets/residential-gallery/wardrobe-3-interior-v2.webp",
           "width": 1448,
           "height": 1086,
           "alt": "Стеклянная перегородка гардеробной в чёрном профиле",
           "source": "https://priorglass.ru/wp-content/uploads/peregorodki-dlya-garderobnoj2.jpg"
         },
         {
-          "path": "assets/residential-gallery/wardrobe-4-hd.webp",
+          "path": "assets/residential-gallery/wardrobe-4-interior-v2.webp",
           "width": 1448,
           "height": 1086,
           "alt": "Угловая стеклянная перегородка гардеробной",
@@ -722,8 +715,7 @@
         "bts-7-one"
       ],
       "projectFilter": "partitions",
-      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ",
-      "galleryColumns": 4
+      "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
     },
     "steklyannye-peregorodki/steklyannye-peregorodki-loft": {
       "gallery": [
@@ -2324,6 +2316,47 @@
       "editTarget": "assets/residential-gallery/studio-4-hd.webp",
       "mode": "built-in image_gen edit",
       "prompt": "Use case: precise-object-edit. Asset type: realistic website gallery interior illustration. Input image is the edit target. Update colours, shades and furniture as requested. Keep the exact intersecting ribbon pattern and joints of the decorative glass partition but change its copper brown ribbon tones to a sophisticated blend of dusty teal, pale sage and translucent frosted white. Make the surrounding walls warm off-white and the floor pale oak. Add a small rounded beige lounge chair and a low oak side table with a ceramic vase visible naturally in the room behind the glass, without blocking the partition. Preserve the camera position, glass balcony railing, ceiling and daylight. Photorealistic high quality architectural interior photography at maximum native size. Preserve the glass construction and decorative technique, realistic transparency, material textures, soft natural daylight. No watermark, no added text, no border. Do not remove the partition or alter its panel geometry."
+    }
+  ],
+  "restyledWardrobeGallery": [
+    {
+      "path": "assets/residential-gallery/wardrobe-main-interior-v2.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Стеклянная перегородка для гардеробной",
+      "editTarget": "assets/partition-details/wardrobe-hd.webp",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: realistic interior website gallery illustration. Input image is the edit target. Update the colours, shades and furniture while preserving the photographed glass partition design. Replace the dark warm walnut cabinetry with pale natural oak shelving and matte ivory drawer fronts. Change the hanging garments to a restrained sage, cream and sand palette. Refresh the bedroom with a soft dusty teal bed throw, warm ivory bedding, a rounded light oak bedside table and an opal globe bedside lamp. Keep the existing glass wall, dark slim frames, handles, all panel positions and natural window light unchanged. Photorealistic architectural interior photography, crisp glass edges, realistic transparency, material textures, soft natural daylight. Landscape composition at maximum native size and quality. No added text, no watermark, no border. Do not remove the partition or change its dimensions, panel geometry or decorative technique."
+    },
+    {
+      "path": "assets/residential-gallery/wardrobe-2-interior-v2.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Раздвижная стеклянная перегородка гардеробной",
+      "source": "https://priorglass.ru/wp-content/uploads/peregorodki-dlya-garderobnoj1.jpg",
+      "editTarget": "assets/residential-gallery/wardrobe-2-hd.webp",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: realistic interior website gallery illustration. Input image is the edit target. Update the colours, shades and furniture while preserving the photographed glass partition design. Refresh the bedroom and dressing room with pale oak cabinetry instead of the dark walnut, soft greige curtains, a muted sage upholstered bed headboard, warm cream bed linen, and a rounded light oak bedside table with a small opal globe lamp. Simplify the wardrobe accessories to cream fabric storage boxes and beige, sage and muted blue garments. Preserve the clear glass partition, door and handle positions, mirrors and the exact camera perspective. Photorealistic architectural interior photography, crisp glass edges, realistic transparency, material textures, soft natural daylight. Landscape composition at maximum native size and quality. No added text, no watermark, no border. Do not remove the partition or change its dimensions, panel geometry or decorative technique."
+    },
+    {
+      "path": "assets/residential-gallery/wardrobe-3-interior-v2.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Стеклянная перегородка гардеробной в чёрном профиле",
+      "source": "https://priorglass.ru/wp-content/uploads/peregorodki-dlya-garderobnoj2.jpg",
+      "editTarget": "assets/residential-gallery/wardrobe-3-hd.webp",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: realistic interior website gallery illustration. Input image is the edit target. Update the colours, shades and furniture while preserving the photographed glass partition design. Give the dressing room a warm contemporary palette: muted teal drawer fronts and pale oak shelf surfaces, soft cream walls, light warm oak parquet instead of dark grey flooring, hanging clothes in cream, sand and sage. Replace the ornate gold mirror leaning at the left with a simple rounded thin bronze mirror, and replace the loose stack of books with a low rounded beige upholstered stool. Keep the black framed glass sliding partition and exact open and closed panel arrangement. Photorealistic architectural interior photography, crisp glass edges, realistic transparency, material textures, soft natural daylight. Landscape composition at maximum native size and quality. No added text, no watermark, no border. Do not remove the partition or change its dimensions, panel geometry or decorative technique."
+    },
+    {
+      "path": "assets/residential-gallery/wardrobe-4-interior-v2.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Угловая стеклянная перегородка гардеробной",
+      "source": "https://priorglass.ru/wp-content/uploads/peregorodki-dlya-garderobnoj3.jpg",
+      "editTarget": "assets/residential-gallery/wardrobe-4-hd.webp",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. Asset type: realistic interior website gallery illustration. Input image is the edit target. Update the colours, shades and furniture while preserving the photographed glass partition design. Refresh the corner dressing room: change dark wardrobe shelves to warm light oak with matte ivory drawers, garment and box colours to sand, cream and sage, surrounding wall to warm pale greige, floor to natural honey oak. Replace the black shag rug with a low pile warm ivory woven rug and the cropped black leather seat at lower right with a rounded dusty teal upholstered ottoman. Preserve the dark slim frames, smoked transparent glass, open door and exact corner construction geometry. Photorealistic architectural interior photography, crisp glass edges, realistic transparency, material textures, soft natural daylight. Landscape composition at maximum native size and quality. No added text, no watermark, no border. Do not remove the partition or change its dimensions, panel geometry or decorative technique."
     }
   ]
 }
