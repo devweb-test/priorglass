@@ -191,11 +191,26 @@
           "width": 1536,
           "height": 1024,
           "alt": "Трансформируемая складная перегородка"
+        },
+        {
+          "path": "assets/sliding-railing/sliding-loft-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Раздвижные перегородки",
+          "source": "https://priorglass.ru/wp-content/uploads/Razdvizhnye-peregorodki-2-800x533.jpg"
         }
       ],
       "projects": [
         "tselnosteklyannye-i-karkasnye-peregorodki",
-        "razdvizhnye-alyuminievye-peregorodki"
+        "razdvizhnye-alyuminievye-peregorodki",
+        "tsvetnoj-bulvar-d-25",
+        "ul-3-ya-rybinskaya-d-18-str-4",
+        "tts-zelenopark",
+        "restoran-villa-pasta",
+        "salon-leny-leninoj",
+        "dmitrovskie-kolbasy",
+        "sports-ru",
+        "bts-7-one"
       ],
       "projectFilter": "partitions",
       "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
@@ -213,11 +228,47 @@
           "width": 1536,
           "height": 1024,
           "alt": "Раздвижная каркасная перегородка"
+        },
+        {
+          "path": "assets/sliding-railing/shift-three-states-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "сдвижные перегородки",
+          "source": "https://priorglass.ru/wp-content/uploads/sdvizhnye-peregorodki.png"
+        },
+        {
+          "path": "assets/sliding-railing/shift-loft-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "раздвижные офисные перегородки",
+          "source": "https://priorglass.ru/wp-content/uploads/Razdvizhnye-peregorodki-Transformer.jpg"
+        },
+        {
+          "path": "assets/sliding-railing/folding-room-hd.webp",
+          "width": 1374,
+          "height": 1145,
+          "alt": "Раздвижная перегородка \"гармошка\"",
+          "source": "https://priorglass.ru/wp-content/uploads/Razdvizhnaya-sistema-Garmonika.jpg"
+        },
+        {
+          "path": "assets/sliding-railing/shift-red-folding-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Раздвижные трансформируемые перегородки",
+          "source": "https://priorglass.ru/wp-content/uploads/Razdvizhnye-peregorodki.jpg"
         }
       ],
       "projects": [
         "tselnosteklyannye-i-karkasnye-peregorodki",
-        "razdvizhnye-alyuminievye-peregorodki"
+        "razdvizhnye-alyuminievye-peregorodki",
+        "tsvetnoj-bulvar-d-25",
+        "ul-3-ya-rybinskaya-d-18-str-4",
+        "tts-zelenopark",
+        "restoran-villa-pasta",
+        "salon-leny-leninoj",
+        "dmitrovskie-kolbasy",
+        "sports-ru",
+        "bts-7-one"
       ],
       "projectFilter": "partitions",
       "projectLabel": "СТЕКЛЯННЫЕ ПЕРЕГОРОДКИ"
@@ -241,24 +292,25 @@
           "alt": "ЖК РЭД 7"
         },
         {
-          "source": "https://priorglass.ru/wp-content/uploads/2025/11/5307847234848682809.jpg",
-          "path": "assets/portfolio/dbb6e0b77317035b.webp",
-          "width": 1179,
-          "height": 877,
-          "sourceBytes": 142993,
-          "bytes": 139604,
-          "sourceSha256": "68bea147234e56e2551e12a809c1a60878a275317ee37173c3b62186cbf4058c",
-          "alt": "Freezone"
+          "path": "assets/sliding-railing/railing-freezone-hd.webp",
+          "width": 1454,
+          "height": 1082,
+          "alt": "Freezone",
+          "source": "https://priorglass.ru/wp-content/uploads/2025/11/5307847234848682809.jpg"
         },
         {
-          "source": "https://priorglass.ru/wp-content/uploads/ograditelnoe-steklo-bronza-dlya-lestnici.jpg",
-          "path": "assets/portfolio/81fb66a94e365d78.webp",
-          "width": 800,
-          "height": 600,
-          "sourceBytes": 22291,
-          "bytes": 28184,
-          "sourceSha256": "fcee2990c730e38e651875190c2a37a2cbd5ab96113197c697fa0e15575433b5",
-          "alt": "Лестница бронза"
+          "path": "assets/sliding-railing/railing-zilart-hd.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "ТЦ Зиларт Молл",
+          "source": "https://priorglass.ru/wp-content/uploads/2025/10/tc-zilart-moll-2.jpg"
+        },
+        {
+          "path": "assets/sliding-railing/railing-bronze-hd.webp",
+          "width": 1448,
+          "height": 1086,
+          "alt": "Лестница бронза",
+          "source": "https://priorglass.ru/wp-content/uploads/ograditelnoe-steklo-bronza-dlya-lestnici.jpg"
         }
       ],
       "projects": [
@@ -699,6 +751,108 @@
       "originalHeight": 600,
       "mode": "built-in imagegen edit",
       "prompt": "Use case: precise-object-edit. Task: high-resolution conservative restoration of the provided original architectural photograph for a manufacturer's website gallery. The input is the edit target, not a loose style reference. Preserve the same real scene, composition, camera viewpoint, perspective, every wall, ceiling, floor, glass pane, door, frame, handle and furnishing, and their positions and proportions. Preserve the full original image content with no crop. Improve photographic clarity and tonal balance, reduce JPEG/compression artifacts and blur, reconstruct clean natural straight edges and realistic restrained texture. Maximum available native resolution, aim for a 2K or larger restored photograph, preserve the original aspect ratio. Do not redesign, restage, add people or add/remove doors, glass panels, furniture, signs, equipment or architectural features. Do not invent text, safety ratings or certification markings. Existing signs must remain in their original positions; restore only what is visibly supported by the input. Avoid plastic over-sharpening, halos and fake detail. No new watermark or logo. Specific invariants: Keep the industrial corridor with white painted block walls, exposed cable trays and fluorescent fixtures, grey metal fire door at the left with its existing small labels, narrow grey door in the middle, yellow open door and dark frame at the rear right. Keep all existing closers, handles and signs in their locations. Improve dim exposure naturally without changing the utilitarian materials. Do not replace these metal doors with glass, and do not invent legible safety text."
+    }
+  ],
+  "restoredSlidingRailingImages": [
+    {
+      "path": "assets/sliding-railing/folding-room-hd.webp",
+      "width": 1374,
+      "height": 1145,
+      "alt": "Раздвижная перегородка \"гармошка\"",
+      "source": "https://priorglass.ru/wp-content/uploads/Razdvizhnaya-sistema-Garmonika.jpg",
+      "name": "folding-room",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. The supplied original image is the edit target, not a loose style reference. Produce the highest available native-resolution photographic restoration. Preserve the actual architecture, glass panels, railings, doors, handles, fixings, materials, colours, furniture and camera viewpoint and their proportions. Reduce blur, noise and compression artifacts, recover natural straight edges and restrained texture, balance exposure without a stylized look. No redesign, invented structural details, extra people, new text, new logos or watermarks. Preserve original composition and aspect ratio unless an explicit landscape crop is requested below. Specific instructions: Restore the frosted folding glass panels in a private interior. Keep the same partly folded configuration, transparent narrow side strips, polished hinges, overhead rollers, vertical handle, stone-textured left edge, warm beige wall and light wood floor. Keep the side interior door at the right. No text or branding."
+    },
+    {
+      "path": "assets/sliding-railing/folding-office-hd.webp",
+      "width": 1424,
+      "height": 1104,
+      "alt": "Раздвижная перегородка типа \"гармошка\"",
+      "source": "https://priorglass.ru/wp-content/uploads/Sistema-Garmonika-773x600.jpg",
+      "name": "folding-office",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. The supplied original image is the edit target, not a loose style reference. Produce the highest available native-resolution photographic restoration. Preserve the actual architecture, glass panels, railings, doors, handles, fixings, materials, colours, furniture and camera viewpoint and their proportions. Reduce blur, noise and compression artifacts, recover natural straight edges and restrained texture, balance exposure without a stylized look. No redesign, invented structural details, extra people, new text, new logos or watermarks. Preserve original composition and aspect ratio unless an explicit landscape crop is requested below. Specific instructions: Restore this partly folded satin glass partition in the office/classroom. Preserve the exact panel configuration and hinges, silver overhead rail, the green-tinted folded panel on the right, blue upholstered seating at the left and blue writing chairs in the foreground. Preserve the actual ceiling and floor. No new text or branding."
+    },
+    {
+      "path": "assets/sliding-railing/folding-office-closed-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "раздвижные перегородки и двери",
+      "source": "https://priorglass.ru/wp-content/uploads/razdvizhnye-peregorodki-i-dveri.png",
+      "name": "folding-office-closed",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. The supplied original image is the edit target, not a loose style reference. Produce the highest available native-resolution photographic restoration. Preserve the actual architecture, glass panels, railings, doors, handles, fixings, materials, colours, furniture and camera viewpoint and their proportions. Reduce blur, noise and compression artifacts, recover natural straight edges and restrained texture, balance exposure without a stylized look. No redesign, invented structural details, extra people, new text, new logos or watermarks. Preserve original composition and aspect ratio unless an explicit landscape crop is requested below. Specific instructions: Restore the wide row of nearly closed satin-frosted folding glass panels. Preserve all original pane divisions, upper/lower polished hinges and rail, the blue writing chairs in the foreground, blue reception seating on the left and warm wall behind. Do not merge glass panels or invent more doors. No lettering or watermarks."
+    },
+    {
+      "path": "assets/sliding-railing/sliding-loft-hd.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Раздвижные перегородки",
+      "source": "https://priorglass.ru/wp-content/uploads/Razdvizhnye-peregorodki-2-800x533.jpg",
+      "name": "sliding-loft",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. The supplied original image is the edit target, not a loose style reference. Produce the highest available native-resolution photographic restoration. Preserve the actual architecture, glass panels, railings, doors, handles, fixings, materials, colours, furniture and camera viewpoint and their proportions. Reduce blur, noise and compression artifacts, recover natural straight edges and restrained texture, balance exposure without a stylized look. No redesign, invented structural details, extra people, new text, new logos or watermarks. Preserve original composition and aspect ratio unless an explicit landscape crop is requested below. Specific instructions: Remove the PRIORGLASS/ПРИОРГЛАСС wordmark and its translucent rectangular banner in the bottom-right corner completely. Reconstruct only the continuous plain floor that is covered by the overlay, without adding objects there. Restore the rest of the original photograph: tall frosted movable glass panels, the folded glass stack on the left, exposed white steel trusses and wooden roof with skylights, curved windows and tables/chairs behind. Preserve the exact panel positions and room geometry. Output clean high-detail photography with no letters or logo anywhere."
+    },
+    {
+      "path": "assets/sliding-railing/shift-three-states-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "сдвижные перегородки",
+      "source": "https://priorglass.ru/wp-content/uploads/sdvizhnye-peregorodki.png",
+      "name": "shift-three-states",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. The supplied original image is the edit target, not a loose style reference. Produce the highest available native-resolution photographic restoration. Preserve the actual architecture, glass panels, railings, doors, handles, fixings, materials, colours, furniture and camera viewpoint and their proportions. Reduce blur, noise and compression artifacts, recover natural straight edges and restrained texture, balance exposure without a stylized look. No redesign, invented structural details, extra people, new text, new logos or watermarks. Preserve original composition and aspect ratio unless an explicit landscape crop is requested below. Specific instructions: IMPORTANT: Preserve this THREE-PANEL photographic triptych as three separate side-by-side views of the same doorway, showing different open/folded/closed states. Do not merge the three photos into one room. Preserve the original three compositions, white frames, tall narrow dark glass panels, light wooden vertical posts, pale floor and stairway. Restore the crisp geometry and lighting. Do not add text, labels or state numbers."
+    },
+    {
+      "path": "assets/sliding-railing/shift-loft-hd.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "раздвижные офисные перегородки",
+      "source": "https://priorglass.ru/wp-content/uploads/Razdvizhnye-peregorodki-Transformer.jpg",
+      "name": "shift-loft",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. The supplied original image is the edit target, not a loose style reference. Produce the highest available native-resolution photographic restoration. Preserve the actual architecture, glass panels, railings, doors, handles, fixings, materials, colours, furniture and camera viewpoint and their proportions. Reduce blur, noise and compression artifacts, recover natural straight edges and restrained texture, balance exposure without a stylized look. No redesign, invented structural details, extra people, new text, new logos or watermarks. Preserve original composition and aspect ratio unless an explicit landscape crop is requested below. Specific instructions: Restore the original industrial loft conference interior with movable frosted glass panels. Preserve the green-tinted folded stack at the far left, the exact positions of the partly open full-height panels, white exposed metal trusses, timber roof and skylights, arched windows and tables/chairs. Preserve all visible structural connections and floor. Do not add any lettering, logos or overlay."
+    },
+    {
+      "path": "assets/sliding-railing/shift-red-folding-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Раздвижные трансформируемые перегородки",
+      "source": "https://priorglass.ru/wp-content/uploads/Razdvizhnye-peregorodki.jpg",
+      "name": "shift-red-folding",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. The supplied original image is the edit target, not a loose style reference. Produce the highest available native-resolution photographic restoration. Preserve the actual architecture, glass panels, railings, doors, handles, fixings, materials, colours, furniture and camera viewpoint and their proportions. Reduce blur, noise and compression artifacts, recover natural straight edges and restrained texture, balance exposure without a stylized look. No redesign, invented structural details, extra people, new text, new logos or watermarks. Preserve original composition and aspect ratio unless an explicit landscape crop is requested below. Specific instructions: Restore the original classroom with the RED opaque acoustic partition folded into a compact stack on the right. Keep the same red end panel, white narrow stacked leaves, timber floor, black chairs/tables, ceiling, window wall, curtain and dark cabinet. Do NOT replace the red panels with clear glass. Keep all existing objects and proportions. No new people or lettering."
+    },
+    {
+      "path": "assets/sliding-railing/railing-freezone-hd.webp",
+      "width": 1454,
+      "height": 1082,
+      "alt": "Freezone",
+      "source": "https://priorglass.ru/wp-content/uploads/2025/11/5307847234848682809.jpg",
+      "name": "railing-freezone",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. The supplied original image is the edit target, not a loose style reference. Produce the highest available native-resolution photographic restoration. Preserve the actual architecture, glass panels, railings, doors, handles, fixings, materials, colours, furniture and camera viewpoint and their proportions. Reduce blur, noise and compression artifacts, recover natural straight edges and restrained texture, balance exposure without a stylized look. No redesign, invented structural details, extra people, new text, new logos or watermarks. Preserve original composition and aspect ratio unless an explicit landscape crop is requested below. Specific instructions: Actual Freezone project. Preserve the glass balustrade around the rectangular blue indoor surfing pool: exact clear-glass pane layout, thin joints and bottom mounting profile, pool shape, wooden deck and orange cushions in the foreground, steel roof trusses, lights and large windows. Do not invent extra metal posts or change the safety barrier geometry. Keep existing pool branding only where supported by the input (#indoorsurfing, @freezone.park); do not add new writing. Bright balanced natural photo, same original framing."
+    },
+    {
+      "path": "assets/sliding-railing/railing-zilart-hd.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "ТЦ Зиларт Молл",
+      "source": "https://priorglass.ru/wp-content/uploads/2025/10/tc-zilart-moll-2.jpg",
+      "name": "railing-zilart",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. The supplied original image is the edit target, not a loose style reference. Produce the highest available native-resolution photographic restoration. Preserve the actual architecture, glass panels, railings, doors, handles, fixings, materials, colours, furniture and camera viewpoint and their proportions. Reduce blur, noise and compression artifacts, recover natural straight edges and restrained texture, balance exposure without a stylized look. No redesign, invented structural details, extra people, new text, new logos or watermarks. Preserve original composition and aspect ratio unless an explicit landscape crop is requested below. Specific instructions: Actual Zilart Mall project. OUTPUT A LANDSCAPE 3:2 CROP suitable for a wide slider, focusing on the COMPLETE curved clear-glass railing around the large LED column, including its stainless handrail and all visible floor-mounted clamps. Crop away surplus empty floor below and excess upper screen, rather than inventing or extending the project. Preserve the original circle shape, glass joints, fastener positions, stainless column base and the berry/green content on the LED cylinder. Keep the existing escalator, mall surroundings and store signage only as in the original frame, no new lettering or shops. Restore clear glass reflections and crisp real material texture. No added architecture or invented railing segments."
+    },
+    {
+      "path": "assets/sliding-railing/railing-bronze-hd.webp",
+      "width": 1448,
+      "height": 1086,
+      "alt": "Лестница бронза",
+      "source": "https://priorglass.ru/wp-content/uploads/ograditelnoe-steklo-bronza-dlya-lestnici.jpg",
+      "name": "railing-bronze",
+      "mode": "built-in image_gen edit",
+      "prompt": "Use case: precise-object-edit. The supplied original image is the edit target, not a loose style reference. Produce the highest available native-resolution photographic restoration. Preserve the actual architecture, glass panels, railings, doors, handles, fixings, materials, colours, furniture and camera viewpoint and their proportions. Reduce blur, noise and compression artifacts, recover natural straight edges and restrained texture, balance exposure without a stylized look. No redesign, invented structural details, extra people, new text, new logos or watermarks. Preserve original composition and aspect ratio unless an explicit landscape crop is requested below. Specific instructions: Actual Bronze Staircase project. Preserve the exact bronze-tinted glass balustrade across the stair opening, dark continuous top handrail, pane seams, timber floor, beige walls, large rear windows with curtains and the hanging chandelier visible beyond the railing. Restore the natural bronze glass tint, improve dark exposure and bright-window balance, keep the same framing and construction without new balusters, decorations or rooms. No lettering or branding."
     }
   ]
 }

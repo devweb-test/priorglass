@@ -96,7 +96,7 @@ def gallery(page, view):
             + image(photo, alt).replace('loading="lazy"', 'loading="eager" fetchpriority="high"' if index == 0 else 'loading="lazy"')
             + '<span class="frameless-gallery-zoom">' + ZOOM + '</span></a>'
         )
-        thumbs.append('<button type="button" class="frameless-gallery-thumb"' + (' style="min-height:44px"' if many_photos else '') + ' data-frameless-photo="' + str(index)
+        thumbs.append('<button type="button" class="frameless-gallery-thumb"' + (' style="min-height:44px' + (';aspect-ratio:auto' if len(view['gallery']) > 5 else '') + '"' if many_photos else '') + ' data-frameless-photo="' + str(index)
                       + '" aria-controls="detail-photo-' + str(index) + '" aria-pressed="' + ('false' if index else 'true')
                       + '" aria-label="Показать: ' + e(alt) + '">' + image(photo, '') + '</button>')
     columns = ' style="grid-template-columns:repeat(' + str(len(thumbs)) + ',minmax(0,1fr))"' if many_photos else ''
@@ -120,10 +120,12 @@ def specifications(page):
 def build(page):
     view = VIEWS['pages'][page['slug']]
     page['_section'] = 0
+    below_gallery = ('<div class="frameless-intro partition-copy partition-detail-after-gallery" style="margin-top:32px;margin-bottom:0">'
+                     + copy_html(page['belowGalleryHtml'], page) + '</div>') if page.get('belowGalleryHtml') else ''
     hero = ('<section class="frameless-hero" aria-labelledby="detail-title">'
             + breadcrumbs([('../index.html', 'Главная'), ('../steklyannye-peregorodki/index.html', 'Стеклянные перегородки'), ('', page['title'])], True)
             + '<div class="container"><h1 class="partition-detail-title" id="detail-title">' + e(page['title']) + '</h1><div class="frameless-intro partition-copy">'
-            + copy_html(page['introHtml'], page) + '</div><div class="frameless-hero-grid">' + gallery(page, view) + specifications(page) + '</div></div></section>')
+            + copy_html(page['introHtml'], page) + '</div><div class="frameless-hero-grid">' + gallery(page, view) + specifications(page) + '</div>' + below_gallery + '</div></section>')
     timeline = ''
     if page['timelineHtml']:
         timeline_node = fragment(page['timelineHtml']).table
