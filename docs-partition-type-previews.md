@@ -6,36 +6,42 @@
 
 ## Карта изображений
 
-| Вид | Файл превью | Страница вида |
-|---|---|---|
-| Цельностеклянные перегородки | `assets/gallery-interiors/wholeglass-gallery-1-v2.webp` | steklyannye-peregorodki/tselnosteklyannye-peregorodki/index.html |
-| Офисные перегородки | `assets/partitions/office-glass-preview-v2.webp` | ofisnye-peregorodki/index.html |
-| Раздвижные перегородки для офиса | `assets/office-gallery-interiors/sliding-1-v2.webp` | steklyannye-peregorodki/ofisnye/razdvizhnye-ofisnye-peregorodki/index.html |
-| Шумоизоляционные офисные перегородки | `assets/office-gallery-interiors/noise-1-v2.webp` | steklyannye-peregorodki/ofisnye/peregorodki-ofisnye-shumostojkie/index.html |
-| Офисные перегородки с жалюзи | `assets/office-gallery-interiors/blinds-1-v2.webp` | steklyannye-peregorodki/ofisnye/ofisnye-peregorodki-s-zhalyuzi/index.html |
-| Стационарные стеклянные перегородки | `assets/office-gallery-interiors/stationary-1-v2.webp` | steklyannye-peregorodki/ofisnye/statsionarnye-ofisnye-peregorodki/index.html |
-| Стеклянные торговые перегородки | `assets/office-gallery-interiors/retail-1-v2.webp` | steklyannye-peregorodki/steklyannye-peregorodki-dlya-magazinov/index.html |
-| Алюминиевые межкомнатные перегородки со стеклом | `assets/office-gallery-interiors/aluminium-1-v2.webp` | steklyannye-peregorodki/ofisnye/alyuminievye-ofisnye-peregorodki/index.html |
-| Стеклянные перегородки из закаленного стекла | `assets/office-gallery-interiors/tempered-1-v2.webp` | steklyannye-peregorodki/peregorodki-iz-zakalennogo-stekla/index.html |
-| Перегородки OPEN SPACE | `assets/office-gallery-interiors/open-space-1-v2.webp` | steklyannye-peregorodki/ofisnye/peregorodki-open-space/index.html |
-| Декоративные стеклянные перегородки | `assets/residential-gallery/decorative-1-interior-v2.webp` | steklyannye-peregorodki/dekorativnye-steklyannye-peregorodki/index.html |
-| Стеклянные ограждения | `assets/partitions/type-12-clean.webp` | steklyannye-ograzhdeniya/index.html |
-| Стеклянные перегородки в студии | `assets/residential-gallery/studio-1-interior-v2.webp` | steklyannye-peregorodki/steklyannye-peregorodki-v-studii/index.html |
-| Стеклянные перегородки для сауны | `assets/partition-details/sauna-hd.webp` | steklyannye-peregorodki/steklyannye-peregorodki-dlya-sauny/index.html |
-| Стеклянные перегородки в доме | `assets/partition-details/residential-hd.webp` | steklyannye-peregorodki/steklyannye-peregorodki-v-dome/index.html |
-| Стеклянные перегородки для гардеробной | `assets/residential-gallery/wardrobe-main-interior-v2.webp` | steklyannye-peregorodki/steklyannye-peregorodki-dlya-garderobnoj/index.html |
-| Безрамные перегородки | `assets/office-partitions/frameless-hd.webp` | steklyannye-peregorodki/bezramnye-steklyannye-peregorodki/index.html |
-| Трансформируемые перегородки | `assets/office-gallery-interiors/transform-1-v2.webp` | steklyannye-peregorodki/transformiruemye-peregorodki/index.html |
-| Раздвижные перегородки стеклянные | `assets/frameless-partitions/sliding-hd.webp` | razdvizhnye-peregorodki-i-dveri/index.html |
-| Каркасные перегородки | `assets/partitions/type-20-clean.webp` | steklyannye-peregorodki/karkasnye-peregorodki/index.html |
-| Сантехнические перегородки | `assets/partition-details/sanitary-hd.webp` | steklyannye-peregorodki/santekhnicheskie-peregorodki/index.html |
-| Мобильные перегородки | `assets/gallery-interiors/mobile-1-v2.webp` | steklyannye-peregorodki/mobilnye-peregorodki/index.html |
-| Противопожарные перегородки | `assets/gallery-interiors/fire-1-v2.webp` | steklyannye-peregorodki/protivopozharnye-peregorodki-i-dveri/index.html |
-| Стеклянные перегородки лофт | `assets/gallery-interiors/loft-1-v2.webp` | steklyannye-peregorodki/steklyannye-peregorodki-loft/index.html |
-| Стеклянные межкомнатные перегородки | `assets/partition-details/residential-hd.webp` | steklyannye-peregorodki/mezhkomnatnyie-dlya-zonirovaniya-v-kvartire/index.html |
-| Матовые стеклянные перегородки | `assets/office-partitions/frosted-hd.webp` | steklyannye-peregorodki/matovye-steklyannye-peregorodki/index.html |
+| Вид | Файл превью | Размер, байт | Страница вида |
+|---|---|---:|---|
+| Цельностеклянные перегородки | `assets/partitions/previews/celnosteklyannye-peregorodki.avif` | 49636 | steklyannye-peregorodki/tselnosteklyannye-peregorodki/index.html |
+| Офисные перегородки | `assets/partitions/previews/ofisnye-peregorodki.avif` | 48172 | ofisnye-peregorodki/index.html |
+| Раздвижные перегородки для офиса | `assets/partitions/previews/razdvizhnye-peregorodki-dlya-ofisa.avif` | 49610 | steklyannye-peregorodki/ofisnye/razdvizhnye-ofisnye-peregorodki/index.html |
+| Шумоизоляционные офисные перегородки | `assets/partitions/previews/shumoizolyacionnye-ofisnye-peregorodki.avif` | 49634 | steklyannye-peregorodki/ofisnye/peregorodki-ofisnye-shumostojkie/index.html |
+| Офисные перегородки с жалюзи | `assets/partitions/previews/ofisnye-peregorodki-s-zhalyuzi.avif` | 48426 | steklyannye-peregorodki/ofisnye/ofisnye-peregorodki-s-zhalyuzi/index.html |
+| Стационарные стеклянные перегородки | `assets/partitions/previews/stacionarnye-steklyannye-peregorodki.avif` | 49414 | steklyannye-peregorodki/ofisnye/statsionarnye-ofisnye-peregorodki/index.html |
+| Стеклянные торговые перегородки | `assets/partitions/previews/steklyannye-torgovye-peregorodki.avif` | 49839 | steklyannye-peregorodki/steklyannye-peregorodki-dlya-magazinov/index.html |
+| Алюминиевые межкомнатные перегородки со стеклом | `assets/partitions/previews/alyuminievye-mezhkomnatnye-peregorodki-so-steklom.avif` | 48876 | steklyannye-peregorodki/ofisnye/alyuminievye-ofisnye-peregorodki/index.html |
+| Стеклянные перегородки из закаленного стекла | `assets/partitions/previews/steklyannye-peregorodki-iz-zakalennogo-stekla.avif` | 48869 | steklyannye-peregorodki/peregorodki-iz-zakalennogo-stekla/index.html |
+| Перегородки OPEN SPACE | `assets/partitions/previews/peregorodki-open-space.avif` | 46333 | steklyannye-peregorodki/ofisnye/peregorodki-open-space/index.html |
+| Декоративные стеклянные перегородки | `assets/partitions/previews/dekorativnye-steklyannye-peregorodki.avif` | 49358 | steklyannye-peregorodki/dekorativnye-steklyannye-peregorodki/index.html |
+| Стеклянные ограждения | `assets/partitions/previews/steklyannye-ograzhdeniya.avif` | 48111 | steklyannye-ograzhdeniya/index.html |
+| Стеклянные перегородки в студии | `assets/partitions/previews/steklyannye-peregorodki-v-studii.avif` | 49726 | steklyannye-peregorodki/steklyannye-peregorodki-v-studii/index.html |
+| Стеклянные перегородки для сауны | `assets/partitions/previews/steklyannye-peregorodki-dlya-sauny.avif` | 48417 | steklyannye-peregorodki/steklyannye-peregorodki-dlya-sauny/index.html |
+| Стеклянные перегородки в доме | `assets/partitions/previews/steklyannye-peregorodki-v-dome.avif` | 49612 | steklyannye-peregorodki/steklyannye-peregorodki-v-dome/index.html |
+| Стеклянные перегородки для гардеробной | `assets/partitions/previews/steklyannye-peregorodki-dlya-garderobnoj.avif` | 48798 | steklyannye-peregorodki/steklyannye-peregorodki-dlya-garderobnoj/index.html |
+| Безрамные перегородки | `assets/partitions/previews/bezramnye-peregorodki.avif` | 48638 | steklyannye-peregorodki/bezramnye-steklyannye-peregorodki/index.html |
+| Трансформируемые перегородки | `assets/partitions/previews/transformiruemye-peregorodki.avif` | 49615 | steklyannye-peregorodki/transformiruemye-peregorodki/index.html |
+| Раздвижные перегородки стеклянные | `assets/partitions/previews/razdvizhnye-peregorodki-steklyannye.avif` | 49957 | razdvizhnye-peregorodki-i-dveri/index.html |
+| Каркасные перегородки | `assets/partitions/previews/karkasnye-peregorodki.avif` | 49296 | steklyannye-peregorodki/karkasnye-peregorodki/index.html |
+| Сантехнические перегородки | `assets/partitions/previews/santekhnicheskie-peregorodki.avif` | 47545 | steklyannye-peregorodki/santekhnicheskie-peregorodki/index.html |
+| Мобильные перегородки | `assets/partitions/previews/mobilnye-peregorodki.avif` | 49996 | steklyannye-peregorodki/mobilnye-peregorodki/index.html |
+| Противопожарные перегородки | `assets/partitions/previews/protivopozharnye-peregorodki.avif` | 49948 | steklyannye-peregorodki/protivopozharnye-peregorodki-i-dveri/index.html |
+| Стеклянные перегородки лофт | `assets/partitions/previews/steklyannye-peregorodki-loft.avif` | 49302 | steklyannye-peregorodki/steklyannye-peregorodki-loft/index.html |
+| Стеклянные межкомнатные перегородки | `assets/partitions/previews/steklyannye-mezhkomnatnye-peregorodki.avif` | 49612 | steklyannye-peregorodki/mezhkomnatnyie-dlya-zonirovaniya-v-kvartire/index.html |
+| Матовые стеклянные перегородки | `assets/partitions/previews/matovye-steklyannye-peregorodki.avif` | 49031 | steklyannye-peregorodki/matovye-steklyannye-peregorodki/index.html |
 
+## Оптимизация превью
 
+Все 26 превью имеют ширину 800 px, имена транслитом из названий видов и размер не более 50 000 байт. Формат AVIF, цветовая субдискретизация 4:4:4, максимальный уровень качества кодека в пределах лимита для каждого изображения. Это уменьшенные превью со сжатием с потерями, не математически lossless. Высокое разрешение исходных изображений сохранено без изменений на страницах видов.
+
+Общий объём превью: 10055246 → 1275771 байт (−87.3%).
+
+Повторная сборка: `scripts/optimize-partition-previews.py`. Файлы и параметры: `assets/partition-preview-optimization.json`.
 
 ## Переработка офисного превью
 
