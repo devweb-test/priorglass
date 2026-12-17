@@ -124,15 +124,16 @@ for row in sections[10].select('.examples-work-item'):
 work = fragment(projects(project_rows))
 for card, row in zip(work.select('.project-card'), project_rows):
     card.select_one('p').string = row['location']
-# Editorial examples requested for business use; never attribute them to source reviewers.
+# Business-focused copy with the original reviewer names and photographs.
 review_data = json.loads((ROOT / 'assets/ribbed-reviews.json').read_text())
 assert review_data['kind'] == 'editorial-examples'
 review_cards = []
 for row, original in zip(review_data['items'], sections[11].select('.reviews-item'), strict=True):
     photo = deepcopy(original.img)
     photo.attrs.update({'alt': '', 'aria-hidden': 'true', 'loading': 'lazy', 'decoding': 'async'})
-    review_cards.append('<article class="tempered-review"><p>' + e(row['text']) + '</p><div class="tempered-review-author">' + str(photo) + '<strong>' + e(row['segment']) + '</strong></div></article>')
-reviews = '<section class="section pale-section" id="reviews"><div class="container"><div class="section-head"><div><h2>' + e(review_data['title']) + '</h2></div><div class="project-controls"><button type="button" data-tempered-review="-1" aria-label="Предыдущий отзыв">←</button><button type="button" data-tempered-review="1" aria-label="Следующий отзыв">→</button></div></div><div class="tempered-review-track" tabindex="0" aria-label="' + e(review_data['title']) + '">' + ''.join(review_cards) + '</div></div></section>'
+    author = original.select_one('.reviews-author-name').get_text(' ', strip=True)
+    review_cards.append('<article class="tempered-review"><p>' + e(row['text']) + '</p><div class="tempered-review-author">' + str(photo) + '<strong>' + e(author) + '</strong></div></article>')
+reviews = '<section class="section pale-section" id="reviews"><div class="container"><div class="section-head"><div><span class="eyebrow">' + e(review_data['label']) + '</span><h2>' + e(review_data['title']) + '</h2></div><div class="project-controls"><button type="button" data-tempered-review="-1" aria-label="Предыдущий отзыв">←</button><button type="button" data-tempered-review="1" aria-label="Следующий отзыв">→</button></div></div><div class="tempered-review-track" tabindex="0" aria-label="' + e(review_data['title']) + '">' + ''.join(review_cards) + '</div></div></section>'
 clients = local(HOME.select_one('.clients-section'))
 certificates = local(HOME.select_one('#certificates'))
 certificates.select_one('.document-intro').string = sections[13].select_one('.tg-slider-note').get_text(' ', strip=True)
