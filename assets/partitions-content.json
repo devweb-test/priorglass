@@ -31,20 +31,19 @@
       "photo": {
         "index": 0,
         "title": "Цельностеклянные перегородки",
-        "path": "assets/partitions/previews/celnosteklyannye-peregorodki.avif",
+        "path": "assets/partitions/previews/celnosteklyannye-peregorodki.webp",
         "width": 800,
         "height": 533,
-        "bytes": 49636,
+        "bytes": 69050,
         "sourcePage": "steklyannye-peregorodki/tselnosteklyannye-peregorodki/index.html",
         "previousPreviewPath": "assets/partitions/type-01-clean.webp",
         "fullSizePath": "assets/gallery-interiors/wholeglass-gallery-1-v2.webp",
         "optimizedPreview": {
-          "format": "AVIF",
-          "maxBytes": 50000,
-          "quality": 67,
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 87,
           "width": 800,
-          "subsampling": "4:4:4",
-          "encoderSpeed": 4
+          "encoderMethod": 6
         }
       }
     },
@@ -56,22 +55,21 @@
       "photo": {
         "index": 1,
         "title": "Офисные перегородки",
-        "path": "assets/partitions/previews/ofisnye-peregorodki.avif",
+        "path": "assets/partitions/previews/ofisnye-peregorodki.webp",
         "width": 800,
         "height": 600,
-        "bytes": 48172,
+        "bytes": 66248,
         "sourcePage": "ofisnye-peregorodki/index.html",
         "previousPreviewPath": "assets/partitions/type-02.webp",
         "editedWith": "imagegen (built-in)",
         "editReport": "docs-partition-type-previews.md",
         "fullSizePath": "assets/partitions/office-glass-preview-v2.webp",
         "optimizedPreview": {
-          "format": "AVIF",
-          "maxBytes": 50000,
-          "quality": 65,
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 84,
           "width": 800,
-          "subsampling": "4:4:4",
-          "encoderSpeed": 4
+          "encoderMethod": 6
         }
       }
     },
@@ -83,20 +81,19 @@
       "photo": {
         "index": 2,
         "title": "Раздвижные перегородки для офиса",
-        "path": "assets/partitions/previews/razdvizhnye-peregorodki-dlya-ofisa.avif",
+        "path": "assets/partitions/previews/razdvizhnye-peregorodki-dlya-ofisa.webp",
         "width": 800,
         "height": 600,
-        "bytes": 49610,
+        "bytes": 67812,
         "sourcePage": "steklyannye-peregorodki/ofisnye/razdvizhnye-ofisnye-peregorodki/index.html",
         "previousPreviewPath": "assets/partitions/type-03.webp",
         "fullSizePath": "assets/office-gallery-interiors/sliding-1-v2.webp",
         "optimizedPreview": {
-          "format": "AVIF",
-          "maxBytes": 50000,
-          "quality": 66,
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 82,
           "width": 800,
-          "subsampling": "4:4:4",
-          "encoderSpeed": 4
+          "encoderMethod": 6
         }
       }
     },
@@ -108,20 +105,19 @@
       "photo": {
         "index": 3,
         "title": "Шумоизоляционные офисные перегородки",
-        "path": "assets/partitions/previews/shumoizolyacionnye-ofisnye-peregorodki.avif",
+        "path": "assets/partitions/previews/shumoizolyacionnye-ofisnye-peregorodki.webp",
         "width": 800,
         "height": 600,
-        "bytes": 49634,
+        "bytes": 68342,
         "sourcePage": "steklyannye-peregorodki/ofisnye/peregorodki-ofisnye-shumostojkie/index.html",
         "previousPreviewPath": "assets/partitions/type-04.webp",
         "fullSizePath": "assets/office-gallery-interiors/noise-1-v2.webp",
         "optimizedPreview": {
-          "format": "AVIF",
-          "maxBytes": 50000,
-          "quality": 65,
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 82,
           "width": 800,
-          "subsampling": "4:4:4",
-          "encoderSpeed": 4
+          "encoderMethod": 6
         }
       }
     },
@@ -133,20 +129,19 @@
       "photo": {
         "index": 4,
         "title": "Офисные перегородки с жалюзи",
-        "path": "assets/partitions/previews/ofisnye-peregorodki-s-zhalyuzi.avif",
+        "path": "assets/partitions/previews/ofisnye-peregorodki-s-zhalyuzi.webp",
         "width": 800,
         "height": 600,
-        "bytes": 48426,
+        "bytes": 68984,
         "sourcePage": "steklyannye-peregorodki/ofisnye/ofisnye-peregorodki-s-zhalyuzi/index.html",
         "previousPreviewPath": "assets/partitions/type-05.webp",
         "fullSizePath": "assets/office-gallery-interiors/blinds-1-v2.webp",
         "optimizedPreview": {
-          "format": "AVIF",
-          "maxBytes": 50000,
-          "quality": 62,
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 75,
           "width": 800,
-          "subsampling": "4:4:4",
-          "encoderSpeed": 4
+          "encoderMethod": 6
         }
       }
     },
@@ -158,20 +153,19 @@
       "photo": {
         "index": 5,
         "title": "Стационарные стеклянные перегородки",
-        "path": "assets/partitions/previews/stacionarnye-steklyannye-peregorodki.avif",
+        "path": "assets/partitions/previews/stacionarnye-steklyannye-peregorodki.webp",
         "width": 800,
         "height": 600,
-        "bytes": 49414,
+        "bytes": 69106,
         "sourcePage": "steklyannye-peregorodki/ofisnye/statsionarnye-ofisnye-peregorodki/index.html",
         "previousPreviewPath": "assets/partitions/type-06.webp",
         "fullSizePath": "assets/office-gallery-interiors/stationary-1-v2.webp",
         "optimizedPreview": {
-          "format": "AVIF",
-          "maxBytes": 50000,
-          "quality": 70,
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 88,
           "width": 800,
-          "subsampling": "4:4:4",
-          "encoderSpeed": 4
+          "encoderMethod": 6
         }
       }
     },
@@ -183,20 +177,19 @@
       "photo": {
         "index": 6,
         "title": "Стеклянные торговые перегородки",
-        "path": "assets/partitions/previews/steklyannye-torgovye-peregorodki.avif",
+        "path": "assets/partitions/previews/steklyannye-torgovye-peregorodki.webp",
         "width": 800,
         "height": 600,
-        "bytes": 49839,
+        "bytes": 56646,
         "sourcePage": "steklyannye-peregorodki/steklyannye-peregorodki-dlya-magazinov/index.html",
         "previousPreviewPath": "assets/partitions/type-07.webp",
         "fullSizePath": "assets/office-gallery-interiors/retail-1-v2.webp",
         "optimizedPreview": {
-          "format": "AVIF",
-          "maxBytes": 50000,
-          "quality": 89,
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 95,
           "width": 800,
-          "subsampling": "4:4:4",
-          "encoderSpeed": 4
+          "encoderMethod": 6
         }
       }
     },
@@ -208,20 +201,19 @@
       "photo": {
         "index": 7,
         "title": "Алюминиевые межкомнатные перегородки со стеклом",
-        "path": "assets/partitions/previews/alyuminievye-mezhkomnatnye-peregorodki-so-steklom.avif",
+        "path": "assets/partitions/previews/alyuminievye-mezhkomnatnye-peregorodki-so-steklom.webp",
         "width": 800,
         "height": 600,
-        "bytes": 48876,
+        "bytes": 69392,
         "sourcePage": "steklyannye-peregorodki/ofisnye/alyuminievye-ofisnye-peregorodki/index.html",
         "previousPreviewPath": "assets/partitions/type-08.webp",
         "fullSizePath": "assets/office-gallery-interiors/aluminium-1-v2.webp",
         "optimizedPreview": {
-          "format": "AVIF",
-          "maxBytes": 50000,
-          "quality": 81,
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 93,
           "width": 800,
-          "subsampling": "4:4:4",
-          "encoderSpeed": 4
+          "encoderMethod": 6
         }
       }
     },
@@ -233,20 +225,19 @@
       "photo": {
         "index": 8,
         "title": "Стеклянные перегородки из закаленного стекла",
-        "path": "assets/partitions/previews/steklyannye-peregorodki-iz-zakalennogo-stekla.avif",
+        "path": "assets/partitions/previews/steklyannye-peregorodki-iz-zakalennogo-stekla.webp",
         "width": 800,
         "height": 600,
-        "bytes": 48869,
+        "bytes": 69382,
         "sourcePage": "steklyannye-peregorodki/peregorodki-iz-zakalennogo-stekla/index.html",
         "previousPreviewPath": "assets/partitions/type-09.webp",
         "fullSizePath": "assets/office-gallery-interiors/tempered-1-v2.webp",
         "optimizedPreview": {
-          "format": "AVIF",
-          "maxBytes": 50000,
-          "quality": 67,
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 85,
           "width": 800,
-          "subsampling": "4:4:4",
-          "encoderSpeed": 4
+          "encoderMethod": 6
         }
       }
     },
@@ -258,20 +249,19 @@
       "photo": {
         "index": 9,
         "title": "Перегородки OPEN SPACE",
-        "path": "assets/partitions/previews/peregorodki-open-space.avif",
+        "path": "assets/partitions/previews/peregorodki-open-space.webp",
         "width": 800,
         "height": 600,
-        "bytes": 46333,
+        "bytes": 69846,
         "sourcePage": "steklyannye-peregorodki/ofisnye/peregorodki-open-space/index.html",
         "previousPreviewPath": "assets/partitions/type-10-clean.webp",
         "fullSizePath": "assets/office-gallery-interiors/open-space-1-v2.webp",
         "optimizedPreview": {
-          "format": "AVIF",
-          "maxBytes": 50000,
-          "quality": 66,
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 86,
           "width": 800,
-          "subsampling": "4:4:4",
-          "encoderSpeed": 4
+          "encoderMethod": 6
         }
       }
     },
@@ -283,20 +273,19 @@
       "photo": {
         "index": 10,
         "title": "Декоративные стеклянные перегородки",
-        "path": "assets/partitions/previews/dekorativnye-steklyannye-peregorodki.avif",
+        "path": "assets/partitions/previews/dekorativnye-steklyannye-peregorodki.webp",
         "width": 800,
         "height": 600,
-        "bytes": 49358,
+        "bytes": 68274,
         "sourcePage": "steklyannye-peregorodki/dekorativnye-steklyannye-peregorodki/index.html",
         "previousPreviewPath": "assets/partitions/type-11.webp",
         "fullSizePath": "assets/residential-gallery/decorative-1-interior-v2.webp",
         "optimizedPreview": {
-          "format": "AVIF",
-          "maxBytes": 50000,
-          "quality": 62,
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 79,
           "width": 800,
-          "subsampling": "4:4:4",
-          "encoderSpeed": 4
+          "encoderMethod": 6
         }
       }
     },
@@ -308,20 +297,19 @@
       "photo": {
         "index": 11,
         "title": "Стеклянные ограждения",
-        "path": "assets/partitions/previews/steklyannye-ograzhdeniya.avif",
+        "path": "assets/partitions/previews/steklyannye-ograzhdeniya.webp",
         "width": 800,
         "height": 600,
-        "bytes": 48111,
+        "bytes": 68582,
         "sourcePage": "steklyannye-ograzhdeniya/index.html",
         "previousPreviewPath": "assets/partitions/type-12-clean.webp",
         "fullSizePath": "assets/partitions/type-12-clean.webp",
         "optimizedPreview": {
-          "format": "AVIF",
-          "maxBytes": 50000,
-          "quality": 61,
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 83,
           "width": 800,
-          "subsampling": "4:4:4",
-          "encoderSpeed": 4
+          "encoderMethod": 6
         }
       }
     },
@@ -333,20 +321,19 @@
       "photo": {
         "index": 12,
         "title": "Стеклянные перегородки в студии",
-        "path": "assets/partitions/previews/steklyannye-peregorodki-v-studii.avif",
+        "path": "assets/partitions/previews/steklyannye-peregorodki-v-studii.webp",
         "width": 800,
         "height": 600,
-        "bytes": 49726,
+        "bytes": 69014,
         "sourcePage": "steklyannye-peregorodki/steklyannye-peregorodki-v-studii/index.html",
         "previousPreviewPath": "assets/partitions/type-13.webp",
         "fullSizePath": "assets/residential-gallery/studio-1-interior-v2.webp",
         "optimizedPreview": {
-          "format": "AVIF",
-          "maxBytes": 50000,
-          "quality": 71,
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 89,
           "width": 800,
-          "subsampling": "4:4:4",
-          "encoderSpeed": 4
+          "encoderMethod": 6
         }
       }
     },
@@ -358,20 +345,19 @@
       "photo": {
         "index": 13,
         "title": "Стеклянные перегородки для сауны",
-        "path": "assets/partitions/previews/steklyannye-peregorodki-dlya-sauny.avif",
+        "path": "assets/partitions/previews/steklyannye-peregorodki-dlya-sauny.webp",
         "width": 800,
         "height": 533,
-        "bytes": 48417,
+        "bytes": 69412,
         "sourcePage": "steklyannye-peregorodki/steklyannye-peregorodki-dlya-sauny/index.html",
         "previousPreviewPath": "assets/partitions/type-14.webp",
         "fullSizePath": "assets/partition-details/sauna-hd.webp",
         "optimizedPreview": {
-          "format": "AVIF",
-          "maxBytes": 50000,
-          "quality": 67,
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 88,
           "width": 800,
-          "subsampling": "4:4:4",
-          "encoderSpeed": 4
+          "encoderMethod": 6
         }
       }
     },
@@ -383,20 +369,19 @@
       "photo": {
         "index": 14,
         "title": "Стеклянные перегородки в доме",
-        "path": "assets/partitions/previews/steklyannye-peregorodki-v-dome.avif",
+        "path": "assets/partitions/previews/steklyannye-peregorodki-v-dome.webp",
         "width": 800,
         "height": 533,
-        "bytes": 49612,
+        "bytes": 68008,
         "sourcePage": "steklyannye-peregorodki/steklyannye-peregorodki-v-dome/index.html",
         "previousPreviewPath": "assets/partitions/type-15.webp",
         "fullSizePath": "assets/partition-details/residential-hd.webp",
         "optimizedPreview": {
-          "format": "AVIF",
-          "maxBytes": 50000,
-          "quality": 70,
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 88,
           "width": 800,
-          "subsampling": "4:4:4",
-          "encoderSpeed": 4
+          "encoderMethod": 6
         }
       }
     },
@@ -408,20 +393,19 @@
       "photo": {
         "index": 15,
         "title": "Стеклянные перегородки для гардеробной",
-        "path": "assets/partitions/previews/steklyannye-peregorodki-dlya-garderobnoj.avif",
+        "path": "assets/partitions/previews/steklyannye-peregorodki-dlya-garderobnoj.webp",
         "width": 800,
         "height": 533,
-        "bytes": 48798,
+        "bytes": 69846,
         "sourcePage": "steklyannye-peregorodki/steklyannye-peregorodki-dlya-garderobnoj/index.html",
         "previousPreviewPath": "assets/partitions/type-16.webp",
         "fullSizePath": "assets/residential-gallery/wardrobe-main-interior-v2.webp",
         "optimizedPreview": {
-          "format": "AVIF",
-          "maxBytes": 50000,
-          "quality": 71,
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 89,
           "width": 800,
-          "subsampling": "4:4:4",
-          "encoderSpeed": 4
+          "encoderMethod": 6
         }
       }
     },
@@ -433,20 +417,19 @@
       "photo": {
         "index": 16,
         "title": "Безрамные перегородки",
-        "path": "assets/partitions/previews/bezramnye-peregorodki.avif",
+        "path": "assets/partitions/previews/bezramnye-peregorodki.webp",
         "width": 800,
         "height": 533,
-        "bytes": 48638,
+        "bytes": 69910,
         "sourcePage": "steklyannye-peregorodki/bezramnye-steklyannye-peregorodki/index.html",
         "previousPreviewPath": "assets/partitions/type-17.webp",
         "fullSizePath": "assets/office-partitions/frameless-hd.webp",
         "optimizedPreview": {
-          "format": "AVIF",
-          "maxBytes": 50000,
-          "quality": 71,
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 90,
           "width": 800,
-          "subsampling": "4:4:4",
-          "encoderSpeed": 4
+          "encoderMethod": 6
         }
       }
     },
@@ -458,20 +441,19 @@
       "photo": {
         "index": 17,
         "title": "Трансформируемые перегородки",
-        "path": "assets/partitions/previews/transformiruemye-peregorodki.avif",
+        "path": "assets/partitions/previews/transformiruemye-peregorodki.webp",
         "width": 800,
         "height": 600,
-        "bytes": 49615,
+        "bytes": 69534,
         "sourcePage": "steklyannye-peregorodki/transformiruemye-peregorodki/index.html",
         "previousPreviewPath": "assets/partitions/type-18.webp",
         "fullSizePath": "assets/office-gallery-interiors/transform-1-v2.webp",
         "optimizedPreview": {
-          "format": "AVIF",
-          "maxBytes": 50000,
-          "quality": 67,
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 86,
           "width": 800,
-          "subsampling": "4:4:4",
-          "encoderSpeed": 4
+          "encoderMethod": 6
         }
       }
     },
@@ -483,20 +465,19 @@
       "photo": {
         "index": 18,
         "title": "Раздвижные перегородки стеклянные",
-        "path": "assets/partitions/previews/razdvizhnye-peregorodki-steklyannye.avif",
+        "path": "assets/partitions/previews/razdvizhnye-peregorodki-steklyannye.webp",
         "width": 800,
         "height": 533,
-        "bytes": 49957,
+        "bytes": 67446,
         "sourcePage": "razdvizhnye-peregorodki-i-dveri/index.html",
         "previousPreviewPath": "assets/partitions/type-19.webp",
         "fullSizePath": "assets/frameless-partitions/sliding-hd.webp",
         "optimizedPreview": {
-          "format": "AVIF",
-          "maxBytes": 50000,
-          "quality": 77,
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 91,
           "width": 800,
-          "subsampling": "4:4:4",
-          "encoderSpeed": 4
+          "encoderMethod": 6
         }
       }
     },
@@ -508,20 +489,19 @@
       "photo": {
         "index": 19,
         "title": "Каркасные перегородки",
-        "path": "assets/partitions/previews/karkasnye-peregorodki.avif",
+        "path": "assets/partitions/previews/karkasnye-peregorodki.webp",
         "width": 800,
         "height": 534,
-        "bytes": 49296,
+        "bytes": 69842,
         "sourcePage": "steklyannye-peregorodki/karkasnye-peregorodki/index.html",
         "previousPreviewPath": "assets/partitions/type-20-clean.webp",
         "fullSizePath": "assets/partitions/type-20-clean.webp",
         "optimizedPreview": {
-          "format": "AVIF",
-          "maxBytes": 50000,
-          "quality": 77,
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 91,
           "width": 800,
-          "subsampling": "4:4:4",
-          "encoderSpeed": 4
+          "encoderMethod": 6
         }
       }
     },
@@ -533,20 +513,19 @@
       "photo": {
         "index": 20,
         "title": "Сантехнические перегородки",
-        "path": "assets/partitions/previews/santekhnicheskie-peregorodki.avif",
+        "path": "assets/partitions/previews/santekhnicheskie-peregorodki.webp",
         "width": 800,
         "height": 533,
-        "bytes": 47545,
+        "bytes": 55222,
         "sourcePage": "steklyannye-peregorodki/santekhnicheskie-peregorodki/index.html",
         "previousPreviewPath": "assets/partitions/type-21.webp",
         "fullSizePath": "assets/partition-details/sanitary-hd.webp",
         "optimizedPreview": {
-          "format": "AVIF",
-          "maxBytes": 50000,
-          "quality": 87,
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 95,
           "width": 800,
-          "subsampling": "4:4:4",
-          "encoderSpeed": 4
+          "encoderMethod": 6
         }
       }
     },
@@ -558,20 +537,19 @@
       "photo": {
         "index": 21,
         "title": "Мобильные перегородки",
-        "path": "assets/partitions/previews/mobilnye-peregorodki.avif",
+        "path": "assets/partitions/previews/mobilnye-peregorodki.webp",
         "width": 800,
         "height": 533,
-        "bytes": 49996,
+        "bytes": 66874,
         "sourcePage": "steklyannye-peregorodki/mobilnye-peregorodki/index.html",
         "previousPreviewPath": "assets/partitions/type-22.webp",
         "fullSizePath": "assets/gallery-interiors/mobile-1-v2.webp",
         "optimizedPreview": {
-          "format": "AVIF",
-          "maxBytes": 50000,
-          "quality": 74,
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 89,
           "width": 800,
-          "subsampling": "4:4:4",
-          "encoderSpeed": 4
+          "encoderMethod": 6
         }
       }
     },
@@ -583,20 +561,19 @@
       "photo": {
         "index": 22,
         "title": "Противопожарные перегородки",
-        "path": "assets/partitions/previews/protivopozharnye-peregorodki.avif",
+        "path": "assets/partitions/previews/protivopozharnye-peregorodki.webp",
         "width": 800,
         "height": 533,
-        "bytes": 49948,
+        "bytes": 67752,
         "sourcePage": "steklyannye-peregorodki/protivopozharnye-peregorodki-i-dveri/index.html",
         "previousPreviewPath": "assets/partitions/type-23.webp",
         "fullSizePath": "assets/gallery-interiors/fire-1-v2.webp",
         "optimizedPreview": {
-          "format": "AVIF",
-          "maxBytes": 50000,
-          "quality": 75,
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 90,
           "width": 800,
-          "subsampling": "4:4:4",
-          "encoderSpeed": 4
+          "encoderMethod": 6
         }
       }
     },
@@ -608,20 +585,19 @@
       "photo": {
         "index": 23,
         "title": "Стеклянные перегородки лофт",
-        "path": "assets/partitions/previews/steklyannye-peregorodki-loft.avif",
+        "path": "assets/partitions/previews/steklyannye-peregorodki-loft.webp",
         "width": 800,
         "height": 533,
-        "bytes": 49302,
+        "bytes": 68020,
         "sourcePage": "steklyannye-peregorodki/steklyannye-peregorodki-loft/index.html",
         "previousPreviewPath": "assets/partitions/type-24.webp",
         "fullSizePath": "assets/gallery-interiors/loft-1-v2.webp",
         "optimizedPreview": {
-          "format": "AVIF",
-          "maxBytes": 50000,
-          "quality": 66,
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 84,
           "width": 800,
-          "subsampling": "4:4:4",
-          "encoderSpeed": 4
+          "encoderMethod": 6
         }
       }
     },
@@ -633,20 +609,19 @@
       "photo": {
         "index": 24,
         "title": "Стеклянные межкомнатные перегородки",
-        "path": "assets/partitions/previews/steklyannye-mezhkomnatnye-peregorodki.avif",
+        "path": "assets/partitions/previews/steklyannye-mezhkomnatnye-peregorodki.webp",
         "width": 800,
         "height": 533,
-        "bytes": 49612,
+        "bytes": 68008,
         "sourcePage": "steklyannye-peregorodki/mezhkomnatnyie-dlya-zonirovaniya-v-kvartire/index.html",
         "previousPreviewPath": "assets/partitions/type-25.webp",
         "fullSizePath": "assets/partition-details/residential-hd.webp",
         "optimizedPreview": {
-          "format": "AVIF",
-          "maxBytes": 50000,
-          "quality": 70,
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 88,
           "width": 800,
-          "subsampling": "4:4:4",
-          "encoderSpeed": 4
+          "encoderMethod": 6
         }
       }
     },
@@ -658,20 +633,19 @@
       "photo": {
         "index": 25,
         "title": "Матовые стеклянные перегородки",
-        "path": "assets/partitions/previews/matovye-steklyannye-peregorodki.avif",
+        "path": "assets/partitions/previews/matovye-steklyannye-peregorodki.webp",
         "width": 800,
         "height": 533,
-        "bytes": 49031,
+        "bytes": 66812,
         "sourcePage": "steklyannye-peregorodki/matovye-steklyannye-peregorodki/index.html",
         "previousPreviewPath": "assets/partitions/type-26.webp",
         "fullSizePath": "assets/office-partitions/frosted-hd.webp",
         "optimizedPreview": {
-          "format": "AVIF",
-          "maxBytes": 50000,
-          "quality": 82,
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 93,
           "width": 800,
-          "subsampling": "4:4:4",
-          "encoderSpeed": 4
+          "encoderMethod": 6
         }
       }
     }
@@ -1085,5 +1059,5 @@
       "source": "https://priorglass.ru/wp-content/themes/priorglass/img/advantages/funkcionalnost.png"
     }
   ],
-  "typePreviewSource": "Named AVIF price-card previews derived from the current full-size images."
+  "typePreviewSource": "Named WebP price-card previews derived from the current full-size images."
 }

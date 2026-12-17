@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build named, size-limited price-card previews without changing full-size media.
 
-Requires Pillow with AVIF support. Run before generate-partitions.py when changing
+Requires Pillow with WebP support. Run before generate-partitions.py when changing
 the catalogue's fullSizePath references. The existing page is patched only at
 the 26 price-card image tags, preserving its other content and shared layout.
 """
@@ -14,7 +14,7 @@ import re
 from PIL import Image, ImageOps
 
 ROOT = Path(__file__).resolve().parents[1]
-MAX_BYTES = 50_000
+MAX_BYTES = 70_000
 WIDTH = 800
 DESTINATION = ROOT / 'assets/partitions/previews'
 LETTERS = dict(zip(
@@ -41,12 +41,11 @@ def optimize(row):
         image = image.resize((width, height), Image.Resampling.LANCZOS)
     low, high = 1, 95
     best = None
-    # Find the highest encoder quality that meets the strict decimal 50 KB cap.
+    # Find the highest encoder quality that meets the strict decimal 70 KB cap.
     while low <= high:
         quality = (low + high) // 2
         output = BytesIO()
-        image.save(output, 'AVIF', quality=quality, speed=4,
-                   subsampling='4:4:4', max_threads=2)
+        image.save(output, 'WEBP', quality=quality, method=6)
         encoded = output.getvalue()
         if len(encoded) <= MAX_BYTES:
             best = (quality, encoded)
@@ -56,7 +55,7 @@ def optimize(row):
     if best is None:
         raise ValueError('Cannot meet image budget: ' + row['title'])
     quality, encoded = best
-    path = DESTINATION / (slug(row['title']) + '.avif')
+    path = DESTINATION / (slug(row['title']) + '.webp')
     path.write_bytes(encoded)
     return {
         'title': row['title'], 'source': source,
@@ -80,9 +79,9 @@ def build():
         row['photo'].update({key: result[key] for key in ['path', 'width', 'height', 'bytes']})
         row['photo']['fullSizePath'] = result['source']
         row['photo']['optimizedPreview'] = {
-            'format': 'AVIF', 'maxBytes': MAX_BYTES,
+            'format': 'WebP', 'maxBytes': MAX_BYTES,
             'quality': result['quality'], 'width': result['width'],
-            'subsampling': '4:4:4', 'encoderSpeed': 4,
+            'encoderMethod': 6,
         }
         print(result['path'], result['bytes'], 'bytes; quality', result['quality'], flush=True)
     page_path = ROOT / 'steklyannye-peregorodki/index.html'
@@ -105,11 +104,11 @@ def build():
                      replace, page)
     assert index == 26
     page_path.write_text(updated)
-    data['typePreviewSource'] = 'Named AVIF price-card previews derived from the current full-size images.'
+    data['typePreviewSource'] = 'Named WebP price-card previews derived from the current full-size images.'
     data_path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n')
     report = {
         'page': 'steklyannye-peregorodki/index.html', 'maxBytesPerPreview': MAX_BYTES,
-        'format': 'AVIF', 'previewWidth': WIDTH,
+        'format': 'WebP', 'previewWidth': WIDTH,
         'note': 'Resized, visually optimized lossy previews; full-size source files remain unchanged.',
         'totalBeforeBytes': sum(result['sourceBytes'] for result in results),
         'totalAfterBytes': sum(result['bytes'] for result in results),
