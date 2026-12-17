@@ -5374,6 +5374,38 @@
         }
       ],
       "sourceSha256": "bb0debf566d3ec39d28649cc7dbf92472029f954c1a319329cde84e36b1a008f"
+    },
+    "riflenoe-steklo/index.html": {
+      "source": "https://priorglass.ru/riflenoe-steklo/",
+      "sourceSha256": "46c50c52beb33f7844ddf38aaad886c0c4e519d2d0f8626aac669697344860ed",
+      "resolvedSource": "https://priorglass.ru/riflenoe-steklo/",
+      "title": "Рифленое стекло на заказ в Москве - купить стекло узорчатое, цена за м2 - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Рифленое стекло"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/riflenoe-steklo/"
+        },
+        {
+          "name": "description",
+          "content": "Рифлёное стекло на заказ в Москве: 4 мм — от 3 500 ₽/м², 6 мм — от 4 000 ₽/м². Резка по размерам и обработка кромки. Упаковка рассчитывается отдельно."
+        },
+        {
+          "name": "keywords",
+          "content": "рифленое стекло,рифленое стекло купить,рифленое стекло купить в москве,стекло рифленое цена,рифленое стекло москва,рифленое стекло заказать"
+        }
+      ]
     }
   }
 }

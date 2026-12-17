@@ -37,6 +37,7 @@ PARTITION_DETAIL_SLUGS += (
     'steklyannye-peregorodki/ofisnye/peregorodki-open-space',
 )
 COMPANY_SLUGS += PARTITION_DETAIL_SLUGS
+COMPANY_SLUGS += ('riflenoe-steklo',)
 GLASS_THICKNESS_SLUGS = tuple('prozrachnoe-steklo/' + slug for slug in ('steklo-2-mm', 'steklo-3-mm', 'steklo-4mm', 'steklo-5mm', 'steklo-6mm', 'steklo-8mm', 'steklo-10mm', 'steklo-12-mm', 'steklo-15-mm', 'steklo-19-mm'))
 FOOTER_ANCHORS = {'factory': 'o-nas/proizvodstvo', 'certificates': 'o-nas/sertifikaty', 'reviews': 'o-nas/otzyvy-o-kompanii', 'articles': 'stat-i'}
 LOCAL_PAGE_ALIASES = {'steklyannye-peregorodki/ofisnye': 'ofisnye-peregorodki'}
@@ -55,6 +56,13 @@ def company_links(html, path):
     header_start = html.find('<header')
     header_end = html.find('</header>', header_start) + len('</header>')
     if header_start >= 0 and header_end >= len('</header>'):
+        header = html[header_start:header_end]
+        if not re.search(r'>\s*Рифл[её]ное стекло\s*</a>', header):
+            href = os.path.relpath(ROOT / 'riflenoe-steklo/index.html', path.parent).replace(os.sep, '/')
+            item = '<li class="nav-item"><div class="nav-row"><a href="' + href + '">Рифлёное стекло</a></div></li>'
+            header = re.sub(r'(>Прозрачное стекло</a></div></li>)', lambda m: m[0] + item, header)
+            html = html[:header_start] + header + html[header_end:]
+            header_end = header_start + len(header)
         href = os.path.relpath(ROOT / 'stoimost-izdelij-s-montazhom/index.html', path.parent).replace(os.sep, '/')
         header = html[header_start:header_end].replace('href="https://priorglass.ru/fasadnoe-osteklenie-zdanij/">Фасадное остекление зданий</a>', 'href="' + href + '">Стоимость изделий с монтажом</a>')
         html = html[:header_start] + header + html[header_end:]

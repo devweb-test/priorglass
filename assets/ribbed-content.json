@@ -1,0 +1,414 @@
+{
+  "source": "https://priorglass.ru/riflenoe-steklo/",
+  "importedOn": "2026-12-17",
+  "sourceSha256": "46c50c52beb33f7844ddf38aaad886c0c4e519d2d0f8626aac669697344860ed",
+  "sourceMainHtml": "<main class=\"rg-page\" id=\"ribbed-glass-page\" style=\"--ink:#24313b;--ink-deep:#162630;--text:#53616b;--muted:#5f6e77;--cyan:#087f94;--cyan-dark:#076d7d;--cyan-soft:#ecf8fa;--line:#dfe7ea;--line-strong:#b9dfe4;--surface:#ffffff;--surface-soft:#f6f9fa;--surface-blue:#f0f8f9;--shadow:0 16px 42px rgba(29,58,70,.10);--shadow-soft:0 10px 30px rgba(29,58,70,.075);--radius:18px;--radius-sm:10px;--container:1180px;\"><div aria-label=\"Хлебные крошки\" class=\"container breadcrumbs\">\n<span><a href=\"../index.html\">Главная</a></span>\n<span><a href=\"../steklo/index.html\">Изготовление и продажа стекла</a></span>\n<span>Рифлёное стекло</span>\n</div><section class=\"hero\">\n<div class=\"container hero__grid\">\n<div class=\"hero__copy\">\n<h1>Рифлёное стекло</h1>\n<p class=\"hero__lead\">Рифлёное стекло — декоративный материал с фактурной поверхностью, который пропускает свет и одновременно снижает просматриваемость.</p>\n<p>Его используют в перегородках, дверях, мебели и интерьерных панно. Полотно можно резать, обрабатывать по кромке, закаливать и собирать в триплекс после проверки технологичности изделия.</p>\n<div aria-label=\"Основные параметры\" class=\"hero__facts\">\n<div class=\"hero__fact\"><strong>4–6 мм</strong><span>стандартная толщина</span></div>\n<div class=\"hero__fact\"><strong>0,65–0,75</strong><span>светопропускание</span></div>\n<div class=\"hero__fact\"><strong>12–15 кг/м²</strong><span>масса полотна</span></div>\n</div>\n<div class=\"hero__actions\">\n<a class=\"btn\" href=\"#calculator\">Рассчитать стоимость</a>\n<a class=\"btn btn--outline\" href=\"#types\">Посмотреть виды</a>\n</div>\n</div>\n<div aria-label=\"Рифлёное стекло\" class=\"hero__visual\">\n<img alt=\"Рифлёное стекло в интерьерной перегородке\" height=\"800\" src=\"../assets/ribbed/ribbed-hero.jpg\" width=\"1200\"/>\n<div class=\"hero__badge\"><strong>Изготовление по размерам</strong><span>резка и обработка кромки</span></div>\n</div>\n</div>\n</section><section class=\"section section--soft\" id=\"types\">\n<div class=\"container\">\n<div class=\"section__head\">\n<span class=\"section__eyebrow\">Ассортимент</span>\n<h2>Виды рифлёного стекла</h2>\n<p class=\"section__lead\">Подбираем поверхность по степени приватности, цвету, направлению рисунка и назначению будущего изделия.</p>\n</div>\n<div class=\"cards cards--3\">\n<article class=\"media-card\">\n<img alt=\"Прозрачное рифлёное стекло\" class=\"media-card__image\" height=\"800\" loading=\"lazy\" src=\"../assets/ribbed/ribbed-clear.jpg\" width=\"1200\"/>\n<div class=\"media-card__body\">\n<h3>Прозрачное рифлёное</h3>\n<p>Фактурная поверхность рассеивает изображение, сохраняя высокий уровень светопропускания.</p>\n<a class=\"media-card__link\" href=\"#calculator\">Получить расчёт</a>\n</div>\n</article>\n<article class=\"media-card\">\n<img alt=\"Матовое рифлёное стекло\" class=\"media-card__image\" height=\"800\" loading=\"lazy\" src=\"../assets/ribbed/ribbed-matte.jpg\" width=\"1200\"/>\n<div class=\"media-card__body\">\n<h3>Матовое рифлёное</h3>\n<p>Более мягкий визуальный эффект для приватных зон, дверей, перегородок и мебельных фасадов.</p>\n<a class=\"media-card__link\" href=\"#calculator\">Получить расчёт</a>\n</div>\n</article>\n<article class=\"media-card\">\n<img alt=\"Цветное рифлёное стекло\" class=\"media-card__image\" height=\"800\" loading=\"lazy\" src=\"../assets/ribbed/ribbed-bronze.jpg\" width=\"1200\"/>\n<div class=\"media-card__body\">\n<h3>Цветное рифлёное</h3>\n<p>Бронзовые, серые и другие оттенки для декоративных акцентов и интерьерных композиций.</p>\n<a class=\"media-card__link\" href=\"#calculator\">Получить расчёт</a>\n</div>\n</article>\n</div>\n</div>\n</section><section class=\"section\" id=\"products\">\n<div class=\"container\">\n<div class=\"section__head\">\n<span class=\"section__eyebrow\">Готовые решения</span>\n<h2>Изделия из рифлёного стекла</h2>\n<p class=\"section__lead\">Изготавливаем отдельные детали и комплектные интерьерные конструкции по размерам, чертежам и образцам.</p>\n</div>\n<div class=\"cards cards--4\">\n<article class=\"media-card\">\n<img alt=\"Перегородки из рифлёного стекла\" class=\"media-card__image\" height=\"800\" loading=\"lazy\" src=\"../assets/ribbed/ribbed-partition.jpg\" width=\"1200\"/>\n<div class=\"media-card__body\"><h3>Перегородки</h3><p>Зонирование квартир, офисов, ресторанов и коммерческих помещений с сохранением естественного света.</p></div>\n</article>\n<article class=\"media-card\">\n<img alt=\"Двери из рифлёного стекла\" class=\"media-card__image\" height=\"800\" loading=\"lazy\" src=\"../assets/ribbed/ribbed-door.jpg\" width=\"1200\"/>\n<div class=\"media-card__body\"><h3>Двери и вставки</h3><p>Распашные и раздвижные полотна, вставки в деревянные и металлические дверные конструкции.</p></div>\n</article>\n<article class=\"media-card\">\n<img alt=\"Образец фактурного полотна для мебельных фасадов\" class=\"media-card__image\" height=\"800\" loading=\"lazy\" src=\"../assets/ribbed/ribbed-matte.jpg\" width=\"1200\"/>\n<div class=\"media-card__body\"><h3>Мебельные фасады</h3><p>Фасады шкафов, витрин, тумб, стеллажей и декоративные вставки в мебель.</p></div>\n</article>\n<article class=\"media-card\">\n<img alt=\"Декоративные панели из рифлёного стекла\" class=\"media-card__image\" height=\"800\" loading=\"lazy\" src=\"../assets/ribbed/ribbed-bronze.jpg\" width=\"1200\"/>\n<div class=\"media-card__body\"><h3>Декоративные панели</h3><p>Панно, экраны, ниши и акцентные элементы для частных и общественных интерьеров.</p></div>\n</article>\n</div>\n</div>\n</section><section class=\"section section--blue\" id=\"prices\">\n<div class=\"container\">\n<div class=\"section__head\">\n<span class=\"section__eyebrow\">Стоимость</span>\n<h2>Цены на рифлёное стекло</h2>\n<p class=\"section__lead\">Цена зависит от толщины, рисунка, размеров, направления фактуры, обработки кромки и дополнительных операций. Точная сумма определяется после проверки задания. Состав стоимости и обязательную обработку кромки уточнит менеджер.</p>\n</div>\n<div class=\"price-grid\">\n<article class=\"price-card\"><div class=\"price-card__thickness\">4 мм</div><div class=\"price-card__label\">рифлёное стекло</div><div class=\"price-card__price\">от 3 500 ₽<small> / м²</small></div></article>\n<article class=\"price-card\"><div class=\"price-card__thickness\">6 мм</div><div class=\"price-card__label\">рифлёное стекло</div><div class=\"price-card__price\">от 4 000 ₽<small> / м²</small></div></article>\n<article class=\"price-card\"><div class=\"price-card__thickness\">Другой рисунок</div><div class=\"price-card__label\">подбор по каталогу</div><div class=\"price-card__price\">по запросу</div></article>\n<article class=\"price-card\"><div class=\"price-card__thickness\">Нестандартная толщина</div><div class=\"price-card__label\">проверка доступности</div><div class=\"price-card__price\">по запросу</div></article>\n<article class=\"price-card\"><div class=\"price-card__thickness\">Закалка</div><div class=\"price-card__label\">после обработки</div><div class=\"price-card__price\">по расчёту</div></article>\n<article class=\"price-card\"><div class=\"price-card__thickness\">Триплекс</div><div class=\"price-card__label\">многослойное изделие</div><div class=\"price-card__price\">по расчёту</div></article>\n<article class=\"price-card\"><div class=\"price-card__thickness\">Сложная форма</div><div class=\"price-card__label\">по шаблону или чертежу</div><div class=\"price-card__price\">индивидуально</div></article>\n<article class=\"price-card\"><div class=\"price-card__thickness\">Готовое изделие</div><div class=\"price-card__label\">по согласованным параметрам</div><div class=\"price-card__price\">индивидуально</div></article>\n</div><p class=\"price-note\">Упаковка не входит в указанную стоимость и рассчитывается отдельно</p>\n<div aria-label=\"Таблица цен\" class=\"price-table-wrap\">\n<table class=\"price-table\">\n<thead><tr><th>Параметры изделия</th><th>Уточняются при расчёте</th></tr></thead>\n<tbody><tr><td>Толщина, рисунок и цвет полотна</td><td>Обязательная обработка кромки: шлифовка, полировка или притупка</td></tr><tr><td>Размеры, форма и направление фактуры</td><td>Отверстия, вырезы, закалка или триплекс</td></tr><tr><td>Количество изделий</td><td>Доставка и монтаж по согласованию</td></tr></tbody>\n</table>\n</div>\n</div>\n</section><div class=\"new-form-v2\"><div class=\"new-form-wrap\"><div class=\"tel-wrap\"><span style=\"font-weight: bold;\"><a class=\"tel\" href=\"tel:+74957773354\">+7 (495) 777 33 54</a></span></div><div class=\"contact-back\"><a class=\"popup button-callback\" href=\"#callback\" style=\"display: inline-block; margin: 0 20px 0 0;\"><i aria-hidden=\"true\" class=\"fa fa-phone\"></i><span>Заказать звонок</span></a><a class=\"popup button-mail\" href=\"#contact\" style=\"display: inline-block;\"><i aria-hidden=\"true\" class=\"fa fa-envelope\"></i><span>Написать письмо</span></a></div></div></div><section class=\"section\" id=\"calculator\">\n<div class=\"container\">\n<div class=\"section__head\">\n<span class=\"section__eyebrow\">Онлайн-заявка</span>\n<h2>Рассчитайте стоимость изделия</h2>\n<p class=\"section__lead\">Укажите параметры и приложите чертёж. Менеджер проверит наличие выбранного рисунка, направление фактуры и технологичность обработки.</p>\n</div>\n<div class=\"calculator\">\n<form action=\"/wp-admin/admin-ajax.php?action=send_mail\" class=\"calculator__form\" enctype=\"multipart/form-data\" id=\"ribbed-glass-calculator\" method=\"post\">\n<input name=\"form_title\" type=\"hidden\" value=\"заявка на расчёт рифлёного стекла\"/>\n<input name=\"calculation_type\" type=\"hidden\" value=\"ribbed_glass\"/>\n<input name=\"user_age\" type=\"hidden\" value=\"wYW8CciZFB21\"/>\n<input name=\"passport_data\" type=\"hidden\" value=\"d0pi4btvt152\"/>\n<input name=\"check\" type=\"hidden\" value=\"nbUXfGpb.6e5ac474093d4fa1b2ba0f6968996ba4\"/>\n<input name=\"client_mail\" type=\"hidden\" value=\"\"/>\n<input name=\"url_action\" type=\"hidden\" value=\"/riflenoe-steklo/\"/>\n<input name=\"title_page\" type=\"hidden\" value=\"Рифлёное стекло\"/>\n<input name=\"url_page\" type=\"hidden\" value=\"/riflenoe-steklo/\"/>\n<input name=\"user_ip\" type=\"hidden\" value=\"\"/>\n<div class=\"form-grid\">\n<div class=\"field\"><label for=\"glassType\">Вид стекла</label><select id=\"glassType\" name=\"glassType\"><option selected=\"\">Прозрачное рифлёное</option><option>Матовое рифлёное</option><option>Цветное рифлёное</option><option>Рисунок по каталогу</option></select></div>\n<div class=\"field\"><label for=\"thickness\">Толщина</label><select id=\"thickness\" name=\"thickness\"><option selected=\"\">4 мм</option><option>6 мм</option><option>Другая — по запросу</option></select></div>\n<div class=\"field\"><label for=\"shape\">Форма</label><select id=\"shape\" name=\"shape\"><option>Прямоугольная</option><option>Круглая</option><option>Овальная</option><option>Сложная по чертежу</option></select></div>\n<div class=\"field\"><label for=\"edge\">Обработка кромки</label><select aria-describedby=\"edge-hint\" id=\"edge\" name=\"edge\" required=\"\"><option selected=\"\" value=\"\">Выберите обработку</option><option>Шлифовка</option><option>Полировка</option><option>Притупка</option></select><small id=\"edge-hint\">Обработка кромки обязательна для любого заказа. Подходящий вариант уточнит менеджер.</small></div>\n<div class=\"field\"><label for=\"width\">Ширина, мм</label><input id=\"width\" min=\"0\" name=\"width\" required=\"\" step=\"any\" type=\"number\" value=\"1000\"/></div>\n<div class=\"field\"><label for=\"height\">Высота, мм</label><input id=\"height\" min=\"0\" name=\"height\" required=\"\" step=\"any\" type=\"number\" value=\"800\"/></div>\n<div class=\"field\"><label for=\"qty\">Количество, шт.</label><input id=\"qty\" min=\"1\" name=\"qty\" required=\"\" type=\"number\" value=\"1\"/></div>\n<div class=\"field\"><label for=\"holes\">Отверстия, шт.</label><input id=\"holes\" min=\"0\" name=\"holes\" type=\"number\" value=\"0\"/></div>\n<div class=\"field field--full\">\n<label>Дополнительные опции</label>\n<div class=\"check-grid\"><label class=\"check\"><input name=\"options[]\" type=\"checkbox\" value=\"Закалка\"/> Закалка</label><label class=\"check\"><input name=\"options[]\" type=\"checkbox\" value=\"Триплекс\"/> Триплекс</label><label class=\"check\"><input name=\"options[]\" type=\"checkbox\" value=\"Отверстия и вырезы\"/> Отверстия и вырезы</label><label class=\"check\"><input name=\"options[]\" type=\"checkbox\" value=\"Цветное исполнение\"/> Цветное исполнение</label></div>\n</div>\n<label class=\"field field--full filebox\">\n<input accept=\".jpg,.jpeg,.png,.pdf,.dwg,.dxf\" aria-describedby=\"ribbed-file-upload-hint\" multiple=\"\" name=\"client_document[]\" type=\"file\"/>\n<span class=\"filebox__placeholder\"><strong>Прикрепить чертёж или эскиз</strong></span>\n<span aria-live=\"polite\" class=\"filebox__status\">Файл не выбран</span>\n</label>\n<small class=\"field--full file-upload-hint\" id=\"ribbed-file-upload-hint\">До 5 файлов до 10 Мб в форматах: JPG, JPEG, PNG, PDF, DWG, DXF.</small>\n<div class=\"field\"><label for=\"name\">Имя</label><input id=\"name\" name=\"client_fio\" placeholder=\"Ваше имя\" required=\"\" type=\"text\"/></div>\n<div class=\"field\"><label for=\"phone\">Телефон</label><input id=\"phone\" name=\"client_telephone\" placeholder=\"+7 (___) ___-__-__\" required=\"\" type=\"tel\"/></div>\n<div class=\"field field--full\"><label for=\"message\">Комментарий</label><textarea id=\"message\" name=\"client_quest\" placeholder=\"Рисунок, направление фактуры, назначение изделия, адрес доставки и желаемый срок\"></textarea></div>\n<div class=\"field field--full calculator__captcha\"><div class=\"g-recaptcha\" data-sitekey=\"6LcuSnUpAAAAAIJLpeSwbVpntq2CRB8PBPJ4rE9d\"></div></div><div class=\"field field--full\"><button class=\"btn\" type=\"submit\">Получить точный расчёт</button><p aria-live=\"polite\" class=\"calculator__status\"></p><p class=\"calculator__consent\">Нажимая кнопку, вы соглашаетесь с <a href=\"https://priorglass.ru/politika/\" rel=\"nofollow noopener\" target=\"_blank\">политикой конфиденциальности</a> и даёте <a href=\"https://priorglass.ru/soglashenie/\" rel=\"nofollow noopener\" target=\"_blank\">согласие на обработку персональных данных</a>.</p></div>\n</div>\n</form>\n<aside aria-live=\"polite\" class=\"calculator__summary\">\n<h3>Параметры заявки</h3>\n<dl class=\"summary-list\">\n<div class=\"summary-row\"><dt>Стекло</dt><dd id=\"summaryType\">Прозрачное рифлёное</dd></div>\n<div class=\"summary-row\"><dt>Толщина</dt><dd id=\"summaryThickness\">4 мм</dd></div>\n<div class=\"summary-row\"><dt>Форма</dt><dd id=\"summaryShape\">Прямоугольная</dd></div>\n<div class=\"summary-row\"><dt>Размер</dt><dd id=\"summarySize\">1000 × 800 мм</dd></div>\n<div class=\"summary-row\"><dt>Количество</dt><dd id=\"summaryQty\">1 шт.</dd></div>\n</dl>\n<div class=\"summary-area\"><span>Площадь заготовок</span><strong id=\"summaryArea\">0,8 м²</strong></div>\n<p class=\"summary-hint\">Точную стоимость рассчитает менеджер после проверки чертежа, обработки и условий доставки. Площадь прямоугольной заготовки: ширина × высота × количество, в том числе для круглых, овальных и сложных изделий. Это не площадь готового изделия и не окончательная стоимость заказа.</p>\n</aside>\n</div>\n</div>\n</section><section class=\"section section--soft\" id=\"production\">\n<div class=\"container text-image\">\n<div class=\"text-image__copy\">\n<span class=\"section__eyebrow\">Технология</span>\n<h2>Изготовление рифлёного стекла на заказ</h2>\n<p>Фактурный рисунок формируется на горячем стекле. В зависимости от технологии рельеф создаётся пресс-формой, рельефной лентой или специальным валиком.</p>\n<p>После выбора полотна его раскраивают по размерам, обрабатывают кромку, выполняют отверстия и вырезы. При необходимости готовую деталь закаливают или собирают в триплекс.</p>\n<ol class=\"process-steps\"><li><span>1</span>Подбираем рисунок, цвет, прозрачность и направление фактуры.</li><li><span>2</span>Выполняем раскрой, шлифовку, полировку, отверстия и вырезы.</li><li><span>3</span>При необходимости закаливаем, собираем в триплекс и упаковываем.</li></ol>\n</div>\n<div aria-label=\"Рифлёная поверхность стекла\" class=\"production-photo\">\n<img alt=\"Фактура рифлёного стекла крупным планом\" height=\"800\" loading=\"lazy\" src=\"../assets/ribbed/ribbed-clear.jpg\" width=\"1200\"/>\n<div class=\"production-photo__caption\"><strong>Фактура задаёт рисунок и приватность</strong><span>все отверстия и обработка выполняются до закалки</span></div>\n</div>\n</div>\n</section><div class=\"new-form-v2\"><div class=\"new-form-wrap\"><div class=\"tel-wrap\"><span style=\"font-weight: bold;\"><a class=\"tel\" href=\"tel:+74957773354\">+7 (495) 777 33 54</a></span></div><div class=\"contact-back\"><a class=\"popup button-callback\" href=\"#callback\" style=\"display: inline-block; margin: 0 20px 0 0;\"><i aria-hidden=\"true\" class=\"fa fa-phone\"></i><span>Заказать звонок</span></a><a class=\"popup button-mail\" href=\"#contact\" style=\"display: inline-block;\"><i aria-hidden=\"true\" class=\"fa fa-envelope\"></i><span>Написать письмо</span></a></div></div></div><section class=\"section\" id=\"equipment\">\n<div class=\"container\">\n<div class=\"section__head\">\n<span class=\"section__eyebrow\">Производство</span>\n<h2>Оборудование для резки и обработки</h2>\n<p class=\"section__lead\">После подбора рифлёного полотна детали проходят раскрой и последующую обработку на производственном оборудовании компании.</p>\n</div>\n<div class=\"equipment-grid\">\n<article class=\"equipment-card\">\n<div class=\"equipment-card__visual\"><img alt=\"Печь закалки стекла KERAGLASS\" height=\"992\" loading=\"lazy\" src=\"../assets/equipment-keraglass-hd.webp\" width=\"1586\"/></div>\n<div class=\"equipment-card__body\"><h3>Печь KERAGLASS</h3><p>Термическая обработка подготовленных деталей, когда выбранный вид рифлёного стекла допускает закалку.</p></div>\n<div class=\"equipment-card__fact\">Возможность закалки подтверждает технолог</div>\n</article>\n<article class=\"equipment-card\">\n<div class=\"equipment-card__visual\"><img alt=\"Автоматический стол резки стекла\" height=\"992\" loading=\"lazy\" src=\"../assets/equipment-cutting-hd.webp\" width=\"1586\"/></div>\n<div class=\"equipment-card__body\"><h3>BAVELLONI REV 372 и MTS 42</h3><p>Автоматические столы для прямолинейной и фигурной резки по электронному чертежу или шаблону.</p></div>\n<div class=\"equipment-card__fact\">Раскрой деталей по заданным размерам</div>\n</article>\n<article class=\"equipment-card\">\n<div class=\"equipment-card__visual\"><img alt=\"Обрабатывающий центр INTERMAC\" height=\"992\" loading=\"lazy\" src=\"../assets/equipment-intermac-hd.webp\" width=\"1586\"/></div>\n<div class=\"equipment-card__body\"><h3>Обрабатывающий центр INTERMAC</h3><p>Сверление, зенковка и фрезерование вырезов под ручки, петли и другую фурнитуру.</p></div>\n<div class=\"equipment-card__fact\">Отверстия и вырезы выполняются до закалки</div>\n</article>\n</div>\n</div>\n</section><section class=\"section section--blue\" id=\"benefits\">\n<div class=\"container\">\n<div class=\"section__head\">\n<span class=\"section__eyebrow\">Свойства материала</span>\n<h2>Преимущества рифлёного стекла</h2>\n<p class=\"section__lead\">Фактурная поверхность сочетает декоративность, светопропускание и визуальную приватность.</p>\n</div>\n<div class=\"benefits\">\n<article class=\"benefit\"><div class=\"benefit__icon\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.7\" viewBox=\"0 0 40 40\"><circle cx=\"20\" cy=\"20\" r=\"8\"></circle><path d=\"M20 3v5m0 24v5M3 20h5m24 0h5M8 8l4 4m16 16 4 4M8 32l4-4m16-16 4-4\"></path></svg></div><h3>Пропускает свет</h3><p>Помещение остаётся светлым, даже когда стекло снижает прямую просматриваемость.</p></article>\n<article class=\"benefit\"><div class=\"benefit__icon\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.7\" viewBox=\"0 0 40 40\"><path d=\"M3 20s6-10 17-10 17 10 17 10-6 10-17 10S3 20 3 20Z\"></path><circle cx=\"20\" cy=\"20\" r=\"5\"></circle><path d=\"M6 35 34 5\"></path></svg></div><h3>Создаёт приватность</h3><p>Рельеф искажает контуры объектов за стеклом и подходит для зонирования.</p></article>\n<article class=\"benefit\"><div class=\"benefit__icon\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.7\" viewBox=\"0 0 40 40\"><path d=\"M5 10h13l8 10-8 10H5M26 20h11M31 14l6 6-6 6\"></path></svg></div><h3>Отражает свет</h3><p>Фактурная поверхность помогает распределять свет и визуально облегчает интерьер.</p></article>\n<article class=\"benefit\"><div class=\"benefit__icon\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.7\" viewBox=\"0 0 40 40\"><path d=\"M7 5v30m9-30v30m9-30v30m9-30v30M5 12h30M5 27h30\"></path></svg></div><h3>Декоративность</h3><p>Рисунок становится самостоятельным элементом мебели, дверей и интерьерных конструкций.</p></article>\n<article class=\"benefit\"><div class=\"benefit__icon\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.7\" viewBox=\"0 0 40 40\"><path d=\"m6 24 12-9 15 11-12 9Z M18 15v-5m9 1 3-6 3 6 5 2-5 2-3 6-3-6-5-2Z\"></path></svg></div><h3>Несложный уход</h3><p>Стекло очищается обычными средствами без абразивов; гладкую сторону удобно ориентировать наружу.</p></article>\n<article class=\"benefit\"><div class=\"benefit__icon\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.7\" viewBox=\"0 0 40 40\"><path d=\"m5 14 15-8 15 8-15 8Zm0 8 15 8 15-8M5 30l15 8 15-8\"></path></svg></div><h3>Дополнительная прочность</h3><p>Подходящие виды полотна можно закалить после всей механической обработки.</p></article>\n</div>\n</div>\n</section><section class=\"section\" id=\"processing\">\n<div class=\"container\">\n<div class=\"section__head\">\n<span class=\"section__eyebrow\">Дополнительные услуги</span>\n<h2>Варианты обработки рифлёного стекла</h2>\n<p class=\"section__lead\">Сначала выполняются раскрой, кромка, отверстия и вырезы. После этого деталь при необходимости отправляется на закалку или сборку в триплекс.</p>\n</div>\n<div class=\"processing-grid\">\n<article class=\"processing-card\"><a class=\"card-image-link\" href=\"https://priorglass.ru/uslugi-obrabotki-stekla/rezka-stekla/\"><img alt=\"Резка по размерам\" height=\"992\" loading=\"lazy\" src=\"../assets/equipment-cutting-hd.webp\" width=\"1586\"/></a><div class=\"processing-card__body\"><h3><a href=\"https://priorglass.ru/uslugi-obrabotki-stekla/rezka-stekla/\">Резка по размерам</a></h3><p>Прямолинейный или фигурный раскрой с учётом направления фактуры.</p></div></article>\n<article class=\"processing-card\"><a class=\"card-image-link\" href=\"https://priorglass.ru/uslugi-obrabotki-stekla/shlifovka-i-polirovka-stekla/\"><img alt=\"Шлифовка\" height=\"1024\" loading=\"lazy\" src=\"../assets/tempered/processing-grinding-hd.webp\" width=\"1536\"/></a><div class=\"processing-card__body\"><h3><a href=\"https://priorglass.ru/uslugi-obrabotki-stekla/shlifovka-i-polirovka-stekla/\">Шлифовка</a></h3><p>Снятие острых участков и выравнивание кромки для безопасной эксплуатации.</p></div></article>\n<article class=\"processing-card\"><a class=\"card-image-link\" href=\"https://priorglass.ru/uslugi-obrabotki-stekla/shlifovka-i-polirovka-stekla/\"><img alt=\"Полировка\" height=\"1024\" loading=\"lazy\" src=\"../assets/tempered/processing-polishing-hd.webp\" width=\"1536\"/></a><div class=\"processing-card__body\"><h3><a href=\"https://priorglass.ru/uslugi-obrabotki-stekla/shlifovka-i-polirovka-stekla/\">Полировка</a></h3><p>Прозрачная ровная кромка для открытых торцов и интерьерных изделий.</p></div></article>\n<article class=\"processing-card\"><a class=\"card-image-link\" href=\"https://priorglass.ru/uslugi-obrabotki-stekla/otverstiya-v-stekle/\"><img alt=\"Отверстия и вырезы\" height=\"1024\" loading=\"lazy\" src=\"../assets/tempered/processing-drilling-hd.webp\" width=\"1536\"/></a><div class=\"processing-card__body\"><h3><a href=\"https://priorglass.ru/uslugi-obrabotki-stekla/otverstiya-v-stekle/\">Отверстия и вырезы</a></h3><p>Сверление и фрезерование под ручки, петли, крепления и другую фурнитуру.</p></div></article>\n<article class=\"processing-card\"><a class=\"card-image-link\" href=\"https://priorglass.ru/zakalka-stekla/\"><img alt=\"Закалка\" height=\"992\" loading=\"lazy\" src=\"../assets/equipment-keraglass-hd.webp\" width=\"1586\"/></a><div class=\"processing-card__body\"><h3><a href=\"https://priorglass.ru/zakalka-stekla/\">Закалка</a></h3><p>Термическое упрочнение подготовленного полотна после подтверждения возможности технологом.</p></div></article>\n<article class=\"processing-card\"><a class=\"card-image-link\" href=\"../tripleks-steklo/index.html\"><img alt=\"Триплекс\" height=\"1024\" loading=\"lazy\" src=\"../assets/product-triplex-generated.webp\" width=\"1536\"/></a><div class=\"processing-card__body\"><h3><a href=\"../tripleks-steklo/index.html\">Триплекс</a></h3><p>Соединение нескольких листов в многослойное изделие для дополнительных требований к безопасности.</p></div></article>\n</div>\n</div>\n</section><section class=\"section section--soft\">\n<div class=\"container\">\n<div class=\"section__head\">\n<span class=\"section__eyebrow\">Применение</span>\n<h2>Сферы применения рифлёного стекла</h2>\n<p class=\"section__lead\">Материал используют там, где нужно сохранить свет, добавить приватность и подчеркнуть фактуру интерьера.</p>\n</div>\n<div class=\"application-list\">\n<div class=\"application\"><strong>Перегородки и двери</strong><span>Зонирование жилых, офисных и общественных пространств.</span></div>\n<div class=\"application\"><strong>Мебельные фасады</strong><span>Шкафы, витрины, тумбы, стеллажи и декоративные вставки.</span></div>\n<div class=\"application\"><strong>Панно и экраны</strong><span>Ниши, фартуки, декоративные панели и интерьерные акценты.</span></div>\n<div class=\"application\"><strong>Столы и полки</strong><span>Детали мебели и светопрозрачные поверхности по размерам.</span></div>\n<div class=\"application\"><strong>Инсталляции</strong><span>Предметы искусства, световые объекты и индивидуальные проекты.</span></div>\n</div>\n</div>\n</section>\n<section class=\"why_post examples-work_post main-page new-slider\">\n<div class=\"wrapper_index\">\n<div class=\"examples-work\">\n<h2>Примеры работ</h2>\n<div class=\"examples-work-iner\">\n<div class=\"swiper examples-work-slider\">\n<div class=\"swiper-wrapper\">\n<div class=\"swiper-slide\">\n<div class=\"examples-work-item\">\n<a href=\"../nashi-obekty/cheremushkinskij-rynok/index.html\">\n<img alt=\"Черемушкинский рынок\" height=\"506\" src=\"../assets/portfolio/7daeb0d3cbe2340b.webp\" width=\"900\"/>\n</a>\n<div class=\"location-desc\">\n<a href=\"../nashi-obekty/cheremushkinskij-rynok/index.html\">Черемушкинский рынок</a>\n</div>\n<div class=\"location-city\">г. Москва</div>\n</div>\n</div>\n<div class=\"swiper-slide\">\n<div class=\"examples-work-item\">\n<a href=\"../nashi-obekty/zhk-beregovoj-glavstroj/index.html\">\n<img alt=\"ЖК Береговой\" height=\"532\" src=\"../assets/portfolio/5c62e9a1edff8748.webp\" width=\"800\"/>\n</a>\n<div class=\"location-desc\">\n<a href=\"../nashi-obekty/zhk-beregovoj-glavstroj/index.html\">ЖК Береговой</a>\n</div>\n<div class=\"location-city\">г. Москва, Береговой проезд / Новофилёвский проезд</div>\n</div>\n</div>\n<div class=\"swiper-slide\">\n<div class=\"examples-work-item\">\n<a href=\"../nashi-obekty/zhk-red-7/index.html\">\n<img alt=\"ЖК РЭД 7\" height=\"1201\" src=\"../assets/portfolio/0638d110103683ff.webp\" width=\"1800\"/>\n</a>\n<div class=\"location-desc\">\n<a href=\"../nashi-obekty/zhk-red-7/index.html\">ЖК РЭД 7</a>\n</div>\n<div class=\"location-city\">г. Москва</div>\n</div>\n</div>\n<div class=\"swiper-slide\">\n<div class=\"examples-work-item\">\n<a href=\"../nashi-obekty/futuro-park/index.html\">\n<img alt=\"Футуро Парк\" height=\"853\" src=\"../assets/portfolio/bd215b5c4da957e3.webp\" width=\"1280\"/>\n</a>\n<div class=\"location-desc\">\n<a href=\"../nashi-obekty/futuro-park/index.html\">Футуро Парк</a>\n</div>\n<div class=\"location-city\">Московская область, городской округ Истра, деревня Покровское, Заречная улица</div>\n</div>\n</div>\n<div class=\"swiper-slide\">\n<div class=\"examples-work-item\">\n<a href=\"../nashi-obekty/zhk-na-prishvina/index.html\">\n<img alt=\"ЖК На Пришвина\" height=\"380\" src=\"../assets/zhk-na-prishvina-4-63ac3d914108.jpg\" width=\"760\"/>\n</a>\n<div class=\"location-desc\">\n<a href=\"../nashi-obekty/zhk-na-prishvina/index.html\">ЖК На Пришвина</a>\n</div>\n<div class=\"location-city\">г. Москва, ул. Пришвина, вл. 4А</div>\n</div>\n</div>\n<div class=\"swiper-slide\">\n<div class=\"examples-work-item\">\n<a href=\"../nashi-obekty/zhk-gorod-dejli/index.html\">\n<img alt=\"ЖК Город Дейли\" height=\"394\" src=\"../assets/portfolio/1e3f9fce3ec4459a.webp\" width=\"760\"/>\n</a>\n<div class=\"location-desc\">\n<a href=\"../nashi-obekty/zhk-gorod-dejli/index.html\">ЖК Город Дейли</a>\n</div>\n<div class=\"location-city\">г. Москва, Дмитровское шоссе, д. 107</div>\n</div>\n</div>\n<div class=\"swiper-slide\">\n<div class=\"examples-work-item\">\n<a href=\"../nashi-obekty/zhk-bulvar-matrosa-zheleznyaka/index.html\">\n<img alt=\"ЖК Бульвар Матроса Железняка\" height=\"946\" src=\"../assets/portfolio/c7b6ea3599522dee.webp\" width=\"760\"/>\n</a>\n<div class=\"location-desc\">\n<a href=\"../nashi-obekty/zhk-bulvar-matrosa-zheleznyaka/index.html\">ЖК Бульвар Матроса Железняка</a>\n</div>\n<div class=\"location-city\">Бульвар Матроса Железняка 11</div>\n</div>\n</div>\n<div class=\"swiper-slide\">\n<div class=\"examples-work-item\">\n<a href=\"../nashi-obekty/zhk-mir-mitino/index.html\">\n<img alt=\"ЖК Мир Митино\" height=\"525\" src=\"../assets/portfolio/b36f42aa81a33ebb.webp\" width=\"760\"/>\n</a>\n<div class=\"location-desc\">\n<a href=\"../nashi-obekty/zhk-mir-mitino/index.html\">ЖК Мир Митино</a>\n</div>\n<div class=\"location-city\">г. Москва, ул. Муравская</div>\n</div>\n</div>\n<div class=\"swiper-slide\">\n<div class=\"examples-work-item\">\n<a href=\"../nashi-obekty/zhk-balaklavskij/index.html\">\n<img alt=\"ЖК Балаклавский\" height=\"563\" src=\"../assets/portfolio/536e9016ad085791.webp\" width=\"760\"/>\n</a>\n<div class=\"location-desc\">\n<a href=\"../nashi-obekty/zhk-balaklavskij/index.html\">ЖК Балаклавский</a>\n</div>\n<div class=\"location-city\">Балаклавский пр-т д. 2</div>\n</div>\n</div>\n<div class=\"swiper-slide\">\n<div class=\"examples-work-item\">\n<a href=\"../nashi-obekty/zhk-schaste/index.html\">\n<img alt=\"ЖК Счастье\" height=\"433\" src=\"../assets/portfolio/5f2a1abc10dadc57.webp\" width=\"760\"/>\n</a>\n<div class=\"location-desc\">\n<a href=\"../nashi-obekty/zhk-schaste/index.html\">ЖК Счастье</a>\n</div>\n<div class=\"location-city\">ул. Зеленодольская д. 41, к. 2</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"swiper-button-prev\"></div>\n<div class=\"swiper-button-next\"></div>\n</div>\n<div class=\"swiper-pagination\"></div>\n</div>\n<div class=\"portfolio-link-wrap\">\n<a class=\"portfolio-link\" href=\"../nashi-obekty/index.html\">Все объекты</a>\n</div>\n</div>\n</section>\n<script>\njQuery(function () {\n    document.querySelectorAll('.examples-work-slider').forEach(function (element) {\n        if (element.swiper) return;\n        var section = element.closest('.examples-work_post');\n        new Swiper(element, {\n            loop: true,\n            pagination: { el: section.querySelector('.swiper-pagination'), clickable: true },\n            navigation: {\n                nextEl: section.querySelector('.swiper-button-next'),\n                prevEl: section.querySelector('.swiper-button-prev')\n            },\n            breakpoints: {\n                0: { slidesPerView: 1, spaceBetween: 10 },\n                769: { slidesPerView: 2, spaceBetween: 10 },\n                1243: { slidesPerView: 3, spaceBetween: 10 }\n            }\n        });\n    });\n});\n</script>\n<section class=\"why_post examples-work_post tg-slider-bg--soft\">\n<div class=\"wrapper_index\"><div class=\"reviews-wrap\">\n<div class=\"tg-slider-heading\"><h2>Отзывы о компании</h2><p class=\"tg-slider-note\">Клиенты рассказывают о перегородках и монтаже. Это общие отзывы о работе «Приоргласс».</p></div>\n<div class=\"bxslider-container\"><ul class=\"bxslider\">\n<li><div class=\"reviews-item\"><div class=\"reviews-item-inner\"><div class=\"reviews-text\">Заказывали стеклянные перегородки для нашего офиса. Приятно, что ребята не только аккуратно всё установили, но и действительно учли все наши пожелания: стекло ровное, профиль нигде не зазубренный, выглядит всё очень достойно. После установки заметили, что стало намного тише, даже в большом открытом пространстве, так что работать теперь гораздо комфортнее.</div><div class=\"reviews-author\"><div class=\"reviews-author-img\"><img alt=\"\" height=\"500\" src=\"../assets/ribbed/marina-sorokina.png\" width=\"500\"/></div><div class=\"reviews-author-name\">Марина Сорокина</div></div></div></div></li>\n<li><div class=\"reviews-item\"><div class=\"reviews-item-inner\"><div class=\"reviews-text\">Нужны были раздвижные перегородки для выделения зон в общем офисе. Сразу впечатлило то, что конструкцию сделали чётко по нашим размерам — ничего не пришлось доделывать или подгонять. Механизм открывается и закрывается плавно, никаких усилий не требуется, всё работает идеально. К тому же монтаж прошёл быстро и без каких-либо неприятных сюрпризов.</div><div class=\"reviews-author\"><div class=\"reviews-author-img\"><img alt=\"\" height=\"500\" src=\"../assets/ribbed/andrej-konnov.png\" width=\"500\"/></div><div class=\"reviews-author-name\">Андрей Коннов</div></div></div></div></li>\n<li><div class=\"reviews-item\"><div class=\"reviews-item-inner\"><div class=\"reviews-text\">Долго думали, как обустроить переговорные комнаты, чтобы они смотрелись современно и в то же время были функциональными. В результате остановились на стеклянных перегородках с повышенной звукоизоляцией. Очень порадовало, что проект подготовили с учётом наших пожеланий, а результат оправдал ожидания.</div><div class=\"reviews-author\"><div class=\"reviews-author-img\"><img alt=\"\" height=\"500\" src=\"../assets/ribbed/sofya-chujkina.png\" width=\"500\"/></div><div class=\"reviews-author-name\">Софья Чуйкина</div></div></div></div></li>\n</ul></div>\n</div></div>\n</section>\n<section class=\"why_post clients-work_post clients-main_page\">\n<div class=\"wrapper_index\">\n<h2>Нас выбирают</h2>\n<div class=\"clients-wrap\">\n<div class=\"clients-item\">\n<img alt=\"\" height=\"218\" src=\"../assets/a101-logo-b75f9f6ea552.svg\" width=\"735\"/>\n</div>\n<div class=\"clients-item\">\n<img alt=\"\" height=\"152\" src=\"../assets/afimoll-moscow-logo-6e1d1cd0f74b.jpg\" width=\"340\"/>\n</div>\n<div class=\"clients-item\">\n<img alt=\"\" height=\"55\" src=\"../assets/cheremushki-71bfa5cc884b.svg\" width=\"238\"/>\n</div>\n<div class=\"clients-item\">\n<img alt=\"\" height=\"253\" src=\"../assets/crocus-city-vegas-logo-_-a86d533d336f.jpg\" width=\"340\"/>\n</div>\n<div class=\"clients-item\">\n<img alt=\"\" height=\"771\" src=\"../assets/Etalon-1bdab3b17b73.svg\" width=\"1950\"/>\n</div>\n<div class=\"clients-item\">\n<img alt=\"\" height=\"142\" src=\"../assets/evro-tc-logo-fdac6b1c67b7.jpg\" width=\"340\"/>\n</div>\n<div class=\"clients-item\">\n<img alt=\"\" height=\"123\" src=\"../assets/glavstroj-22b6dbdc041b.svg\" width=\"994\"/>\n</div>\n<div class=\"clients-item\">\n<img alt=\"\" height=\"29\" src=\"../assets/gorod-47fe5c6ea59f.svg\" width=\"170\"/>\n</div>\n<div class=\"clients-item\">\n<img alt=\"\" height=\"364\" src=\"../assets/HotelPage_Logo-cf40b054feb8.svg\" width=\"576\"/>\n</div>\n<div class=\"clients-item\">\n<img alt=\"\" height=\"526\" src=\"../assets/krost-bf6d734f27c5.svg\" width=\"1504\"/>\n</div>\n<div class=\"clients-item\">\n<img alt=\"\" height=\"304\" src=\"../assets/Level_Logo-ec985c33d884.jpg\" width=\"340\"/>\n</div>\n<div class=\"clients-item\">\n<img alt=\"\" height=\"56\" src=\"../assets/logo_columbus-887b4b86ccc9.svg\" width=\"107\"/>\n</div>\n<div class=\"clients-item\">\n<img alt=\"\" height=\"1519\" src=\"../assets/marriott-7066492d22ae.svg\" width=\"2030\"/>\n</div>\n<div class=\"clients-item\">\n<img alt=\"\" height=\"423\" src=\"../assets/marriott-bonvoy-seeklogo-c7c8fff16d2d.svg\" width=\"678\"/>\n</div>\n<div class=\"clients-item\">\n<img alt=\"\" height=\"291\" src=\"../assets/mega-logo-d187c2302cb5.svg\" width=\"1000\"/>\n</div>\n<div class=\"clients-item\">\n<img alt=\"\" height=\"20\" src=\"../assets/metropolis-60117bbcebb5.svg\" width=\"210\"/>\n</div>\n<div class=\"clients-item\">\n<img alt=\"\" height=\"81\" src=\"../assets/moremoll-moskva-inner-b5f2c77f42dd.jpg\" width=\"340\"/>\n</div>\n<div class=\"clients-item\">\n<img alt=\"\" height=\"318\" src=\"../assets/nebo-58d427411569.svg\" width=\"856\"/>\n</div>\n<div class=\"clients-item\">\n<img alt=\"\" height=\"41\" src=\"../assets/osnova-de44deda3bc0.svg\" width=\"141\"/>\n</div>\n<div class=\"clients-item\">\n<img alt=\"\" height=\"200\" src=\"../assets/p-6-35f0348d4bfc.svg\" width=\"200\"/>\n</div>\n<div class=\"clients-item\">\n<img alt=\"\" height=\"64\" src=\"../assets/pik-545f7b7807ae.svg\" width=\"64\"/>\n</div>\n<div class=\"clients-item\">\n<span class=\"client-name\">The Ritz-Carlton</span>\n</div>\n<div class=\"clients-item\">\n<img alt=\"\" height=\"45\" src=\"../assets/riviera_logo_white-9c62cb004332.svg\" width=\"266\"/>\n</div>\n<div class=\"clients-item\">\n<img alt=\"\" height=\"65\" src=\"../assets/salaris-28ebc6634181.jpg\" width=\"340\"/>\n</div>\n<div class=\"clients-item\">\n<img alt=\"\" height=\"109\" src=\"../assets/samolet_full-4ae1f2803e54.svg\" width=\"706\"/>\n</div>\n<div class=\"clients-item\">\n<img alt=\"\" height=\"30\" src=\"../assets/swissotel-seeklogo-f4276261c674.svg\" width=\"139\"/>\n</div>\n</div>\n</div>\n</section>\n<section class=\"why_post examples-work_post tg-slider-bg--blue\">\n<div class=\"wrapper_index\"><div class=\"sert-work\">\n<div class=\"tg-slider-heading\"><h2>Сертификаты</h2><p class=\"tg-slider-note\">Срок действия указан под каждым документом. Документы для вашего заказа уточните у менеджера.</p></div>\n<div class=\"examples-work-iner\"><div class=\"bxslider-container\">\n<ul class=\"bxslider\">\n<li><div class=\"examples-work-item\" style=\"border-radius: 0\"><a aria-label=\"Открыть: Сертификат соответствия — закалённое стекло\" class=\"certificate-open\" href=\"../assets/tempered/sertifikat-zakalennoe-steklo-2026-3580ac7ce3a6.jpg\" rel=\"noopener\" target=\"_blank\"><img alt=\"Сертификат соответствия — закалённое стекло\" height=\"1776\" src=\"../assets/tempered/sertifikat-zakalennoe-steklo-2026-3580ac7ce3a6.jpg\" width=\"1272\"/></a></div><p class=\"certificate-caption\"><strong>Закалённое стекло</strong><br/>Срок действия до 14.07.2029</p><div class=\"certificate-links\"><a href=\"../assets/tempered/sertifikat-zakalennoe-steklo-2026-3580ac7ce3a6.jpg\" rel=\"noopener\" target=\"_blank\">Открыть скан</a><a download=\"sertifikat-zakalennoe-steklo-2026.jpg\" href=\"../assets/tempered/sertifikat-zakalennoe-steklo-2026-3580ac7ce3a6.jpg\">Скачать JPG</a></div></li>\n<li><div class=\"examples-work-item\" style=\"border-radius: 0\"><a aria-label=\"Открыть: Сертификат соответствия — стемалит\" class=\"certificate-open\" href=\"../assets/tempered/sertifikat-stemalit-2026-70cf7189be49.jpg\" rel=\"noopener\" target=\"_blank\"><img alt=\"Сертификат соответствия — стемалит\" height=\"1782\" src=\"../assets/tempered/sertifikat-stemalit-2026-70cf7189be49.jpg\" width=\"1280\"/></a></div><p class=\"certificate-caption\"><strong>Стемалит</strong><br/>Срок действия до 14.07.2029</p><div class=\"certificate-links\"><a href=\"../assets/tempered/sertifikat-stemalit-2026-70cf7189be49.jpg\" rel=\"noopener\" target=\"_blank\">Открыть скан</a><a download=\"sertifikat-stemalit-2026.jpg\" href=\"../assets/tempered/sertifikat-stemalit-2026-70cf7189be49.jpg\">Скачать JPG</a></div></li>\n<li><div class=\"examples-work-item\" style=\"border-radius: 0\"><a aria-label=\"Открыть: Сертификат соответствия — стеклопакеты\" class=\"certificate-open\" href=\"../assets/tempered/sertifikat-steklopakety-2026-292542b2b9d3.jpg\" rel=\"noopener\" target=\"_blank\"><img alt=\"Сертификат соответствия — стеклопакеты\" height=\"1753\" src=\"../assets/tempered/sertifikat-steklopakety-2026-292542b2b9d3.jpg\" width=\"1240\"/></a></div><p class=\"certificate-caption\"><strong>Стеклопакеты</strong><br/>Срок действия до 14.07.2029</p><div class=\"certificate-links\"><a href=\"../assets/tempered/sertifikat-steklopakety-2026-292542b2b9d3.jpg\" rel=\"noopener\" target=\"_blank\">Открыть скан</a><a download=\"sertifikat-steklopakety-2026.jpg\" href=\"../assets/tempered/sertifikat-steklopakety-2026-292542b2b9d3.jpg\">Скачать JPG</a></div></li>\n<li><div class=\"examples-work-item\" style=\"border-radius: 0\"><a aria-label=\"Открыть: Сертификат соответствия — триплекс\" class=\"certificate-open\" href=\"../assets/tempered/sertifikat-tripleks-2026-189c9289b8a5.jpg\" rel=\"noopener\" target=\"_blank\"><img alt=\"Сертификат соответствия — триплекс\" height=\"1754\" src=\"../assets/tempered/sertifikat-tripleks-2026-189c9289b8a5.jpg\" width=\"1242\"/></a></div><p class=\"certificate-caption\"><strong>Триплекс</strong><br/>Срок действия до 21.09.2031</p><div class=\"certificate-links\"><a href=\"../assets/tempered/sertifikat-tripleks-2026-189c9289b8a5.jpg\" rel=\"noopener\" target=\"_blank\">Открыть скан</a><a download=\"sertifikat-tripleks-2026.jpg\" href=\"../assets/tempered/sertifikat-tripleks-2026-189c9289b8a5.jpg\">Скачать JPG</a></div></li>\n<li><div class=\"examples-work-item\" style=\"border-radius: 0\"><a aria-label=\"Открыть: Декларация о соответствии — стеклопакеты\" class=\"certificate-open\" href=\"../assets/tempered/deklaraciya-steklopakety-2026-b1a4788a351e.jpg\" rel=\"noopener\" target=\"_blank\"><img alt=\"Декларация о соответствии — стеклопакеты\" height=\"2030\" src=\"../assets/tempered/deklaraciya-steklopakety-2026-b1a4788a351e.jpg\" width=\"1558\"/></a></div><p class=\"certificate-caption\"><strong>Декларация о соответствии — стеклопакеты</strong><br/>Срок действия до 13.07.2029</p><div class=\"certificate-links\"><a href=\"../assets/tempered/deklaraciya-steklopakety-2026-b1a4788a351e.jpg\" rel=\"noopener\" target=\"_blank\">Открыть скан</a><a download=\"deklaraciya-steklopakety-2026.jpg\" href=\"../assets/tempered/deklaraciya-steklopakety-2026-b1a4788a351e.jpg\">Скачать JPG</a></div></li>\n</ul>\n<div class=\"custom-controls\"><button class=\"custom-prev\" type=\"button\"><img alt=\"Предыдущий\" height=\"79\" src=\"../assets/arrow_l-55e277b73c39.png\" width=\"79\"/></button><button class=\"custom-next\" type=\"button\"><img alt=\"Следующий\" height=\"80\" src=\"../assets/arrow_r-fdea706660a9.png\" width=\"79\"/></button></div>\n</div></div>\n</div></div>\n</section><section class=\"section\">\n<div class=\"container\">\n<div class=\"section__head\">\n<span class=\"section__eyebrow\">Этапы заказа</span>\n<h2>Как мы работаем</h2>\n<p class=\"section__lead\">Понятная последовательность — от первичной заявки до выдачи или доставки готового изделия.</p>\n</div>\n<div class=\"work-steps\">\n<div class=\"work-step\"><div class=\"work-step__num\">1</div><strong>Вы оставляете заявку</strong><span>На сайте или по телефону.</span></div>\n<div class=\"work-step\"><div class=\"work-step__num\">2</div><strong>Уточняем параметры</strong><span>Рисунок, направление фактуры, размеры и обработку.</span></div>\n<div class=\"work-step\"><div class=\"work-step__num\">3</div><strong>Готовим предложение</strong><span>Стоимость и сроки производства.</span></div>\n<div class=\"work-step\"><div class=\"work-step__num\">4</div><strong>Запускаем заказ</strong><span>После согласования и оплаты.</span></div>\n<div class=\"work-step\"><div class=\"work-step__num\">5</div><strong>Изготавливаем стекло</strong><span>С контролем геометрии и качества.</span></div>\n<div class=\"work-step\"><div class=\"work-step__num\">6</div><strong>Выдаём или доставляем</strong><span>Упаковка рассчитывается отдельно; условия доставки уточняет менеджер.</span></div>\n</div>\n</div>\n</section><section class=\"section section--soft\" id=\"faq\">\n<div class=\"container\">\n<div class=\"section__head\">\n<span class=\"section__eyebrow\">Полезная информация</span>\n<h2>Вопросы и ответы</h2>\n<p class=\"section__lead\">Ответы на вопросы, которые чаще всего возникают перед заказом рифлёного стекла.</p>\n</div>\n<div class=\"faq\"><div class=\"faq-item open\">\n<button aria-expanded=\"true\" class=\"faq-question\" type=\"button\"><span>Можно ли резать или сверлить рифлёное стекло?</span><span class=\"faq-icon\"></span></button>\n<div class=\"faq-answer\"><div class=\"faq-answer__inner\">Да. Раскрой, отверстия, вырезы и обработка кромки выполняются до закалки. Технолог проверяет рисунок, толщину и допустимость выбранной операции.</div></div>\n</div><div class=\"faq-item\">\n<button aria-expanded=\"false\" class=\"faq-question\" type=\"button\"><span>Можно ли закалить рифлёное стекло?</span><span class=\"faq-icon\"></span></button>\n<div class=\"faq-answer\" hidden=\"\"><div class=\"faq-answer__inner\">Возможность зависит от конкретного вида полотна и рекомендаций производителя. Решение принимается после выбора рисунка и проверки технического задания.</div></div>\n</div><div class=\"faq-item\">\n<button aria-expanded=\"false\" class=\"faq-question\" type=\"button\"><span>Какие минимальные и максимальные размеры доступны?</span><span class=\"faq-icon\"></span></button>\n<div class=\"faq-answer\" hidden=\"\"><div class=\"faq-answer__inner\">Размеры зависят от формата листа выбранного рисунка, толщины и способа обработки. Точные ограничения менеджер сообщает после проверки каталога и чертежа.</div></div>\n</div><div class=\"faq-item\">\n<button aria-expanded=\"false\" class=\"faq-question\" type=\"button\"><span>Что входит в цену за м² рифлёного стекла?</span><span class=\"faq-icon\"></span></button>\n<div class=\"faq-answer\" hidden=\"\"><div class=\"faq-answer__inner\">Состав стоимости и обязательную обработку кромки уточнит менеджер при расчёте заказа. Упаковка не входит в указанную стоимость и рассчитывается отдельно. Отверстия, сложная форма, закалка, триплекс, доставка и монтаж учитываются при согласовании заказа.</div></div>\n</div><div class=\"faq-item\">\n<button aria-expanded=\"false\" class=\"faq-question\" type=\"button\"><span>Сколько занимает изготовление?</span><span class=\"faq-icon\"></span></button>\n<div class=\"faq-answer\" hidden=\"\"><div class=\"faq-answer__inner\">Срок изготовления уточняйте у менеджера. Он зависит от наличия рисунка, количества деталей и набора операций.</div></div>\n</div><div class=\"faq-item\">\n<button aria-expanded=\"false\" class=\"faq-question\" type=\"button\"><span>Можно ли заказать срочное изготовление?</span><span class=\"faq-icon\"></span></button>\n<div class=\"faq-answer\" hidden=\"\"><div class=\"faq-answer__inner\">Да, при наличии нужного полотна и свободного производственного окна. Возможность срочного запуска подтверждается после получения размеров и чертежа.</div></div>\n</div><div class=\"faq-item\">\n<button aria-expanded=\"false\" class=\"faq-question\" type=\"button\"><span>Как выбрать направление фактуры?</span><span class=\"faq-icon\"></span></button>\n<div class=\"faq-answer\" hidden=\"\"><div class=\"faq-answer__inner\">Направление согласуют по чертежу или фотографии. Для дверей, фасадов и нескольких соседних деталей важно заранее указать, как должен идти рисунок.</div></div>\n</div><div class=\"faq-item\">\n<button aria-expanded=\"false\" class=\"faq-question\" type=\"button\"><span>Можно ли сделать стекло матовым или цветным?</span><span class=\"faq-icon\"></span></button>\n<div class=\"faq-answer\" hidden=\"\"><div class=\"faq-answer__inner\">Да, рифлёное стекло бывает прозрачным, матовым и цветным. Конкретный оттенок и поверхность подбираются по доступным образцам и каталогам.</div></div>\n</div><div class=\"faq-item\">\n<button aria-expanded=\"false\" class=\"faq-question\" type=\"button\"><span>Как ухаживать за рифлёным стеклом?</span><span class=\"faq-icon\"></span></button>\n<div class=\"faq-answer\" hidden=\"\"><div class=\"faq-answer__inner\">Используйте мягкую салфетку и неабразивное средство. Для изделий, которые часто очищают, гладкую сторону обычно ориентируют туда, где требуется более простой уход.</div></div>\n</div><div class=\"faq-item\"><button aria-expanded=\"false\" class=\"faq-question\" type=\"button\"><span>Можно ли заказать стекло без обработки кромки?</span><span class=\"faq-icon\"></span></button><div class=\"faq-answer\" hidden=\"\"><div class=\"faq-answer__inner\">Обработка кромки обязательна для любого заказа. Выберите шлифовку, полировку или притупку; подходящий вариант уточнит менеджер.</div></div></div></div>\n</div>\n</section></main>",
+  "assets": {
+    "https://priorglass.ru/wp-content/themes/priorglass/ribbed-glass/assets/ribbed-hero-20261125.jpg": {
+      "path": "assets/ribbed/ribbed-hero.jpg",
+      "width": 1200,
+      "height": 800,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/ribbed-glass/assets/ribbed-hero-20261125.jpg",
+      "mode": "Original image, unmodified native-resolution bytes"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/ribbed-glass/assets/ribbed-clear-20261125.jpg": {
+      "path": "assets/ribbed/ribbed-clear.jpg",
+      "width": 1200,
+      "height": 800,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/ribbed-glass/assets/ribbed-clear-20261125.jpg",
+      "mode": "Original image, unmodified native-resolution bytes"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/ribbed-glass/assets/ribbed-matte-20261125.jpg": {
+      "path": "assets/ribbed/ribbed-matte.jpg",
+      "width": 1200,
+      "height": 800,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/ribbed-glass/assets/ribbed-matte-20261125.jpg",
+      "mode": "Original image, unmodified native-resolution bytes"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/ribbed-glass/assets/ribbed-bronze-20261125.jpg": {
+      "path": "assets/ribbed/ribbed-bronze.jpg",
+      "width": 1200,
+      "height": 800,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/ribbed-glass/assets/ribbed-bronze-20261125.jpg",
+      "mode": "Original image, unmodified native-resolution bytes"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/ribbed-glass/assets/ribbed-partition-20261125.jpg": {
+      "path": "assets/ribbed/ribbed-partition.jpg",
+      "width": 1200,
+      "height": 800,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/ribbed-glass/assets/ribbed-partition-20261125.jpg",
+      "mode": "Original image, unmodified native-resolution bytes"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/ribbed-glass/assets/ribbed-door-20261125.jpg": {
+      "path": "assets/ribbed/ribbed-door.jpg",
+      "width": 1200,
+      "height": 800,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/ribbed-glass/assets/ribbed-door-20261125.jpg",
+      "mode": "Original image, unmodified native-resolution bytes"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/tempered-glass/assets/equipment-keraglass.png": {
+      "path": "assets/equipment-keraglass-hd.webp",
+      "width": 1586,
+      "height": 992,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/tempered-glass/assets/equipment-keraglass.png",
+      "mode": "Shared HD equipment/processing image"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/tempered-glass/assets/equipment-bavelloni.jpg": {
+      "path": "assets/equipment-cutting-hd.webp",
+      "width": 1586,
+      "height": 992,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/tempered-glass/assets/equipment-bavelloni.jpg",
+      "mode": "Shared HD equipment/processing image"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/tempered-glass/assets/equipment-intermac.jpg": {
+      "path": "assets/equipment-intermac-hd.webp",
+      "width": 1586,
+      "height": 992,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/tempered-glass/assets/equipment-intermac.jpg",
+      "mode": "Shared HD equipment image"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/tempered-glass/assets/processing-grinding.jpg": {
+      "path": "assets/tempered/processing-grinding-hd.webp",
+      "width": 1536,
+      "height": 1024,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/tempered-glass/assets/processing-grinding.jpg",
+      "mode": "Shared HD equipment/processing image"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/tempered-glass/assets/processing-polishing.jpg": {
+      "path": "assets/tempered/processing-polishing-hd.webp",
+      "width": 1536,
+      "height": 1024,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/tempered-glass/assets/processing-polishing.jpg",
+      "mode": "Shared HD equipment/processing image"
+    },
+    "https://priorglass.ru/wp-content/uploads/2015/05/otverstie_v_stekle_2.jpg": {
+      "path": "assets/tempered/processing-drilling-hd.webp",
+      "width": 1536,
+      "height": 1024,
+      "source": "https://priorglass.ru/wp-content/uploads/2015/05/otverstie_v_stekle_2.jpg",
+      "mode": "Shared HD equipment/processing image"
+    },
+    "https://priorglass.ru/wp-content/uploads/2015/05/tripleks_1.jpg": {
+      "path": "assets/product-triplex-generated.webp",
+      "width": 1536,
+      "height": 1024,
+      "source": "https://priorglass.ru/wp-content/uploads/2015/05/tripleks_1.jpg",
+      "mode": "Shared HD equipment/processing image"
+    },
+    "https://priorglass.ru/wp-content/uploads/2026/02/scale_2400.jpg": {
+      "path": "assets/portfolio/7daeb0d3cbe2340b.webp",
+      "width": 900,
+      "height": 506,
+      "source": "https://priorglass.ru/wp-content/uploads/2026/02/scale_2400.jpg",
+      "mode": "Existing source image"
+    },
+    "https://priorglass.ru/wp-content/uploads/2026/02/ZHK-Beregovoi-Glavstroi-.-Proizvodstvo-i-postavka-steklopaketov-1000-m.kv.jpg": {
+      "path": "assets/portfolio/5c62e9a1edff8748.webp",
+      "width": 800,
+      "height": 532,
+      "source": "https://priorglass.ru/wp-content/uploads/2026/02/ZHK-Beregovoi-Glavstroi-.-Proizvodstvo-i-postavka-steklopaketov-1000-m.kv.jpg",
+      "mode": "Existing source image"
+    },
+    "https://priorglass.ru/wp-content/uploads/2025/11/7463517_original.jpg": {
+      "path": "assets/portfolio/0638d110103683ff.webp",
+      "width": 1800,
+      "height": 1201,
+      "source": "https://priorglass.ru/wp-content/uploads/2025/11/7463517_original.jpg",
+      "mode": "Existing source image"
+    },
+    "https://priorglass.ru/wp-content/uploads/2025/09/futuro-park-7.jpg": {
+      "path": "assets/portfolio/bd215b5c4da957e3.webp",
+      "width": 1280,
+      "height": 853,
+      "source": "https://priorglass.ru/wp-content/uploads/2025/09/futuro-park-7.jpg",
+      "mode": "Existing source image"
+    },
+    "https://priorglass.ru/wp-content/uploads/2025/09/zhk-na-prishvina-4.jpg": {
+      "path": "assets/zhk-na-prishvina-4-63ac3d914108.jpg",
+      "width": 760,
+      "height": 380,
+      "source": "https://priorglass.ru/wp-content/uploads/2025/09/zhk-na-prishvina-4.jpg",
+      "mode": "Existing source image"
+    },
+    "https://priorglass.ru/wp-content/uploads/2025/09/zhk-gorod-dejli-4.jpg": {
+      "path": "assets/portfolio/1e3f9fce3ec4459a.webp",
+      "width": 760,
+      "height": 394,
+      "source": "https://priorglass.ru/wp-content/uploads/2025/09/zhk-gorod-dejli-4.jpg",
+      "mode": "Existing source image"
+    },
+    "https://priorglass.ru/wp-content/uploads/2025/09/zhk-bulvar-matrosa-zheleznyaka-1.jpg": {
+      "path": "assets/portfolio/c7b6ea3599522dee.webp",
+      "width": 760,
+      "height": 946,
+      "source": "https://priorglass.ru/wp-content/uploads/2025/09/zhk-bulvar-matrosa-zheleznyaka-1.jpg",
+      "mode": "Existing source image"
+    },
+    "https://priorglass.ru/wp-content/uploads/2025/09/zhk-mir-mitino-1.jpg": {
+      "path": "assets/portfolio/b36f42aa81a33ebb.webp",
+      "width": 760,
+      "height": 525,
+      "source": "https://priorglass.ru/wp-content/uploads/2025/09/zhk-mir-mitino-1.jpg",
+      "mode": "Existing source image"
+    },
+    "https://priorglass.ru/wp-content/uploads/2025/09/zhk-balaklavskij-5.jpg": {
+      "path": "assets/portfolio/536e9016ad085791.webp",
+      "width": 760,
+      "height": 563,
+      "source": "https://priorglass.ru/wp-content/uploads/2025/09/zhk-balaklavskij-5.jpg",
+      "mode": "Existing source image"
+    },
+    "https://priorglass.ru/wp-content/uploads/2025/09/zhk-schastej-2.jpg": {
+      "path": "assets/portfolio/5f2a1abc10dadc57.webp",
+      "width": 760,
+      "height": 433,
+      "source": "https://priorglass.ru/wp-content/uploads/2025/09/zhk-schastej-2.jpg",
+      "mode": "Existing source image"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/img/main/marina-sorokina.png": {
+      "path": "assets/ribbed/marina-sorokina.png",
+      "width": 500,
+      "height": 500,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/img/main/marina-sorokina.png",
+      "mode": "Existing source image"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/img/main/andrej-konnov.png": {
+      "path": "assets/ribbed/andrej-konnov.png",
+      "width": 500,
+      "height": 500,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/img/main/andrej-konnov.png",
+      "mode": "Existing source image"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/img/main/sofya-chujkina.png": {
+      "path": "assets/ribbed/sofya-chujkina.png",
+      "width": 500,
+      "height": 500,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/img/main/sofya-chujkina.png",
+      "mode": "Existing source image"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/a101-logo.svg": {
+      "path": "assets/a101-logo-b75f9f6ea552.svg",
+      "width": 735,
+      "height": 218,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/a101-logo.svg",
+      "mode": "Existing original SVG"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/afimoll-moscow-logo.jpg": {
+      "path": "assets/afimoll-moscow-logo-6e1d1cd0f74b.jpg",
+      "width": 340,
+      "height": 152,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/afimoll-moscow-logo.jpg",
+      "mode": "Existing source image"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/cheremushki.svg": {
+      "path": "assets/cheremushki-71bfa5cc884b.svg",
+      "width": 238,
+      "height": 55,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/cheremushki.svg",
+      "mode": "Existing original SVG"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/crocus-city-vegas-logo-_.jpg": {
+      "path": "assets/crocus-city-vegas-logo-_-a86d533d336f.jpg",
+      "width": 340,
+      "height": 253,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/crocus-city-vegas-logo-_.jpg",
+      "mode": "Existing source image"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/Etalon.svg": {
+      "path": "assets/Etalon-1bdab3b17b73.svg",
+      "width": 1950,
+      "height": 771,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/Etalon.svg",
+      "mode": "Existing original SVG"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/evro-tc-logo.jpg": {
+      "path": "assets/evro-tc-logo-fdac6b1c67b7.jpg",
+      "width": 340,
+      "height": 142,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/evro-tc-logo.jpg",
+      "mode": "Existing source image"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/glavstroj.svg": {
+      "path": "assets/glavstroj-22b6dbdc041b.svg",
+      "width": 994,
+      "height": 123,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/glavstroj.svg",
+      "mode": "Existing original SVG"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/gorod.svg": {
+      "path": "assets/gorod-47fe5c6ea59f.svg",
+      "width": 170,
+      "height": 29,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/gorod.svg",
+      "mode": "Existing original SVG"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/HotelPage_Logo.svg": {
+      "path": "assets/HotelPage_Logo-cf40b054feb8.svg",
+      "width": 576,
+      "height": 364,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/HotelPage_Logo.svg",
+      "mode": "Existing original SVG"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/krost.svg": {
+      "path": "assets/krost-bf6d734f27c5.svg",
+      "width": 1504,
+      "height": 526,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/krost.svg",
+      "mode": "Existing original SVG"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/Level_Logo.jpg": {
+      "path": "assets/Level_Logo-ec985c33d884.jpg",
+      "width": 340,
+      "height": 304,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/Level_Logo.jpg",
+      "mode": "Existing source image"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/logo_columbus.svg": {
+      "path": "assets/logo_columbus-887b4b86ccc9.svg",
+      "width": 107,
+      "height": 56,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/logo_columbus.svg",
+      "mode": "Existing original SVG"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/marriott.svg": {
+      "path": "assets/marriott-7066492d22ae.svg",
+      "width": 2030,
+      "height": 1519,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/marriott.svg",
+      "mode": "Existing original SVG"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/marriott-bonvoy-seeklogo.svg": {
+      "path": "assets/marriott-bonvoy-seeklogo-c7c8fff16d2d.svg",
+      "width": 678,
+      "height": 423,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/marriott-bonvoy-seeklogo.svg",
+      "mode": "Existing original SVG"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/mega-logo.svg": {
+      "path": "assets/mega-logo-d187c2302cb5.svg",
+      "width": 1000,
+      "height": 291,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/mega-logo.svg",
+      "mode": "Existing original SVG"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/metropolis.svg": {
+      "path": "assets/metropolis-60117bbcebb5.svg",
+      "width": 210,
+      "height": 20,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/metropolis.svg",
+      "mode": "Existing original SVG"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/moremoll-moskva-inner.jpg": {
+      "path": "assets/moremoll-moskva-inner-b5f2c77f42dd.jpg",
+      "width": 340,
+      "height": 81,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/moremoll-moskva-inner.jpg",
+      "mode": "Existing source image"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/nebo.svg": {
+      "path": "assets/nebo-58d427411569.svg",
+      "width": 856,
+      "height": 318,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/nebo.svg",
+      "mode": "Existing original SVG"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/osnova.svg": {
+      "path": "assets/osnova-de44deda3bc0.svg",
+      "width": 141,
+      "height": 41,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/osnova.svg",
+      "mode": "Existing original SVG"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/p-6.svg": {
+      "path": "assets/p-6-35f0348d4bfc.svg",
+      "width": 200,
+      "height": 200,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/p-6.svg",
+      "mode": "Existing original SVG"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/pik.svg": {
+      "path": "assets/pik-545f7b7807ae.svg",
+      "width": 64,
+      "height": 64,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/pik.svg",
+      "mode": "Existing original SVG"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/riviera_logo_white.svg": {
+      "path": "assets/riviera_logo_white-9c62cb004332.svg",
+      "width": 266,
+      "height": 45,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/riviera_logo_white.svg",
+      "mode": "Existing original SVG"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/salaris.jpg": {
+      "path": "assets/salaris-28ebc6634181.jpg",
+      "width": 340,
+      "height": 65,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/salaris.jpg",
+      "mode": "Existing source image"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/samolet_full.svg": {
+      "path": "assets/samolet_full-4ae1f2803e54.svg",
+      "width": 706,
+      "height": 109,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/samolet_full.svg",
+      "mode": "Existing original SVG"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/swissotel-seeklogo.svg": {
+      "path": "assets/swissotel-seeklogo-f4276261c674.svg",
+      "width": 139,
+      "height": 30,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/images/front-page/clients/swissotel-seeklogo.svg",
+      "mode": "Existing original SVG"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/img/sertifikat-zakalennoe-steklo-2026.jpg": {
+      "path": "assets/tempered/sertifikat-zakalennoe-steklo-2026-3580ac7ce3a6.jpg",
+      "width": 1272,
+      "height": 1776,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/img/sertifikat-zakalennoe-steklo-2026.jpg",
+      "mode": "Existing source image"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/img/sertifikat-stemalit-2026.jpg": {
+      "path": "assets/tempered/sertifikat-stemalit-2026-70cf7189be49.jpg",
+      "width": 1280,
+      "height": 1782,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/img/sertifikat-stemalit-2026.jpg",
+      "mode": "Existing source image"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/img/sertifikat-steklopakety-2026.jpg": {
+      "path": "assets/tempered/sertifikat-steklopakety-2026-292542b2b9d3.jpg",
+      "width": 1240,
+      "height": 1753,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/img/sertifikat-steklopakety-2026.jpg",
+      "mode": "Existing source image"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/img/sertifikat-tripleks-2026.jpg": {
+      "path": "assets/tempered/sertifikat-tripleks-2026-189c9289b8a5.jpg",
+      "width": 1242,
+      "height": 1754,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/img/sertifikat-tripleks-2026.jpg",
+      "mode": "Existing source image"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/img/deklaraciya-steklopakety-2026.jpg": {
+      "path": "assets/tempered/deklaraciya-steklopakety-2026-b1a4788a351e.jpg",
+      "width": 1558,
+      "height": 2030,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/img/deklaraciya-steklopakety-2026.jpg",
+      "mode": "Existing source image"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/img/main/arrow_l.png": {
+      "path": "assets/arrow_l-55e277b73c39.png",
+      "width": 79,
+      "height": 79,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/img/main/arrow_l.png",
+      "mode": "Existing source image"
+    },
+    "https://priorglass.ru/wp-content/themes/priorglass/img/main/arrow_r.png": {
+      "path": "assets/arrow_r-fdea706660a9.png",
+      "width": 79,
+      "height": 80,
+      "source": "https://priorglass.ru/wp-content/themes/priorglass/img/main/arrow_r.png",
+      "mode": "Existing source image"
+    }
+  }
+}
