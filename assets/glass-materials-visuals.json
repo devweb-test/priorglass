@@ -2,19 +2,37 @@
   "updatedOn": "2026-12-17",
   "hero": {
     "armirovannoe-steklo": {
-      "path": "assets/glass-catalog/wired-glass-hd.webp",
+      "path": "assets/glass-materials/armirovannoe-steklo-obrazcy.webp",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "alt": "Образцы армированного стекла с металлической сеткой",
+      "mode": "built-in image_gen edit with style reference",
+      "prompt": "Use case: style-transfer. Asset type: landscape 3:2 hero product photograph for an architectural glass manufacturer. Input image 1 is the material edit target; input image 2 is the exact lighting, palette, composition and backdrop reference. Rework image 1 to match the airy premium studio style of image 2: pale icy blue background and reflective pale-blue surface, bright soft diffused daylight, subtle teal/green glass edges, generous framing, gentle shadows and restrained reflections. Show complete upright material sheets in a clean three-sheet offset composition, never an extreme cropped macro. Keep the specific material technically recognizable. No grey concrete plinth, no dark grey background, no text, numbers, logos or watermark. Maximum native resolution, ideally at least 1536px wide, photorealistic glass and straight accurate geometry. Material invariants: wire-reinforced glass with a fine, regular square steel-wire mesh embedded INSIDE slightly textured glass. All three upright sheets must clearly have embedded wire mesh. Keep the mesh evenly spaced, thin and physically plausible; it is not an external fence, decal or double glazing. Remove the old display stand and place sheets directly on the pale-blue studio surface as in reference image 2.",
+      "styleReference": "assets/clear/clear-glass-hero-hd.webp",
+      "previousPath": "assets/glass-catalog/wired-glass-hd.webp",
+      "editTarget": "assets/glass-catalog/wired-glass-hd.webp"
     },
     "steklo/bezopasnoe-steklo": {
-      "path": "assets/triplex/stratobel-hd.webp",
+      "path": "assets/glass-materials/bezopasnoe-steklo-obrazcy.webp",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "alt": "Образцы многослойного безопасного стекла",
+      "mode": "built-in image_gen edit with style reference",
+      "prompt": "Use case: style-transfer. Asset type: landscape 3:2 hero product photograph for an architectural glass manufacturer. Input image 1 is the material edit target; input image 2 is the exact lighting, palette, composition and backdrop reference. Rework image 1 to match the airy premium studio style of image 2: pale icy blue background and reflective pale-blue surface, bright soft diffused daylight, subtle teal/green glass edges, generous framing, gentle shadows and restrained reflections. Show complete upright material sheets in a clean three-sheet offset composition, never an extreme cropped macro. Keep the specific material technically recognizable. No grey concrete plinth, no dark grey background, no text, numbers, logos or watermark. Maximum native resolution, ideally at least 1536px wide, photorealistic glass and straight accurate geometry. Material invariants: clear laminated safety glass, two bonded glass plies with an almost invisible transparent interlayer, thin fine seam visible along the polished green edges of the sheets. Show three complete upright laminated glass sheets, one slightly angled to reveal bonded plies. Clear transparency through the faces, no cracked glass and no air cavity or spacer bars. The reference composition is monolithic glass but these edited material samples must remain subtly laminated.",
+      "styleReference": "assets/clear/clear-glass-hero-hd.webp",
+      "previousPath": "assets/triplex/stratobel-hd.webp",
+      "editTarget": "assets/triplex/stratobel-hd.webp"
     },
     "bronirovannoe-steklo": {
-      "path": "assets/triplex/sentryglas-hd.webp",
+      "path": "assets/glass-materials/bronirovannoe-steklo-obrazcy.webp",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "alt": "Образцы многослойного бронированного стекла",
+      "mode": "built-in image_gen edit with style reference",
+      "prompt": "Use case: style-transfer. Asset type: landscape 3:2 hero product photograph for an architectural glass manufacturer. Input image 1 is the material edit target; input image 2 is the exact lighting, palette, composition and backdrop reference. Rework image 1 to match the airy premium studio style of image 2: pale icy blue background and reflective pale-blue surface, bright soft diffused daylight, subtle teal/green glass edges, generous framing, gentle shadows and restrained reflections. Show complete upright material sheets in a clean three-sheet offset composition, never an extreme cropped macro. Keep the specific material technically recognizable. No grey concrete plinth, no dark grey background, no text, numbers, logos or watermark. Maximum native resolution, ideally at least 1536px wide, photorealistic glass and straight accurate geometry. Material invariants: thick transparent multi-ply laminated protective glass with multiple bonded glass plies and thin clear interlayer seams visible at the polished green/teal edges. Show three complete upright thick glass sheets, one angled so the multi-ply edge is obvious; distinguish from ordinary thin glass. Keep clear unbroken faces and airy pale-blue style. No bullet holes, projectiles, weapons, cracks, certification marks, air cavities or double-glazing spacers.",
+      "styleReference": "assets/clear/clear-glass-hero-hd.webp",
+      "previousPath": "assets/triplex/sentryglas-hd.webp",
+      "editTarget": "assets/triplex/sentryglas-hd.webp"
     }
   },
   "content": {
@@ -128,5 +146,18 @@
       "prompt": "Use case: precise-object-edit. Asset type: high-resolution full-bleed photograph for a Russian architectural glass manufacturer's material page. Edit target: the supplied original image. Improve quality and reconstruct fine photographic detail while preserving the original material, subject, composition and technical concept. Highest native resolution, ideally at least 2048 pixels wide, landscape aspect ratio. Photorealistic, clear sharp glass detail, no compression artifacts, no added text, no branding, no watermark, no frame or collage. Preserve the glass double-door entrance close-up, two curved brushed metal handles, white/silver vertical frame, keyholes and one circular radial fracture zone held in the right pane. Restore fine cracking, sharp fittings and neutral daylight reflections. Keep exact door and handle geometry; no people, blood, weapons or certification labels.",
       "editTarget": "/home/v_chernyshov/priorglass/.design-work/glass-first-three/source-armored-4.jpg"
     }
+  },
+  "galleryExtras": {
+    "armirovannoe-steklo": [
+      {
+        "path": "assets/glass-materials/armirovannoe-steklo-primenenie.webp",
+        "width": 1448,
+        "height": 1086,
+        "alt": "Армированное стекло в остеклении производственного помещения",
+        "mode": "built-in image_gen generation with style reference",
+        "prompt": "Use case: photorealistic-natural. Asset type: high-quality landscape photograph for the gallery of wire-reinforced glass applications. Reference image is a palette and photographic lighting reference only. Create a realistic close architectural view of a large industrial interior window divided into three slim pale-grey steel frames, glazed with slightly textured translucent wire-reinforced glass with a very fine regular square steel mesh embedded inside every pane. Daylit clean modern workshop behind softly blurred glass, pale blue and cool white tones, faint machinery silhouettes, calm architectural atmosphere. Show the embedded mesh clearly in the foreground panes and realistic refraction, straight lines, premium architectural photography. The embedded wire spacing must be consistent and delicate, not an external fence. No people, text, brands, logos, diagrams, pictograms or watermarks. Maximum native resolution, at least 1536px wide if possible, landscape 4:3.",
+        "styleReference": "assets/clear/clear-glass-hero-hd.webp"
+      }
+    ]
   }
 }
