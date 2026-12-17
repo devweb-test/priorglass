@@ -56,12 +56,12 @@ start = fragment(hero(
     origin_hero.select_one('.hero__lead').get_text(' ', strip=True),
     ''.join(str(p) for p in origin_hero.select('.hero__copy>p')[1:]),
     {'path': photo['src'].removeprefix('../'), 'width': int(photo['width']), 'height': int(photo['height'])},
-    'tempered', 'types'))
-start.select_one('.hero-aside p').string = origin_hero.select_one('.hero__copy>p:nth-of-type(2)').get_text(' ', strip=True)
+    'tempered', 'prices'))
+start.select_one('.hero-aside p').string = 'Изготовим рифлёное стекло по вашим размерам и чертежам. Подберём рисунок, цвет и обработку кромки.'
 start.select_one('.hero-options').clear()
 for key, title, small in [('size', 'Изготовление по размерам', 'резка и обработка кромки'), ('design', 'Фактура задаёт рисунок и приватность', 'все отверстия и обработка выполняются до закалки')]:
     start.select_one('.hero-options').append(fragment('<button type="button" data-tempered-calculator>' + icon(key) + '<span>' + title + '<small>' + small + '</small></span></button>'))
-start.select_one('.hero-aside>a').string = 'Посмотреть виды'
+start.select_one('.hero-aside>a').string = 'Посмотреть цены'
 start.select_one('.hero-aside .aside-icon').clear()
 start.select_one('.hero-aside .aside-icon').append(fragment(icon('shield')))
 start.select_one('.partition-breadcrumbs').a.insert_after(fragment('<a href="https://priorglass.ru/steklo/" class="tempered-breadcrumb-parent">Изготовление и продажа стекла</a>'))
@@ -69,6 +69,8 @@ facts = deepcopy(origin_hero.select_one('.hero__facts'))
 facts['class'] = ['container', 'tempered-facts']
 badge = deepcopy(origin_hero.select_one('.hero__badge'))
 badge['class'] = ['tempered-production-badge']
+badge.strong.string = 'Собственное производство'
+badge.span.string = 'изготовление по чертежам и размерам'
 start.select_one('.hero-aside').append(badge)
 
 types = styled(sections[1])
