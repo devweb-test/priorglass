@@ -13,9 +13,18 @@
       "deadline": "Сроки от 3 дней",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/TSelnosteklyannye-peregorodki-360x230.jpg",
       "photo": {
-        "path": "assets/partitions/type-01-clean.webp",
-        "width": 1402,
-        "height": 1122
+        "path": "assets/partitions/previews/celnosteklyannye-peregorodki.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 69050,
+        "fullSizePath": "assets/gallery-interiors/wholeglass-gallery-1-v2.webp",
+        "optimizedPreview": {
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 87,
+          "width": 800,
+          "encoderMethod": 6
+        }
       }
     },
     {
@@ -28,9 +37,18 @@
       "deadline": "Сроки от 2 дней",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/razdvizhnye-ofisnye-peregorodki_1-360x230.png",
       "photo": {
-        "path": "assets/office-partitions/sliding-hd.webp",
-        "width": 1536,
-        "height": 1024
+        "path": "assets/partitions/previews/razdvizhnye-peregorodki-dlya-ofisa.webp",
+        "width": 800,
+        "height": 600,
+        "bytes": 67812,
+        "fullSizePath": "assets/office-gallery-interiors/sliding-1-v2.webp",
+        "optimizedPreview": {
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 82,
+          "width": 800,
+          "encoderMethod": 6
+        }
       }
     },
     {
@@ -43,9 +61,18 @@
       "deadline": "Сроки от 1 дня",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/Peregorodki-dlya-ofisov-360x230.jpg",
       "photo": {
-        "path": "assets/office-partitions/soundproof-hd.webp",
-        "width": 1536,
-        "height": 1024
+        "path": "assets/partitions/previews/shumoizolyacionnye-ofisnye-peregorodki.webp",
+        "width": 800,
+        "height": 600,
+        "bytes": 68342,
+        "fullSizePath": "assets/office-gallery-interiors/noise-1-v2.webp",
+        "optimizedPreview": {
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 82,
+          "width": 800,
+          "encoderMethod": 6
+        }
       }
     },
     {
@@ -58,9 +85,18 @@
       "deadline": "Сроки от 4 дней",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/ofisnye-peregorodki-s-zhalyuzi_2-360x230.jpg",
       "photo": {
-        "path": "assets/partitions/type-05.webp",
-        "width": 1600,
-        "height": 1200
+        "path": "assets/partitions/previews/ofisnye-peregorodki-s-zhalyuzi.webp",
+        "width": 800,
+        "height": 600,
+        "bytes": 68984,
+        "fullSizePath": "assets/office-gallery-interiors/blinds-1-v2.webp",
+        "optimizedPreview": {
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 75,
+          "width": 800,
+          "encoderMethod": 6
+        }
       }
     },
     {
@@ -73,9 +109,18 @@
       "deadline": "Сроки от 1 дня",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/Peregorodki-v-ofis-360x230.jpg",
       "photo": {
-        "path": "assets/partitions/type-08.webp",
-        "width": 2240,
-        "height": 1500
+        "path": "assets/partitions/previews/stacionarnye-steklyannye-peregorodki.webp",
+        "width": 800,
+        "height": 600,
+        "bytes": 69106,
+        "fullSizePath": "assets/office-gallery-interiors/stationary-1-v2.webp",
+        "optimizedPreview": {
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 88,
+          "width": 800,
+          "encoderMethod": 6
+        }
       }
     },
     {
@@ -88,9 +133,18 @@
       "deadline": "Сроки от 3 дней",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/Peregorodki_iz-zakalenogo-stekla_3-360x230.png",
       "photo": {
-        "path": "assets/presentations/office-partitions-hd.webp",
-        "width": 1536,
-        "height": 1024
+        "path": "assets/partitions/previews/steklyannye-peregorodki-iz-zakalennogo-stekla.webp",
+        "width": 800,
+        "height": 600,
+        "bytes": 69382,
+        "fullSizePath": "assets/office-gallery-interiors/tempered-1-v2.webp",
+        "optimizedPreview": {
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 85,
+          "width": 800,
+          "encoderMethod": 6
+        }
       }
     },
     {
@@ -103,9 +157,18 @@
       "deadline": "Сроки от 1 дня",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/Mobilnye-peregorodki-4-360x230.jpg",
       "photo": {
-        "path": "assets/partitions/type-10-clean.webp",
-        "width": 1445,
-        "height": 1088
+        "path": "assets/partitions/previews/peregorodki-open-space.webp",
+        "width": 800,
+        "height": 600,
+        "bytes": 69846,
+        "fullSizePath": "assets/office-gallery-interiors/open-space-1-v2.webp",
+        "optimizedPreview": {
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 86,
+          "width": 800,
+          "encoderMethod": 6
+        }
       }
     },
     {
@@ -118,9 +181,18 @@
       "deadline": "Сроки от 3 дней",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/Peregorodki_bezramnye-1-360x230.jpg",
       "photo": {
-        "path": "assets/office-partitions/frameless-hd.webp",
-        "width": 1536,
-        "height": 1024
+        "path": "assets/partitions/previews/bezramnye-peregorodki.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 69910,
+        "fullSizePath": "assets/office-partitions/frameless-hd.webp",
+        "optimizedPreview": {
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 90,
+          "width": 800,
+          "encoderMethod": 6
+        }
       }
     },
     {
@@ -133,9 +205,18 @@
       "deadline": "Сроки от 9 дней",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/Peregorodki_transformiruemye-360x230.jpg",
       "photo": {
-        "path": "assets/office-partitions/folding-hd.webp",
-        "width": 1536,
-        "height": 1024
+        "path": "assets/partitions/previews/transformiruemye-peregorodki.webp",
+        "width": 800,
+        "height": 600,
+        "bytes": 69534,
+        "fullSizePath": "assets/office-gallery-interiors/transform-1-v2.webp",
+        "optimizedPreview": {
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 86,
+          "width": 800,
+          "encoderMethod": 6
+        }
       }
     },
     {
@@ -148,9 +229,18 @@
       "deadline": "Сроки от 3 дней",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/Razdvizhnye-peregorodki-F-Prior-360x230.jpg",
       "photo": {
-        "path": "assets/partitions/type-19.webp",
+        "path": "assets/partitions/previews/razdvizhnye-peregorodki-steklyannye.webp",
         "width": 800,
-        "height": 584
+        "height": 533,
+        "bytes": 67446,
+        "fullSizePath": "assets/frameless-partitions/sliding-hd.webp",
+        "optimizedPreview": {
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 91,
+          "width": 800,
+          "encoderMethod": 6
+        }
       }
     },
     {
@@ -163,9 +253,18 @@
       "deadline": "Сроки от 1 дня",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/Steklyannye-peregorodki-s-plenkoj-360x230.jpg",
       "photo": {
-        "path": "assets/partitions/type-20-clean.webp",
-        "width": 1535,
-        "height": 1024
+        "path": "assets/partitions/previews/karkasnye-peregorodki.webp",
+        "width": 800,
+        "height": 534,
+        "bytes": 69842,
+        "fullSizePath": "assets/partitions/type-20-clean.webp",
+        "optimizedPreview": {
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 91,
+          "width": 800,
+          "encoderMethod": 6
+        }
       }
     },
     {
@@ -178,9 +277,18 @@
       "deadline": "Сроки от 1 дня",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/2015/06/Mobilnye-peregorodki-8-360x230.jpg",
       "photo": {
-        "path": "assets/office-partitions/mobile-hd.webp",
-        "width": 1536,
-        "height": 1024
+        "path": "assets/partitions/previews/mobilnye-peregorodki.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 66874,
+        "fullSizePath": "assets/gallery-interiors/mobile-1-v2.webp",
+        "optimizedPreview": {
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 89,
+          "width": 800,
+          "encoderMethod": 6
+        }
       }
     },
     {
@@ -193,9 +301,18 @@
       "deadline": "Сроки от 7 дней",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/Peregorodka-protivopozharnaya-360x230.jpg",
       "photo": {
-        "path": "assets/glass-catalog/fire-glass-hd.webp",
-        "width": 1536,
-        "height": 1024
+        "path": "assets/partitions/previews/protivopozharnye-peregorodki.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 67752,
+        "fullSizePath": "assets/gallery-interiors/fire-1-v2.webp",
+        "optimizedPreview": {
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 90,
+          "width": 800,
+          "encoderMethod": 6
+        }
       }
     },
     {
@@ -208,9 +325,18 @@
       "deadline": "Сроки от 3 дней",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/Karkasnye-peregorodki-1-360x230.jpg",
       "photo": {
-        "path": "assets/office-partitions/frosted-hd.webp",
-        "width": 1536,
-        "height": 1024
+        "path": "assets/partitions/previews/matovye-steklyannye-peregorodki.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 66812,
+        "fullSizePath": "assets/office-partitions/frosted-hd.webp",
+        "optimizedPreview": {
+          "format": "WebP",
+          "maxBytes": 70000,
+          "quality": 93,
+          "width": 800,
+          "encoderMethod": 6
+        }
       }
     }
   ],
