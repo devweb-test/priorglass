@@ -1,4 +1,6 @@
 /* Material-specific media, sharing transparent glass typography, forms and tables. */
+.clear-page .standard-hero h1{overflow-wrap:anywhere;hyphens:auto}
+.glass-material-section :is(h2,.visual-h3){overflow-wrap:anywhere;hyphens:auto}
 .glass-material-copy p{margin-block:0 24px}
 .glass-material-copy>h2{margin-block:45px 28px}
 .glass-material-copy .strong{font-weight:500}
@@ -15,10 +17,34 @@
 .glass-material-track{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;border-radius:24px}
 .glass-material-track::-webkit-scrollbar{display:none}
 .glass-material-track>.glass-material-photo{flex:0 0 calc((100% - 44px)/3);min-width:0;max-width:none;margin:0;scroll-snap-align:start}
+.glass-material-track>.glass-material-item{flex:0 0 calc((100% - 44px)/3);min-width:0;margin:0;scroll-snap-align:start}
+.glass-material-item{min-width:0;margin:0}
+.glass-material-item .glass-material-photo{margin:0;max-width:none}
+.glass-material-caption{margin-top:14px;color:var(--ink);font-size:16px;line-height:1.55}
+.glass-material-sample .glass-material-photo{display:grid;place-items:center;min-height:220px;background:#eefaff}
+.glass-material-sample .glass-material-photo img,.glass-material-track .glass-material-sample .glass-material-photo img{width:auto;max-width:min(100%,300px);height:auto;aspect-ratio:auto;object-fit:contain}
+.glass-material-inline-photo{display:block;max-width:900px;margin:26px auto;overflow:hidden;border-radius:20px}
+.glass-material-inline-photo img{display:block;height:auto;max-width:100%;margin-inline:auto}
+.glass-material-copy td .glass-material-inline-photo{margin:0}
+.glass-material-nested-tables{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;min-width:0}
+.glass-material-nested-tables .glass-material-table{min-width:0;margin:0}
+.glass-material-table-wide{max-width:100%;overflow-x:auto;scrollbar-width:none}
+.glass-material-table-wide::-webkit-scrollbar{display:none}
+.glass-material-table-wide .product-price-table{min-width:900px;table-layout:auto}
+.glass-material-table-wide .product-price-table th:first-child{width:auto}
+.glass-material-copy .glass-material-consultation{max-width:100%;white-space:normal;font-size:15px}
+.glass-material-ask-price{padding:0;border:0;border-radius:0;background:transparent;text-align:left;justify-content:flex-start}
 .glass-material-track .glass-material-photo img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
 .glass-material-track:focus-visible{outline:3px solid var(--teal);outline-offset:5px}
 .glass-material-table{scroll-margin-top:200px;background:#fff}
 .glass-material-table .product-price-table th:first-child{width:55%}
 .glass-material-discuss{padding-bottom:30px}
-@media(max-width:900px){.glass-material-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.glass-material-track>.glass-material-photo{flex-basis:calc((100% - 22px)/2)}}
+@media(max-width:900px){.glass-material-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.glass-material-track>.glass-material-photo,.glass-material-track>.glass-material-item{flex-basis:calc((100% - 22px)/2)}}
 @media(max-width:600px){.glass-material-gallery{grid-template-columns:1fr;gap:20px}.glass-material-photo,.glass-material-track{border-radius:20px}.glass-material-track>.glass-material-photo{flex-basis:100%}.glass-material-slider .glass-material-controls{margin-bottom:16px}.glass-material-table{scroll-margin-top:190px}.glass-material-table .product-price-table th:first-child{width:52%}}
+@media(max-width:600px){.glass-material-track>.glass-material-item{flex-basis:100%}.glass-material-nested-tables{grid-template-columns:1fr}.glass-material-table-wide .product-price-table th:first-child{width:auto}.glass-material-inline-photo{border-radius:18px}}
+
+.glass-material-table-wide[data-columns="3"] .product-price-table{min-width:620px}
+.glass-material-table-wide[data-columns="4"] .product-price-table{min-width:800px}
+
+.glass-material-section#glass-prices{scroll-margin-top:200px}
+@media(max-width:600px){.glass-material-section#glass-prices{scroll-margin-top:190px}}

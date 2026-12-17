@@ -42,7 +42,7 @@
     {
       "index": 3,
       "title": "Витражное стекло",
-      "href": "https://priorglass.ru/vitrazhnoe-steklo/",
+      "href": "../vitrazhnoe-steklo/index.html",
       "priceText": "от 1300 руб. за м 2",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/vitrazhnoe-osteklenie-magazina.jpg",
       "photo": {
@@ -54,7 +54,7 @@
     {
       "index": 4,
       "title": "Витринное стекло",
-      "href": "https://priorglass.ru/vitrinnoe-steklo/",
+      "href": "../vitrinnoe-steklo/index.html",
       "priceText": "от 600 руб. за м 2",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/TSelnosteklyannaya-peregorodka-e1480871359665.jpg",
       "photo": {
@@ -66,7 +66,7 @@
     {
       "index": 5,
       "title": "Гнутое стекло",
-      "href": "https://priorglass.ru/steklo/gnutoe-steklo/",
+      "href": "../steklo/gnutoe-steklo/index.html",
       "priceText": "от 1300 руб. за м 2",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/Gnutoe-steklo-7.jpg",
       "photo": {
@@ -78,7 +78,7 @@
     {
       "index": 6,
       "title": "Декоративное стекло GLASSPAN",
-      "href": "https://priorglass.ru/steklo/glasspan/",
+      "href": "../steklo/glasspan/index.html",
       "priceText": "от 1700 руб. за м 2",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/Decorative-03.jpg",
       "photo": {
@@ -102,7 +102,7 @@
     {
       "index": 8,
       "title": "Лакобель",
-      "href": "https://priorglass.ru/steklo/lakobel/",
+      "href": "../steklo/lakobel/index.html",
       "priceText": "от 1300 руб. за м 2",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/2015/05/Matelac.jpeg",
       "photo": {
@@ -114,7 +114,7 @@
     {
       "index": 9,
       "title": "Матовое стекло",
-      "href": "https://priorglass.ru/steklo/matovoe-steklo/",
+      "href": "../steklo/matovoe-steklo/index.html",
       "priceText": "от 750 руб. за м 2",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/priorglass.ru_04_Matovoe-steklo.jpg",
       "photo": {
@@ -126,7 +126,7 @@
     {
       "index": 10,
       "title": "Многослойное стекло",
-      "href": "https://priorglass.ru/steklo/mnogoslojnoe-steklo/",
+      "href": "../steklo/mnogoslojnoe-steklo/index.html",
       "priceText": "от 1100 руб. за м 2",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/mnogoslojnoe-udaroprochnoe-steklo_3.png",
       "photo": {
@@ -138,7 +138,7 @@
     {
       "index": 11,
       "title": "Моллированное стекло",
-      "href": "https://priorglass.ru/mollirovannoe-steklo/",
+      "href": "../mollirovannoe-steklo/index.html",
       "priceText": "от 1200 руб. за м 2",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/molirovannoe-steklo.jpg",
       "photo": {
@@ -150,7 +150,7 @@
     {
       "index": 12,
       "title": "Мультифункциональное стекло",
-      "href": "https://priorglass.ru/steklo/multifunktsionalnoe-steklo/",
+      "href": "../steklo/multifunktsionalnoe-steklo/index.html",
       "priceText": "от 800 руб. за м 2",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/strukturnoe_osteklenie_4.jpg",
       "photo": {
@@ -162,7 +162,7 @@
     {
       "index": 13,
       "title": "Стекло оптивайт",
-      "href": "https://priorglass.ru/optivayt/",
+      "href": "../optivayt/index.html",
       "priceText": "от 1600 руб. за м 2",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/2015/05/Optivayt.jpg",
       "photo": {
@@ -174,7 +174,7 @@
     {
       "index": 14,
       "title": "Противопожарное стекло",
-      "href": "https://priorglass.ru/protivopozharnoe-steklo/",
+      "href": "../protivopozharnoe-steklo/index.html",
       "priceText": "от 4000 руб. за м 2",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/ogneupornoe-steklo.jpg",
       "photo": {
@@ -198,7 +198,7 @@
     {
       "index": 16,
       "title": "Стекло стемалит",
-      "href": "https://priorglass.ru/steklo-stemalit/",
+      "href": "../steklo-stemalit/index.html",
       "priceText": "от 1000 руб. за м 2",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/Otdelka-fasada-s-primeneniem-stekol-stemalit.jpg",
       "photo": {
@@ -222,7 +222,7 @@
     {
       "index": 18,
       "title": "Цветное стекло",
-      "href": "https://priorglass.ru/cvetnoe-steklo/",
+      "href": "../cvetnoe-steklo/index.html",
       "priceText": "от 600 руб. за м 2",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/2015/05/cvetnoe_steklo_7.jpg",
       "photo": {
@@ -234,7 +234,7 @@
     {
       "index": 19,
       "title": "Энергосберегающее стекло",
-      "href": "https://priorglass.ru/steklo/yenergosberegayushhee-steklo/",
+      "href": "../steklo/yenergosberegayushhee-steklo/index.html",
       "priceText": "от 550 руб. за м 2",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/Energosberegayushhee-steklo.jpg",
       "photo": {
@@ -246,7 +246,7 @@
     {
       "index": 20,
       "title": "Стекло MATELAC",
-      "href": "https://priorglass.ru/steklo/matelac/",
+      "href": "../steklo/matelac/index.html",
       "priceText": "от 2000 руб. за м 2",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/Metallik_steklo.png",
       "photo": {
@@ -258,7 +258,7 @@
     {
       "index": 21,
       "title": "Изготовление стекол для теплиц",
-      "href": "https://priorglass.ru/steklo/izgotovlenie-stekol-dlya-teplits/",
+      "href": "../steklo/izgotovlenie-stekol-dlya-teplits/index.html",
       "priceText": "Цена по запросу",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/Teplitsy-iz-stekla.jpg",
       "photo": {
@@ -270,7 +270,7 @@
     {
       "index": 22,
       "title": "Стекло для светильников",
-      "href": "https://priorglass.ru/steklo-dlya-svetilnikov/",
+      "href": "../steklo-dlya-svetilnikov/index.html",
       "priceText": "Цена по запросу",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/2021/12/origsvet.jpg",
       "photo": {
@@ -282,7 +282,7 @@
     {
       "index": 23,
       "title": "Стекло для фонаря",
-      "href": "https://priorglass.ru/steklo-dlya-fonarya/",
+      "href": "../steklo-dlya-fonarya/index.html",
       "priceText": "Цена по запросу",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/2021/12/JiguoorAr.jpg",
       "photo": {
@@ -294,7 +294,7 @@
     {
       "index": 24,
       "title": "Смотровые стекла",
-      "href": "https://priorglass.ru/smotrovye-stekla/",
+      "href": "../smotrovye-stekla/index.html",
       "priceText": "Цена по запросу",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/2021/11/1945745.png",
       "photo": {
@@ -318,7 +318,7 @@
     {
       "index": 26,
       "title": "Стекло Robax",
-      "href": "https://priorglass.ru/steklo-robax/",
+      "href": "../steklo-robax/index.html",
       "priceText": "Цена по запросу",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/2021/11/noroot1.jpg",
       "photo": {
@@ -330,7 +330,7 @@
     {
       "index": 27,
       "title": "Стекло для камеры видеонаблюдения",
-      "href": "https://priorglass.ru/steklo-dlya-kamery-videonablyudeniya/",
+      "href": "../steklo-dlya-kamery-videonablyudeniya/index.html",
       "priceText": "Цена по запросу",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/2022/01/korpuscamera.jpg",
       "photo": {
@@ -342,7 +342,7 @@
     {
       "index": 28,
       "title": "Авиационное стекло",
-      "href": "https://priorglass.ru/aviatsionnoe-steklo/",
+      "href": "../aviatsionnoe-steklo/index.html",
       "priceText": "Цена по запросу",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/2022/01/7c65cecaf7af150c29.jpg",
       "photo": {
@@ -354,7 +354,7 @@
     {
       "index": 29,
       "title": "Стекло для катеров",
-      "href": "https://priorglass.ru/steklo-dlya-katerov/",
+      "href": "../steklo-dlya-katerov/index.html",
       "priceText": "Цена по запросу",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/2022/01/1a1.jpg",
       "photo": {
@@ -366,7 +366,7 @@
     {
       "index": 30,
       "title": "Стекло для бытовой техники",
-      "href": "https://priorglass.ru/steklo-dlya-bytovoj-tehniki/",
+      "href": "../steklo-dlya-bytovoj-tehniki/index.html",
       "priceText": "Цена по запросу",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/2022/01/436564567.jpg",
       "photo": {
@@ -378,7 +378,7 @@
     {
       "index": 31,
       "title": "Стекло для кораблей",
-      "href": "https://priorglass.ru/steklo-dlya-korablej/",
+      "href": "../steklo-dlya-korablej/index.html",
       "priceText": "Цена по запросу",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/2022/01/h800344.jpg",
       "photo": {
@@ -390,7 +390,7 @@
     {
       "index": 32,
       "title": "Стекло для прожектора",
-      "href": "https://priorglass.ru/steklo-dlya-prozhektora/",
+      "href": "../steklo-dlya-prozhektora/index.html",
       "priceText": "Цена по запросу",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/2022/01/100373.jpg",
       "photo": {
@@ -402,7 +402,7 @@
     {
       "index": 33,
       "title": "Стекло для транспорта",
-      "href": "https://priorglass.ru/steklo-dlya-transporta/",
+      "href": "../steklo-dlya-transporta/index.html",
       "priceText": "Цена по запросу",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/2022/01/78434565.jpg",
       "photo": {

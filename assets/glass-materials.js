@@ -11,7 +11,7 @@
       next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
     };
     const move = direction => {
-      const photo = track.querySelector('.glass-material-photo');
+      const photo = track.firstElementChild;
       if (!photo) return;
       const gap = parseFloat(getComputedStyle(track).columnGap) || 0;
       track.scrollBy({
