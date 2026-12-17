@@ -6,7 +6,7 @@
     {
       "index": 0,
       "title": "Армированное стекло",
-      "href": "https://priorglass.ru/armirovannoe-steklo/",
+      "href": "../armirovannoe-steklo/index.html",
       "priceText": "от 2100 руб. за м 2",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/Armirovannoe-steklo.jpg",
       "photo": {
@@ -18,7 +18,7 @@
     {
       "index": 1,
       "title": "Безопасное стекло",
-      "href": "https://priorglass.ru/steklo/bezopasnoe-steklo/",
+      "href": "../steklo/bezopasnoe-steklo/index.html",
       "priceText": "от 700 руб. за м 2",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/tripleks-steklo.jpg",
       "photo": {
@@ -30,7 +30,7 @@
     {
       "index": 2,
       "title": "Бронированное стекло",
-      "href": "https://priorglass.ru/bronirovannoe-steklo/",
+      "href": "../bronirovannoe-steklo/index.html",
       "priceText": "от 12000 руб. за м 2",
       "sourceImage": "https://priorglass.ru/wp-content/uploads/Bronirovannoe-steklo.png",
       "photo": {

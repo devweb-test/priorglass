@@ -38,6 +38,8 @@ PARTITION_DETAIL_SLUGS += (
 )
 COMPANY_SLUGS += PARTITION_DETAIL_SLUGS
 COMPANY_SLUGS += ('riflenoe-steklo',)
+GLASS_MATERIAL_SLUGS = ('armirovannoe-steklo', 'steklo/bezopasnoe-steklo', 'bronirovannoe-steklo')
+COMPANY_SLUGS += GLASS_MATERIAL_SLUGS
 GLASS_THICKNESS_SLUGS = tuple('prozrachnoe-steklo/' + slug for slug in ('steklo-2-mm', 'steklo-3-mm', 'steklo-4mm', 'steklo-5mm', 'steklo-6mm', 'steklo-8mm', 'steklo-10mm', 'steklo-12-mm', 'steklo-15-mm', 'steklo-19-mm'))
 FOOTER_ANCHORS = {'factory': 'o-nas/proizvodstvo', 'certificates': 'o-nas/sertifikaty', 'reviews': 'o-nas/otzyvy-o-kompanii', 'articles': 'stat-i'}
 LOCAL_PAGE_ALIASES = {'steklyannye-peregorodki/ofisnye': 'ofisnye-peregorodki'}

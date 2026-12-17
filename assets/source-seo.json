@@ -5406,6 +5406,98 @@
           "content": "рифленое стекло,рифленое стекло купить,рифленое стекло купить в москве,стекло рифленое цена,рифленое стекло москва,рифленое стекло заказать"
         }
       ]
+    },
+    "armirovannoe-steklo/index.html": {
+      "source": "https://priorglass.ru/armirovannoe-steklo/",
+      "resolvedSource": "https://priorglass.ru/armirovannoe-steklo/",
+      "title": "Армированное стекло - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Армированное стекло"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/armirovannoe-steklo/"
+        },
+        {
+          "name": "description",
+          "content": "Производство армированного стекла от компании Приоргласс в сжатые сроки по оптимальным ценам. Доставка по Москве и МО. Монтаж."
+        },
+        {
+          "name": "keywords",
+          "content": "Армированное стекло,купить армированное стекло"
+        }
+      ],
+      "sourceSha256": "7dcb6088972ce8224e363721524f330a5324398d5dd1bd45fbcaf3c8c59ffe26"
+    },
+    "steklo/bezopasnoe-steklo/index.html": {
+      "source": "https://priorglass.ru/steklo/bezopasnoe-steklo/",
+      "resolvedSource": "https://priorglass.ru/steklo/bezopasnoe-steklo/",
+      "title": "Безопасное стекло - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Безопасное стекло"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/steklo/bezopasnoe-steklo/"
+        },
+        {
+          "name": "description",
+          "content": "Безопасное стекло сегодня встречается повсеместно. В этой статье можно ознакомиться с основными способами сделать из обычного стекла безопасное."
+        },
+        {
+          "name": "keywords",
+          "content": "Безопасное стекло,безопасное закаленное стекло,безопасное стекло триплекс"
+        }
+      ],
+      "sourceSha256": "edd9d6ac9208ee93f84e4aecd34ec38314c08506740f79120f2903eca200dc78"
+    },
+    "bronirovannoe-steklo/index.html": {
+      "source": "https://priorglass.ru/bronirovannoe-steklo/",
+      "resolvedSource": "https://priorglass.ru/bronirovannoe-steklo/",
+      "title": "Бронированное стекло купить в Москве, цена за кв.метр - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Бронированное стекло"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/bronirovannoe-steklo/"
+        },
+        {
+          "name": "description",
+          "content": "Продажа бронированного стекла в Москве от компании «Приоргласс». Прайс-лист. Все виды бронестекла, антивандальных и ударостойких стекол. Собственное производство. Быстрая доставка."
+        }
+      ],
+      "sourceSha256": "51afbaab46d09925056846e60c9148676b988414c2adae7003b076094bdb6515"
     }
   }
 }

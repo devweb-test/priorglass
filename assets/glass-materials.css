@@ -1,0 +1,17 @@
+/* Material-specific media, sharing transparent glass typography, forms and tables. */
+.glass-material-copy p{margin-block:0 24px}
+.glass-material-copy>h2{margin-block:45px 28px}
+.glass-material-copy .strong{font-weight:500}
+.glass-material-photo{display:block;position:relative;max-width:900px;margin:32px auto;overflow:hidden;border-radius:24px;background:#eefaff}
+.glass-material-photo img{display:block;width:100%;height:auto;object-fit:cover}
+.glass-material-zoom{display:grid;place-items:center;position:absolute;right:17px;bottom:17px;width:42px;height:42px;border-radius:50%;background:#f0f7e7;color:var(--teal);line-height:1}.glass-material-zoom .icon{width:24px;height:24px}
+.glass-material-photo:focus-visible{outline:3px solid var(--teal);outline-offset:4px}
+.glass-material-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin:32px 0}
+.glass-material-gallery[data-count="2"]{grid-template-columns:repeat(2,minmax(0,1fr))}
+.glass-material-gallery .glass-material-photo{margin:0;max-width:none}
+.glass-material-gallery .glass-material-photo img{height:100%;aspect-ratio:4/3;object-fit:cover}
+.glass-material-table{scroll-margin-top:200px;background:#fff}
+.glass-material-table .product-price-table th:first-child{width:55%}
+.glass-material-discuss{padding-bottom:30px}
+@media(max-width:900px){.glass-material-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.glass-material-gallery,.glass-material-gallery[data-count="2"]{grid-template-columns:1fr;gap:20px}.glass-material-photo{border-radius:20px}.glass-material-table{scroll-margin-top:190px}.glass-material-table .product-price-table th:first-child{width:52%}}
