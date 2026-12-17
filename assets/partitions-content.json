@@ -31,16 +31,12 @@
       "photo": {
         "index": 0,
         "title": "Цельностеклянные перегородки",
-        "source": "https://priorglass.ru/wp-content/uploads/TSelnosteklyannye-peregorodki.jpg",
-        "path": "assets/partitions/type-01-clean.webp",
-        "width": 1402,
-        "height": 1122,
-        "bytes": 122764,
-        "originalPath": "assets/partitions/type-01.webp",
-        "originalWidth": 800,
-        "originalHeight": 640,
-        "editedWith": "imagegen (built-in)",
-        "editReport": "docs-partitions-images.md"
+        "path": "assets/gallery-interiors/wholeglass-gallery-1-v2.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 450298,
+        "sourcePage": "steklyannye-peregorodki/tselnosteklyannye-peregorodki/index.html",
+        "previousPreviewPath": "assets/partitions/type-01-clean.webp"
       }
     },
     {
@@ -51,11 +47,14 @@
       "photo": {
         "index": 1,
         "title": "Офисные перегородки",
-        "source": "https://priorglass.ru/wp-content/uploads/ofisnye-peregorodki_2.png",
-        "path": "assets/partitions/type-02.webp",
-        "width": 800,
-        "height": 600,
-        "bytes": 62664
+        "path": "assets/partitions/office-glass-preview-v2.webp",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 407898,
+        "sourcePage": "ofisnye-peregorodki/index.html",
+        "previousPreviewPath": "assets/partitions/type-02.webp",
+        "editedWith": "imagegen (built-in)",
+        "editReport": "docs-partition-type-previews.md"
       }
     },
     {
@@ -66,11 +65,12 @@
       "photo": {
         "index": 2,
         "title": "Раздвижные перегородки для офиса",
-        "source": "https://priorglass.ru/wp-content/uploads/razdvizhnye-ofisnye-peregorodki_1.png",
-        "path": "assets/partitions/type-03.webp",
-        "width": 800,
-        "height": 600,
-        "bytes": 114532
+        "path": "assets/office-gallery-interiors/sliding-1-v2.webp",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 439354,
+        "sourcePage": "steklyannye-peregorodki/ofisnye/razdvizhnye-ofisnye-peregorodki/index.html",
+        "previousPreviewPath": "assets/partitions/type-03.webp"
       }
     },
     {
@@ -81,11 +81,12 @@
       "photo": {
         "index": 3,
         "title": "Шумоизоляционные офисные перегородки",
-        "source": "https://priorglass.ru/wp-content/uploads/Peregorodki-dlya-ofisov.jpg",
-        "path": "assets/partitions/type-04.webp",
-        "width": 800,
-        "height": 600,
-        "bytes": 45936
+        "path": "assets/office-gallery-interiors/noise-1-v2.webp",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 507046,
+        "sourcePage": "steklyannye-peregorodki/ofisnye/peregorodki-ofisnye-shumostojkie/index.html",
+        "previousPreviewPath": "assets/partitions/type-04.webp"
       }
     },
     {
@@ -96,11 +97,12 @@
       "photo": {
         "index": 4,
         "title": "Офисные перегородки с жалюзи",
-        "source": "https://priorglass.ru/wp-content/uploads/ofisnye-peregorodki-s-zhalyuzi_2.jpg",
-        "path": "assets/partitions/type-05.webp",
-        "width": 1600,
-        "height": 1200,
-        "bytes": 414562
+        "path": "assets/office-gallery-interiors/blinds-1-v2.webp",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 517946,
+        "sourcePage": "steklyannye-peregorodki/ofisnye/ofisnye-peregorodki-s-zhalyuzi/index.html",
+        "previousPreviewPath": "assets/partitions/type-05.webp"
       }
     },
     {
@@ -111,11 +113,12 @@
       "photo": {
         "index": 5,
         "title": "Стационарные стеклянные перегородки",
-        "source": "https://priorglass.ru/wp-content/uploads/Peregorodki-v-ofis.jpg",
-        "path": "assets/partitions/type-06.webp",
-        "width": 800,
-        "height": 600,
-        "bytes": 55404
+        "path": "assets/office-gallery-interiors/stationary-1-v2.webp",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 375288,
+        "sourcePage": "steklyannye-peregorodki/ofisnye/statsionarnye-ofisnye-peregorodki/index.html",
+        "previousPreviewPath": "assets/partitions/type-06.webp"
       }
     },
     {
@@ -126,11 +129,12 @@
       "photo": {
         "index": 6,
         "title": "Стеклянные торговые перегородки",
-        "source": "https://priorglass.ru/wp-content/uploads/Steklyannye-torgovye-peregorodki1.jpg",
-        "path": "assets/partitions/type-07.webp",
-        "width": 800,
-        "height": 600,
-        "bytes": 70258
+        "path": "assets/office-gallery-interiors/retail-1-v2.webp",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 204942,
+        "sourcePage": "steklyannye-peregorodki/steklyannye-peregorodki-dlya-magazinov/index.html",
+        "previousPreviewPath": "assets/partitions/type-07.webp"
       }
     },
     {
@@ -141,11 +145,12 @@
       "photo": {
         "index": 7,
         "title": "Алюминиевые межкомнатные перегородки со стеклом",
-        "source": "https://priorglass.ru/wp-content/uploads/Alyuminievye-peregorodki-so-steklom_1.jpg",
-        "path": "assets/partitions/type-08.webp",
-        "width": 2240,
-        "height": 1500,
-        "bytes": 296002
+        "path": "assets/office-gallery-interiors/aluminium-1-v2.webp",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 262656,
+        "sourcePage": "steklyannye-peregorodki/ofisnye/alyuminievye-ofisnye-peregorodki/index.html",
+        "previousPreviewPath": "assets/partitions/type-08.webp"
       }
     },
     {
@@ -156,11 +161,12 @@
       "photo": {
         "index": 8,
         "title": "Стеклянные перегородки из закаленного стекла",
-        "source": "https://priorglass.ru/wp-content/uploads/Peregorodki_iz-zakalenogo-stekla_3.png",
-        "path": "assets/partitions/type-09.webp",
-        "width": 800,
-        "height": 600,
-        "bytes": 75212
+        "path": "assets/office-gallery-interiors/tempered-1-v2.webp",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 438810,
+        "sourcePage": "steklyannye-peregorodki/peregorodki-iz-zakalennogo-stekla/index.html",
+        "previousPreviewPath": "assets/partitions/type-09.webp"
       }
     },
     {
@@ -171,16 +177,12 @@
       "photo": {
         "index": 9,
         "title": "Перегородки OPEN SPACE",
-        "source": "https://priorglass.ru/wp-content/uploads/Mobilnye-peregorodki-4.jpg",
-        "path": "assets/partitions/type-10-clean.webp",
-        "width": 1445,
-        "height": 1088,
-        "bytes": 100522,
-        "originalPath": "assets/partitions/type-10.webp",
-        "originalWidth": 800,
-        "originalHeight": 603,
-        "editedWith": "imagegen (built-in)",
-        "editReport": "docs-partitions-images.md"
+        "path": "assets/office-gallery-interiors/open-space-1-v2.webp",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 460086,
+        "sourcePage": "steklyannye-peregorodki/ofisnye/peregorodki-open-space/index.html",
+        "previousPreviewPath": "assets/partitions/type-10-clean.webp"
       }
     },
     {
@@ -191,11 +193,12 @@
       "photo": {
         "index": 10,
         "title": "Декоративные стеклянные перегородки",
-        "source": "https://priorglass.ru/wp-content/uploads/Dekorativnye-steklyannye-peregorodki_1.jpg",
-        "path": "assets/partitions/type-11.webp",
-        "width": 800,
-        "height": 600,
-        "bytes": 138242
+        "path": "assets/residential-gallery/decorative-1-interior-v2.webp",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 487264,
+        "sourcePage": "steklyannye-peregorodki/dekorativnye-steklyannye-peregorodki/index.html",
+        "previousPreviewPath": "assets/partitions/type-11.webp"
       }
     },
     {
@@ -206,16 +209,12 @@
       "photo": {
         "index": 11,
         "title": "Стеклянные ограждения",
-        "source": "https://priorglass.ru/wp-content/uploads/2015/05/stekljannye_ograzhdenija_1.jpg",
         "path": "assets/partitions/type-12-clean.webp",
         "width": 1448,
         "height": 1086,
-        "bytes": 101292,
-        "originalPath": "assets/partitions/type-12.webp",
-        "originalWidth": 800,
-        "originalHeight": 600,
-        "editedWith": "imagegen (built-in)",
-        "editReport": "docs-partitions-images.md"
+        "bytes": 308710,
+        "sourcePage": "steklyannye-ograzhdeniya/index.html",
+        "previousPreviewPath": "assets/partitions/type-12-clean.webp"
       }
     },
     {
@@ -226,11 +225,12 @@
       "photo": {
         "index": 12,
         "title": "Стеклянные перегородки в студии",
-        "source": "https://priorglass.ru/wp-content/uploads/peregorodki-v-studii3.jpg",
-        "path": "assets/partitions/type-13.webp",
-        "width": 800,
-        "height": 600,
-        "bytes": 62878
+        "path": "assets/residential-gallery/studio-1-interior-v2.webp",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 353172,
+        "sourcePage": "steklyannye-peregorodki/steklyannye-peregorodki-v-studii/index.html",
+        "previousPreviewPath": "assets/partitions/type-13.webp"
       }
     },
     {
@@ -241,11 +241,12 @@
       "photo": {
         "index": 13,
         "title": "Стеклянные перегородки для сауны",
-        "source": "https://priorglass.ru/wp-content/uploads/peregorodki-dlya-sauny1.jpg",
-        "path": "assets/partitions/type-14.webp",
-        "width": 800,
-        "height": 600,
-        "bytes": 68916
+        "path": "assets/partition-details/sauna-hd.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 443306,
+        "sourcePage": "steklyannye-peregorodki/steklyannye-peregorodki-dlya-sauny/index.html",
+        "previousPreviewPath": "assets/partitions/type-14.webp"
       }
     },
     {
@@ -256,11 +257,12 @@
       "photo": {
         "index": 14,
         "title": "Стеклянные перегородки в доме",
-        "source": "https://priorglass.ru/wp-content/uploads/peregorodki-v-dome.jpg",
-        "path": "assets/partitions/type-15.webp",
-        "width": 800,
-        "height": 600,
-        "bytes": 62350
+        "path": "assets/partition-details/residential-hd.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 436178,
+        "sourcePage": "steklyannye-peregorodki/steklyannye-peregorodki-v-dome/index.html",
+        "previousPreviewPath": "assets/partitions/type-15.webp"
       }
     },
     {
@@ -271,11 +273,12 @@
       "photo": {
         "index": 15,
         "title": "Стеклянные перегородки для гардеробной",
-        "source": "https://priorglass.ru/wp-content/uploads/peregorodki-dlya-garderobnoj.jpg",
-        "path": "assets/partitions/type-16.webp",
-        "width": 800,
-        "height": 600,
-        "bytes": 97896
+        "path": "assets/residential-gallery/wardrobe-main-interior-v2.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 390854,
+        "sourcePage": "steklyannye-peregorodki/steklyannye-peregorodki-dlya-garderobnoj/index.html",
+        "previousPreviewPath": "assets/partitions/type-16.webp"
       }
     },
     {
@@ -286,11 +289,12 @@
       "photo": {
         "index": 16,
         "title": "Безрамные перегородки",
-        "source": "https://priorglass.ru/wp-content/uploads/Peregorodki_bezramnye-1.jpg",
-        "path": "assets/partitions/type-17.webp",
-        "width": 800,
-        "height": 600,
-        "bytes": 62640
+        "path": "assets/office-partitions/frameless-hd.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 355328,
+        "sourcePage": "steklyannye-peregorodki/bezramnye-steklyannye-peregorodki/index.html",
+        "previousPreviewPath": "assets/partitions/type-17.webp"
       }
     },
     {
@@ -301,11 +305,12 @@
       "photo": {
         "index": 17,
         "title": "Трансформируемые перегородки",
-        "source": "https://priorglass.ru/wp-content/uploads/Peregorodki_transformiruemye.jpg",
-        "path": "assets/partitions/type-18.webp",
-        "width": 800,
-        "height": 600,
-        "bytes": 94218
+        "path": "assets/office-gallery-interiors/transform-1-v2.webp",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 369690,
+        "sourcePage": "steklyannye-peregorodki/transformiruemye-peregorodki/index.html",
+        "previousPreviewPath": "assets/partitions/type-18.webp"
       }
     },
     {
@@ -316,11 +321,12 @@
       "photo": {
         "index": 18,
         "title": "Раздвижные перегородки стеклянные",
-        "source": "https://priorglass.ru/wp-content/uploads/Razdvizhnye-peregorodki-F-Prior.jpg",
-        "path": "assets/partitions/type-19.webp",
-        "width": 800,
-        "height": 584,
-        "bytes": 112678
+        "path": "assets/frameless-partitions/sliding-hd.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 346814,
+        "sourcePage": "razdvizhnye-peregorodki-i-dveri/index.html",
+        "previousPreviewPath": "assets/partitions/type-19.webp"
       }
     },
     {
@@ -331,16 +337,12 @@
       "photo": {
         "index": 19,
         "title": "Каркасные перегородки",
-        "source": "https://priorglass.ru/wp-content/uploads/Steklyannye-peregorodki-s-plenkoj.jpg",
         "path": "assets/partitions/type-20-clean.webp",
         "width": 1535,
         "height": 1024,
-        "bytes": 76646,
-        "originalPath": "assets/partitions/type-20.webp",
-        "originalWidth": 800,
-        "originalHeight": 534,
-        "editedWith": "imagegen (built-in)",
-        "editReport": "docs-partitions-images.md"
+        "bytes": 298928,
+        "sourcePage": "steklyannye-peregorodki/karkasnye-peregorodki/index.html",
+        "previousPreviewPath": "assets/partitions/type-20-clean.webp"
       }
     },
     {
@@ -351,11 +353,12 @@
       "photo": {
         "index": 20,
         "title": "Сантехнические перегородки",
-        "source": "https://priorglass.ru/wp-content/uploads/Santekhnicheskie-peregorodki-iz-stekla.jpg",
-        "path": "assets/partitions/type-21.webp",
-        "width": 800,
-        "height": 532,
-        "bytes": 49272
+        "path": "assets/partition-details/sanitary-hd.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 230670,
+        "sourcePage": "steklyannye-peregorodki/santekhnicheskie-peregorodki/index.html",
+        "previousPreviewPath": "assets/partitions/type-21.webp"
       }
     },
     {
@@ -366,11 +369,12 @@
       "photo": {
         "index": 21,
         "title": "Мобильные перегородки",
-        "source": "https://priorglass.ru/wp-content/uploads/2015/06/Mobilnye-peregorodki-8.jpg",
-        "path": "assets/partitions/type-22.webp",
-        "width": 800,
-        "height": 600,
-        "bytes": 79004
+        "path": "assets/gallery-interiors/mobile-1-v2.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 371996,
+        "sourcePage": "steklyannye-peregorodki/mobilnye-peregorodki/index.html",
+        "previousPreviewPath": "assets/partitions/type-22.webp"
       }
     },
     {
@@ -381,11 +385,12 @@
       "photo": {
         "index": 22,
         "title": "Противопожарные перегородки",
-        "source": "https://priorglass.ru/wp-content/uploads/Peregorodka-protivopozharnaya.jpg",
-        "path": "assets/partitions/type-23.webp",
-        "width": 800,
-        "height": 534,
-        "bytes": 52016
+        "path": "assets/gallery-interiors/fire-1-v2.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 378126,
+        "sourcePage": "steklyannye-peregorodki/protivopozharnye-peregorodki-i-dveri/index.html",
+        "previousPreviewPath": "assets/partitions/type-23.webp"
       }
     },
     {
@@ -396,11 +401,12 @@
       "photo": {
         "index": 23,
         "title": "Стеклянные перегородки лофт",
-        "source": "https://priorglass.ru/wp-content/uploads/Steklyannye-peregorodki-loft.jpg",
-        "path": "assets/partitions/type-24.webp",
-        "width": 800,
-        "height": 600,
-        "bytes": 144466
+        "path": "assets/gallery-interiors/loft-1-v2.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 479554,
+        "sourcePage": "steklyannye-peregorodki/steklyannye-peregorodki-loft/index.html",
+        "previousPreviewPath": "assets/partitions/type-24.webp"
       }
     },
     {
@@ -411,11 +417,12 @@
       "photo": {
         "index": 24,
         "title": "Стеклянные межкомнатные перегородки",
-        "source": "https://priorglass.ru/wp-content/uploads/peregorodki-iz-zakalennogo-stekla_2-1.png",
-        "path": "assets/partitions/type-25.webp",
-        "width": 800,
-        "height": 600,
-        "bytes": 98872
+        "path": "assets/partition-details/residential-hd.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 436178,
+        "sourcePage": "steklyannye-peregorodki/mezhkomnatnyie-dlya-zonirovaniya-v-kvartire/index.html",
+        "previousPreviewPath": "assets/partitions/type-25.webp"
       }
     },
     {
@@ -426,11 +433,12 @@
       "photo": {
         "index": 25,
         "title": "Матовые стеклянные перегородки",
-        "source": "https://priorglass.ru/wp-content/uploads/Karkasnye-peregorodki-1.jpg",
-        "path": "assets/partitions/type-26.webp",
-        "width": 700,
-        "height": 560,
-        "bytes": 95544
+        "path": "assets/office-partitions/frosted-hd.webp",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 304154,
+        "sourcePage": "steklyannye-peregorodki/matovye-steklyannye-peregorodki/index.html",
+        "previousPreviewPath": "assets/partitions/type-26.webp"
       }
     }
   ],
@@ -842,5 +850,6 @@
       "path": "assets/partitions/advantages/funkcionalnost.svg",
       "source": "https://priorglass.ru/wp-content/themes/priorglass/img/advantages/funkcionalnost.png"
     }
-  ]
+  ],
+  "typePreviewSource": "Current lead image from each type page; office preview edited to show glass partitions."
 }
