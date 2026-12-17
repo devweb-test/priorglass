@@ -5,6 +5,7 @@
 .ribbed-page .production-photo__caption strong,.ribbed-page .production-photo__caption span{display:block}
 .ribbed-page .production-photo__caption span{font-size:14px;color:var(--muted)}
 .ribbed-page .tempered-benefit__icon svg{width:38px;height:38px}
+.ribbed-page #ribbed-properties .tempered-benefit__icon{color:#46830e}
 .ribbed-page .price-card__thickness{font-size:clamp(20px,1.8vw,28px);overflow-wrap:anywhere}
 .ribbed-page .hero-options small{line-height:1.5}
 @media(max-width:600px){.ribbed-page .production-photo>img{height:340px}.ribbed-page .production-photo__caption{inset:auto 12px 12px;padding:16px}}
