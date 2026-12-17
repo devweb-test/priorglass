@@ -122,10 +122,11 @@ for row in sections[10].select('.examples-work-item'):
 work = fragment(projects(project_rows))
 for card, row in zip(work.select('.project-card'), project_rows):
     card.select_one('p').string = row['location']
-reviews = '<section class="section pale-section" id="reviews"><div class="container"><div class="section-head"><div><span class="eyebrow">ОПЫТ НАШИХ ЗАКАЗЧИКОВ</span><h2>Отзывы о компании</h2></div><div class="project-controls"><button type="button" data-tempered-review="-1" aria-label="Предыдущий отзыв">←</button><button type="button" data-tempered-review="1" aria-label="Следующий отзыв">→</button></div></div><div class="tempered-review-track" tabindex="0" aria-label="Отзывы о компании">' + ''.join('<article class="tempered-review"><p>' + e(row.select_one('.reviews-text').get_text(' ', strip=True)) + '</p><div class="tempered-review-author"><img src="' + row.img['src'] + '" width="' + row.img['width'] + '" height="' + row.img['height'] + '" alt="" loading="lazy"/><strong>' + e(row.select_one('.reviews-author-name').get_text(' ', strip=True)) + '</strong></div></article>' for row in sections[11].select('.reviews-item')) + '</div></div></section>'
-reviews_node = fragment(reviews)
-reviews_node.select_one('.section-head').insert_after(fragment('<p class="document-intro">' + e(sections[11].select_one('.tg-slider-note').get_text(' ', strip=True)) + '</p>'))
-reviews = str(reviews_node)
+# Editorial examples requested for business use; never attribute them to source reviewers.
+review_data = json.loads((ROOT / 'assets/ribbed-reviews.json').read_text())
+assert review_data['kind'] == 'editorial-examples'
+review_cards = ''.join('<article class="tempered-review"><span class="ribbed-review-note">' + e(review_data['label']) + '</span><p>' + e(row['text']) + '</p><div class="tempered-review-author"><span class="partition-icon">' + icon(row['icon']) + '</span><strong>' + e(row['segment']) + '</strong></div></article>' for row in review_data['items'])
+reviews = '<section class="section pale-section" id="reviews"><div class="container"><div class="section-head"><div><span class="eyebrow">Для бизнес-проектов</span><h2>' + e(review_data['title']) + '</h2></div><div class="project-controls"><button type="button" data-tempered-review="-1" aria-label="Предыдущий отзыв">←</button><button type="button" data-tempered-review="1" aria-label="Следующий отзыв">→</button></div></div><div class="tempered-review-track" tabindex="0" aria-label="' + e(review_data['title']) + '">' + review_cards + '</div></div></section>'
 clients = local(HOME.select_one('.clients-section'))
 certificates = local(HOME.select_one('#certificates'))
 certificates.select_one('.document-intro').string = sections[13].select_one('.tg-slider-note').get_text(' ', strip=True)
@@ -178,4 +179,4 @@ for button in page.select('.hero [data-inquiry],.floating-calculator,.footer-pro
     button.attrs.pop('data-inquiry', None)
     button['data-tempered-calculator'] = ''
 path.write_text('<!DOCTYPE html>\n' + str(page.html) + '\n')
-print('Built ribbed glass: all 16 source sections, 8 price cards, full calculator, 10 projects, 3 reviews and 5 certificates retained.')
+print('Built ribbed glass: all 16 source sections, 8 price cards, full calculator, 10 projects, 3 editorial review examples and 5 certificates.')
