@@ -151,6 +151,7 @@ questions.select_one('.partition-questions-copy p').string = 'Задайте и�
 questions.select_one('textarea')['placeholder'] = 'Ваш вопрос об остеклении, профиле, размерах или монтаже'
 
 main = '<main id="main" data-page="osteklenie-zdanij">' + str(hero) + catalog + prices + profiles + related + thermal + applications + technology + str(projects) + str(certificates) + str(reviews) + str(process) + str(why) + calculator + str(clients) + str(questions) + '</main>'
+main = main.replace('м²', 'кв. м').replace('₽', 'руб.')
 head = deepcopy(HOME.head)
 head.title.string = 'Остекление зданий, цены на остекление фасада в Москве — Приоргласс'
 head.select_one('meta[name=description]')['content'] = 'Остекление зданий и фасадов в Москве: 10 видов систем, цены за м², проектирование, производство стекла и монтаж. Профильные системы, примеры работ и расчёт стоимости.'

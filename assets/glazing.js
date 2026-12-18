@@ -28,7 +28,7 @@
       'Тип профиля: ' + labels.profil_type[data.get('profil_type')],
       'Производитель: ' + manufacturer,
       'Тип здания: ' + labels.type_building[data.get('type_building')],
-      'Площадь остекления: ' + data.get('glass_area') + ' м²',
+      'Площадь остекления: ' + data.get('glass_area') + ' кв. м',
       'Монтажные работы: ' + labels.installation[data.get('installation')],
       '', 'Имя: ' + String(data.get('user_name')).trim(),
       'Телефон: ' + phone.value.trim()
