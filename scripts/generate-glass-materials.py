@@ -13,6 +13,9 @@ ZOOM='<span class="glass-material-zoom" aria-hidden="true"><svg class="icon" vie
 LEFT='<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m7-7-7 7 7 7"/></svg>'
 RIGHT='<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>'
 
+def visual_info(page,url):
+ return VISUALS.get('pageContent',{}).get(page['slug'],{}).get(url,VISUALS['content'][url])
+
 def photo_tag(info,alt,eager=False):
  return '<img src="../'+e(info['path'])+'" width="'+str(info['width'])+'" height="'+str(info['height'])+'" alt="'+e(alt)+'" loading="'+('eager' if eager else 'lazy')+'"'+(' fetchpriority="high"' if eager else '')+' decoding="async"/>'
 
@@ -32,7 +35,7 @@ def gallery_html(page,items=None,track_id='glass-material-track',captions=False)
 def body_html(html,page):
  node=fragment(html)
  def info_for(im):
-  info=deepcopy(VISUALS['content'][im['data-source-image']]);info['alt']=im.get('alt') or info.get('alt') or page['title'];return info
+  info=deepcopy(visual_info(page,im['data-source-image']));info['alt']=im.get('alt') or info.get('alt') or page['title'];return info
  def inline_photo(im):
   info=info_for(im);return fragment('<a class="glass-material-inline-photo" href="../'+e(info['path'])+'" data-gallery="'+e(page['slug'])+'" data-caption="'+e(info['alt'])+'" aria-label="Увеличить: '+e(info['alt'])+'">'+photo_tag(info,info['alt'])+'</a>').a
  if page.get('preserveSourceGalleries'):
@@ -82,7 +85,7 @@ def body_html(html,page):
   cols=max([sum(int(c.get('colspan',1)) for c in row.find_all(['td','th'],recursive=False)) for row in table.select('tr')],default=2)
   classes='product-price-table-wrap glass-material-table'+(' glass-material-table-wide' if cols>2 else '')
   legacy_anchor='priceGroup' not in page and not page.get('_price_added')
-  wrap=fragment('<div class="'+classes+'" data-columns="'+str(cols)+'"'+(' id="glass-prices"' if legacy_anchor else '')+(' tabindex="0" role="region" aria-label="Таблица: '+e(page['title'])+'"' if cols>2 else '')+'></div>').div;table.wrap(wrap);page['_price_added']=True
+  wrap=fragment('<div class="'+classes+'" data-columns="'+str(cols)+'"'+(' id="glass-prices"' if legacy_anchor or page.get('priceAnchorOnTable') and not page.get('_price_added') else '')+(' tabindex="0" role="region" aria-label="Таблица: '+e(page['title'])+'"' if cols>2 else '')+'></div>').div;table.wrap(wrap);page['_price_added']=True
  for a in node.select('a[href]'):
   href=a['href'];parts=urlsplit(href)
   if parts.fragment=='callback':
@@ -100,14 +103,14 @@ def build(page):
  fact_html='<ul class="clear-hero-facts">'+''.join('<li>'+icon(key)+'<span><span class="clear-hero-value">'+e(value)+'</span><small>'+e(label)+'</small></span></li>' for key,value,label in facts)+'</ul>'
  price_action='<a class="portfolio-intro-link" href="#glass-prices">Посмотреть цены</a>' if page.get('hasPrices',True) else '<button class="portfolio-intro-link glass-material-ask-price" type="button" data-inquiry="Узнать цены: '+e(page['title'])+'" aria-haspopup="dialog" aria-controls="inquiry-dialog">Узнать цены</button>'
  actions='<button class="button" type="button" data-inquiry="Расчёт стоимости: '+e(page['title'])+'">Рассчитать стоимость'+ARROW+'</button>'+price_action
- start=standard_hero(page['title'],'<p>'+e(page['lead'])+'</p>'+fact_html,photo_tag(photo,page['title'],True),eyebrow='Стекло от производителя',actions_html=actions,breadcrumb_items=[('../index.html','Главная'),('../steklo/index.html','Изготовление и продажа стекла'),('',page['title'])])
+ start=standard_hero(page['title'],'<p>'+e(page['lead'])+'</p>'+fact_html,photo_tag(photo,page['title'],True),eyebrow='Стекло от производителя',actions_html=actions,breadcrumb_items=page.get('breadcrumbItems') or [('../index.html','Главная'),('../steklo/index.html','Изготовление и продажа стекла'),('',page['title'])])
  groups=[];page['_price_added']=False;page['_gallery_added']=False;page['_gallery_items']=[];page['_gallery_sequence']=0
  for im in source.select('img[data-source-image]:not([data-glass-inline])'):
-  info=deepcopy(VISUALS['content'][im['data-source-image']]);info['alt']=im.get('alt') or info['alt'];page['_gallery_items'].append(info)
+  info=deepcopy(visual_info(page,im['data-source-image']));info['alt']=im.get('alt') or info['alt'];page['_gallery_items'].append(info)
  page['_gallery_items'].extend(VISUALS.get('galleryExtras',{}).get(slug,[]))
  page['_source_photo_count']=len(source.select('img[data-source-image]:not([data-glass-inline])'))
  for i,group in enumerate(page['groups']):
-  groups.append('<section class="section glass-material-section'+(' pale-section' if i%2 else '')+'"'+(' id="glass-prices"' if page.get('hasPrices') and page.get('priceGroup')==i else '')+'><div class="container">'+(heading(group['heading']) if group['heading'] else '')+'<div class="partition-copy glass-material-copy">'+body_html(group['html'],page)+'</div></div></section>')
+  groups.append('<section class="section glass-material-section'+(' pale-section' if i%2 else '')+'"'+(' id="glass-prices"' if page.get('hasPrices') and page.get('priceGroup')==i and not page.get('priceAnchorOnTable') else '')+'><div class="container">'+(heading(group['heading']) if group['heading'] else '')+'<div class="partition-copy glass-material-copy">'+body_html(group['html'],page)+'</div></div></section>')
  if not source.select_one('[data-glass-contact]'):groups.append('<section class="container glass-material-discuss">'+contacts('Расчёт стоимости: '+page['title'])+'</section>')
  why=str(local(HOME.select_one('#benefits')))
  question=deepcopy(PARTITIONS.select_one('#questions'));question.select_one('.partition-questions-copy p').string='Задайте их нашему специалисту!';question.select_one('textarea')['placeholder']='Ваш вопрос: '+page['title'].lower();question.form['data-subject']='Вопрос: '+page['title']

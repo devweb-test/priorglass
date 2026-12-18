@@ -6962,6 +6962,134 @@
         }
       ],
       "sourceSha256": "b6eb022915a6183b4c8f4486254f7e80a51d9d8d0c36ca78eba1fd6f74da71d3"
+    },
+    "tripleks-steklo/stratobel-stratobel/index.html": {
+      "source": "https://priorglass.ru/tripleks-steklo/stratobel-stratobel/",
+      "resolvedSource": "https://priorglass.ru/tripleks-steklo/stratobel-stratobel/",
+      "title": "Stratobel (стратобель) - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Stratobel (стратобель)"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/tripleks-steklo/stratobel-stratobel/"
+        },
+        {
+          "name": "description",
+          "content": "В данной статье Вы можете узнать про особенности качественного и популярного материала для различных сфер применения - стратобеля."
+        },
+        {
+          "name": "keywords",
+          "content": "Стратобель,stratobel,триплекс ПВБ,триплекс agc,нарезка триплекса"
+        }
+      ],
+      "sourceSha256": "7d0f559fa2f447e637284af53b36a68b7ed331510526c1c39bb64f4a5f281cde"
+    },
+    "tripleks-steklo/tripleks-s-plenkoj-sentryglas/index.html": {
+      "source": "https://priorglass.ru/tripleks-steklo/tripleks-s-plenkoj-sentryglas/",
+      "resolvedSource": "https://priorglass.ru/tripleks-steklo/tripleks-s-plenkoj-sentryglas/",
+      "title": "Триплекс с пленкой SentryGlas - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Триплекс с пленкой SentryGlas"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/tripleks-steklo/tripleks-s-plenkoj-sentryglas/"
+        },
+        {
+          "name": "description",
+          "content": "Если вам требуется стекло с высокими прочностными характеристиками, отличной прозрачностью и безопасностью – это триплекс с пленкой SentryGlas. Триплекс, в"
+        },
+        {
+          "name": "keywords",
+          "content": "Триплекс с пленкой sentryglas,триплекс Сентригласс,триплекс sentryglass,пленка sentryglass"
+        }
+      ],
+      "sourceSha256": "5c1aff51143b317702b4be5d386426a76ef53d46dfbfdedafe3eb856e6edab9a"
+    },
+    "tripleks-steklo/tripleks-s-plenkoj-stratophone/index.html": {
+      "source": "https://priorglass.ru/tripleks-steklo/tripleks-s-plenkoj-stratophone/",
+      "resolvedSource": "https://priorglass.ru/tripleks-steklo/tripleks-s-plenkoj-stratophone/",
+      "title": "Триплекс с пленкой Stratophone - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Триплекс с пленкой Stratophone"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/tripleks-steklo/tripleks-s-plenkoj-stratophone/"
+        },
+        {
+          "name": "description",
+          "content": "Купить триплекс с пленкой Stratophone. Европейский стандарт. Собственное производство, гибкие цены. Качественная звукоизоляция."
+        },
+        {
+          "name": "keywords",
+          "content": "Триплекс с пленкой stratophone,триплекс stratophone,триплекс Стратофон,стекла с пленкой stratophone"
+        }
+      ],
+      "sourceSha256": "316fb77d68f5f35960e17f70a3fbe07326e13735309bd07cdf0211b016fc7319"
+    },
+    "tripleks-steklo/chernyy-tripleks/index.html": {
+      "source": "https://priorglass.ru/tripleks-steklo/chernyy-tripleks/",
+      "resolvedSource": "https://priorglass.ru/tripleks-steklo/chernyy-tripleks/",
+      "title": "Черный триплекс - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Черный триплекс"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/tripleks-steklo/chernyy-tripleks/"
+        },
+        {
+          "name": "description",
+          "content": "В данной статье Вы можете узнать про то, каким образом изготавливается черный триплекс, и найти для себя наиболее подходящий вариант"
+        },
+        {
+          "name": "keywords",
+          "content": "Черное стекло,черный триплекс,стекло с черной пленкой,глянцевое черное стекло,заказать черное стекло"
+        }
+      ],
+      "sourceSha256": "0a4296d90c8758867283ee90e4cb6369aa76796be8a9cdfe90a6237ff3b2cc57"
     }
   }
 }

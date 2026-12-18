@@ -492,6 +492,30 @@
       "alt": "Образцы: Стекло для транспорта",
       "mode": "built-in image_gen generation",
       "prompt": "Use case: product-mockup. Asset type: wide 3:2 hero photograph for a premium architectural glass manufacturer website. Create photorealistic studio product photography of three laminated transportation glazing components: broad gently curved vehicle windscreen and two rectangular clear side-window panes, clean unbroken glass and subtle bonded edge layers. The visual series must match our transparent-glass template: clean pale icy-blue studio backdrop, reflective pale-blue surface, bright soft diffused daylight, slight natural teal-green glass edges, generous framing, three complete material samples in an elegant offset composition, one slightly angled to reveal its edge. Keep glass geometry and material physically plausible. High native resolution, ideally at least 1536px wide, refined realistic microdetail. No text, letters, numbers, logos, watermarks, diagrams, pictograms, collage, frames, concrete stand, people, shattered glass, fabricated performance ratings or certification badges. Do not depict an insulated double-glazing unit unless specifically requested. Subject: three laminated transportation glazing components: broad gently curved vehicle windscreen and two rectangular clear side-window panes, clean unbroken glass and subtle bonded edge layers."
+    },
+    "tripleks-steklo/stratobel-stratobel": {
+      "path": "assets/glass-materials/catalog/steklo-mnogoslojnoe-steklo-obrazcy.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Stratobel (стратобель)"
+    },
+    "tripleks-steklo/tripleks-s-plenkoj-sentryglas": {
+      "path": "assets/glass-materials/catalog/steklo-steklo-stratosafe-obrazcy.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Триплекс с пленкой SentryGlas"
+    },
+    "tripleks-steklo/tripleks-s-plenkoj-stratophone": {
+      "path": "assets/glass-materials/catalog/steklo-steklo-stratosafe-acoustic-obrazcy.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Триплекс с пленкой Stratophone"
+    },
+    "tripleks-steklo/chernyy-tripleks": {
+      "path": "assets/glass-materials/tripleks-steklo-chernyy-tripleks-obrazcy.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Черный триплекс"
     }
   },
   "content": {
@@ -2710,6 +2734,30 @@
       "bytes": 113486,
       "alt": "",
       "mode": "Original image, WebP conversion only"
+    },
+    "https://priorglass.ru/wp-content/uploads/tripleks-stratobel.jpg": {
+      "path": "assets/triplex/stratobel-hd.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "стекло стратобель",
+      "source": "https://priorglass.ru/wp-content/uploads/tripleks-stratobel.jpg",
+      "mode": "Existing high-resolution themed replacement from triplex catalogue"
+    },
+    "https://priorglass.ru/wp-content/uploads/tripleks-Sentryglas.jpg": {
+      "path": "assets/triplex/sentryglas-hd.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Стекло tripleks Sentryglas",
+      "source": "https://priorglass.ru/wp-content/uploads/tripleks-Sentryglas.jpg",
+      "mode": "Existing high-resolution themed replacement from triplex catalogue"
+    },
+    "https://priorglass.ru/wp-content/uploads/tripleks-Stratophone.jpg": {
+      "path": "assets/triplex/stratophone-hd.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "стекло tripleks Stratophone",
+      "source": "https://priorglass.ru/wp-content/uploads/tripleks-Stratophone.jpg",
+      "mode": "Existing high-resolution themed replacement from triplex catalogue"
     }
   },
   "galleryExtras": {
@@ -2856,6 +2904,62 @@
         "mode": "built-in image_gen generation",
         "prompt": "Use case: photorealistic-natural. Asset type: high-quality landscape 4:3 gallery photograph for a professional glass manufacturer website. Create a bright professional architectural-style detail photograph of clean glazing on a modern bus, broad transparent side window and gentle reflections, no people, logos, route text or vehicle license plates. Calm cool neutral palette with pale blue and soft white, clean realistic materials, high native detail, at least 1536px wide if possible. No captions, words, letters, numbers, logos, watermark, collage or artificial infographic overlays. No unsupported performance or certification claims. Glass must be the main subject."
       }
+    ],
+    "tripleks-steklo/stratobel-stratobel": [
+      {
+        "path": "assets/glass-materials/catalog/steklo-mnogoslojnoe-steklo-obrazcy.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Образцы: Stratobel (стратобель)"
+      },
+      {
+        "path": "assets/triplex/application-construction-hd.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Пример применения: Stratobel (стратобель)"
+      }
+    ],
+    "tripleks-steklo/tripleks-s-plenkoj-sentryglas": [
+      {
+        "path": "assets/glass-materials/catalog/steklo-steklo-stratosafe-obrazcy.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Образцы: Триплекс с пленкой SentryGlas"
+      },
+      {
+        "path": "assets/triplex/application-construction-hd.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Пример применения: Триплекс с пленкой SentryGlas"
+      }
+    ],
+    "tripleks-steklo/tripleks-s-plenkoj-stratophone": [
+      {
+        "path": "assets/glass-materials/catalog/steklo-steklo-stratosafe-acoustic-obrazcy.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Образцы: Триплекс с пленкой Stratophone"
+      },
+      {
+        "path": "assets/triplex/application-design-hd.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Пример применения: Триплекс с пленкой Stratophone"
+      }
+    ],
+    "tripleks-steklo/chernyy-tripleks": [
+      {
+        "path": "assets/glass-materials/tripleks-steklo-chernyy-tripleks-obrazcy.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Образцы: Черный триплекс"
+      },
+      {
+        "path": "assets/glass-materials/tripleks-steklo-chernyy-tripleks-primenenie.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Пример применения: Черный триплекс"
+      }
     ]
   },
   "galleryFillers": {
@@ -2868,5 +2972,17 @@
         "mode": "Reuse of existing thematic catalogue photograph"
       }
     ]
+  },
+  "pageContent": {
+    "tripleks-steklo/chernyy-tripleks": {
+      "https://priorglass.ru/wp-content/uploads/tripleks-black.jpg": {
+        "path": "assets/triplex/black-triplex-hd.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "черный триплекс",
+        "source": "https://priorglass.ru/wp-content/uploads/tripleks-black.jpg",
+        "mode": "Existing high-resolution themed replacement from triplex catalogue"
+      }
+    }
   }
 }
