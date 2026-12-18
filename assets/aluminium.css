@@ -9,7 +9,7 @@
 .aluminium-page .aluminium-thermal-copy .visual-h3{font-size:28px;line-height:1.35;margin:0}
 .aluminium-page .aluminium-thermal-copy p{font-size:17px;line-height:1.8;color:var(--muted);margin:0}
 .aluminium-page .aluminium-thermal-copy .portfolio-intro-link{margin-top:auto}
-.aluminium-page .aluminium-windows{margin-top:32px}
+.aluminium-page .aluminium-windows{margin-top:32px;grid-template-columns:repeat(3,minmax(0,1fr))}
 .aluminium-page .aluminium-window-photo{background:#eefaff}
 .aluminium-page .aluminium-window-photo img{object-fit:contain}
 .aluminium-page .aluminium-profile-grid{align-items:start}
@@ -67,3 +67,5 @@
 .aluminium-page .aluminium-properties td{font-size:15px;line-height:1.5;font-weight:600;color:#123e4d}
 .aluminium-page .aluminium-profile-tabs ul{margin-block:0;padding-top:5px}
 @media(max-width:760px){.aluminium-page .aluminium-thermal-photo{min-height:280px}.aluminium-page .aluminium-thermal-symbol{width:48px;height:48px;top:20px;right:20px}.aluminium-page .aluminium-profile-photo{height:260px}}
+@media(max-width:1000px){.aluminium-page .aluminium-windows{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.aluminium-page .aluminium-windows{grid-template-columns:minmax(0,1fr)}}
