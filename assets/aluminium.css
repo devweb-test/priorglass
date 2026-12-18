@@ -48,6 +48,7 @@
 .aluminium-page .aluminium-thermal-warm .aluminium-thermal-symbol{color:#a46b1f}
 .aluminium-page .aluminium-thermal-symbol svg{width:32px;height:32px}
 .aluminium-page .aluminium-profile{box-shadow:0 6px 24px #12627c0b}
+.aluminium-page .aluminium-profile:hover{box-shadow:0 12px 32px #087e9b22}
 .aluminium-page .aluminium-profile-photo{height:260px;background:#f0f9fd;cursor:default}
 .aluminium-page .aluminium-profile-photo img{max-height:220px;mix-blend-mode:multiply}
 .aluminium-page .aluminium-window-photo,.aluminium-page .aluminium-application-photo{cursor:default}
