@@ -11,7 +11,7 @@
 .aluminium-page .aluminium-thermal-copy .portfolio-intro-link{margin-top:auto}
 .aluminium-page .aluminium-windows{margin-top:32px;grid-template-columns:repeat(3,minmax(0,1fr))}
 .aluminium-page .aluminium-window-photo{background:#eefaff}
-.aluminium-page .aluminium-window-photo img{object-fit:contain}
+.aluminium-page .aluminium-window-photo img{display:block;width:100%;height:100%;object-fit:cover}
 .aluminium-page .aluminium-profile-grid{align-items:start}
 .aluminium-page .aluminium-profile-photo{display:flex;justify-content:center;align-items:center;background:#fff;height:230px;padding:24px;aspect-ratio:auto}
 .aluminium-page .aluminium-profile-photo img{width:auto;max-width:100%;height:auto;max-height:190px;object-fit:contain}
