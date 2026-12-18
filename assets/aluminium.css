@@ -1,0 +1,38 @@
+/* Source-specific aluminium content uses the glazing page's common components. */
+.aluminium-page .aluminium-intro{max-width:1250px;margin-bottom:32px}
+.aluminium-page .aluminium-thermal-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-block:32px}
+.aluminium-page .aluminium-thermal{display:flex;flex-direction:column;background:#fff;border-radius:26px;overflow:hidden;box-shadow:0 4px 15px #12627c03;transition:box-shadow .25s,transform .25s}
+.aluminium-page .aluminium-thermal:hover{transform:translateY(-3px);box-shadow:0 12px 25px #12627c10}
+.aluminium-page .aluminium-thermal-photo{display:flex;justify-content:center;align-items:center;padding:30px;background:#eefaff;min-height:290px}
+.aluminium-page .aluminium-thermal-photo img{width:auto;max-width:100%;height:260px;object-fit:contain;mix-blend-mode:multiply}
+.aluminium-page .aluminium-thermal-copy{padding:30px;display:flex;flex-direction:column;gap:20px;flex:1}
+.aluminium-page .aluminium-thermal-copy .visual-h3{font-size:28px;line-height:1.35;margin:0}
+.aluminium-page .aluminium-thermal-copy p{font-size:17px;line-height:1.8;color:var(--muted);margin:0}
+.aluminium-page .aluminium-thermal-copy .portfolio-intro-link{margin-top:auto}
+.aluminium-page .aluminium-windows{margin-top:32px}
+.aluminium-page .aluminium-window-photo{background:#eefaff}
+.aluminium-page .aluminium-window-photo img{object-fit:contain}
+.aluminium-page .aluminium-profile-grid{align-items:start}
+.aluminium-page .aluminium-profile-photo{display:flex;justify-content:center;align-items:center;background:#fff;height:230px;padding:24px;aspect-ratio:auto}
+.aluminium-page .aluminium-profile-photo img{width:auto;max-width:100%;height:auto;max-height:190px;object-fit:contain}
+.aluminium-page .aluminium-profile .visual-h3{min-height:0}
+.aluminium-page .aluminium-profile .partition-type-copy{gap:20px}
+.aluminium-page .aluminium-profile .partition-more{width:100%;min-width:0;margin:0}
+.aluminium-page .aluminium-profile summary{font-size:16px;line-height:1.5;overflow-wrap:anywhere}
+.aluminium-page .aluminium-properties{width:100%;border-collapse:collapse;font-size:14px;line-height:1.6;table-layout:fixed;margin:18px 0 24px}
+.aluminium-page .aluminium-properties :is(th,td){padding:11px 6px;border-bottom:1px solid #d5e9f1;vertical-align:top;overflow-wrap:anywhere;text-align:left}
+.aluminium-page .aluminium-properties th{width:52%;font-weight:500;color:var(--muted)}
+.aluminium-page .aluminium-profile .partition-more-copy .visual-h3{font-size:18px;margin-block:20px 12px}
+.aluminium-page .aluminium-profile .partition-more-copy ul{font-size:14px;line-height:1.8}
+.aluminium-page .aluminium-application-grid{margin-top:32px}
+.aluminium-page .aluminium-application{display:flex;flex-direction:column;align-items:stretch;padding:0;gap:0;overflow:hidden;background:#fff}
+.aluminium-page .aluminium-application .aluminium-application-photo{display:block;width:100%;aspect-ratio:1.5;overflow:hidden}
+.aluminium-page .aluminium-application img{width:100%;height:100%;object-fit:cover}
+.aluminium-page .aluminium-application .visual-h3{padding:25px;margin:0;font-size:20px;line-height:1.5}
+.aluminium-page .aluminium-application-list{margin-top:28px}
+.aluminium-page .aluminium-advantages .partition-feature{display:flex;flex-direction:column;gap:20px}
+.aluminium-page .aluminium-advantages .partition-feature p{font-size:17px;line-height:1.75;color:var(--ink);margin:0}
+.aluminium-page #aluminium-profiles h2{overflow-wrap:anywhere;hyphens:auto}
+.aluminium-page #aluminium-prices{scroll-margin-top:200px}
+@media(max-width:1000px){.aluminium-page .aluminium-thermal-copy .visual-h3{font-size:25px}.aluminium-page .aluminium-thermal-copy{padding:25px}}
+@media(max-width:760px){.aluminium-page .aluminium-thermal-grid{grid-template-columns:1fr}.aluminium-page .aluminium-thermal-photo{min-height:260px;padding:22px}.aluminium-page .aluminium-thermal-photo img{height:220px}.aluminium-page .aluminium-thermal-copy{padding:25px}.aluminium-page #aluminium-prices{scroll-margin-top:190px}}

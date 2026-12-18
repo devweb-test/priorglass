@@ -1,0 +1,678 @@
+{
+  "slug": "osteklenie-zdanij/alyuminievoe-osteklenie",
+  "source": "https://priorglass.ru/osteklenie-zdanij/alyuminievoe-osteklenie/",
+  "title": "Алюминиевое остекление",
+  "intro": [
+    "<p>Алюминиевое остекление предполагает использование рамных конструкций, каркас которых выполнен из металлического профиля и заполнен стеклянными полотнами. Сегодня это популярный способ защиты балкона или лоджии от осадков и температурных перепадов, а также обеспечения естественного освещения. Данная система позволяет с легкостью застеклять объекты любой сложности и различных форм.</p>",
+    "<p>Для создания рам используется легкий и довольно тонкий алюминиевый профиль, позволяющий максимально сохранить обзор. Внутри него предусмотрены технологические пустоты, в которые при необходимости помещают термовставки. Для защиты от внешних факторов и механических повреждений профиль подвергается эмалировки или анодированию. Остекление алюминием выглядит современно и лаконично, не перегружает основание балкона и позволяет сэкономить пространство.</p>"
+  ],
+  "priceTitle": "Цена на алюминиевое остекление",
+  "priceIntro": "<p>Цена на алюминиевое остекление является еще одним преимуществом данного способа оформления балконов. Оно значительно дешевле пластиковых аналогов. Кроме того, в компании «Приоргласс» налажено собственное производство алюминиевых конструкций, что позволяет нам реализовывать их без посреднических наценок.</p>",
+  "types": [
+    {
+      "title": "Холодное остекление алюминиевым профилем",
+      "description": "Вариант, подходящий для неотапливаемых помещений и объектов — беседок, складов, автомобильных боксов, террас и пр. В зданиях с отоплением такие конструкции применяются для застекления балконов и лоджий, создания перегородок. В числе преимуществ систем данного типа — невысокая цена, надежная защита помещения от факторов окружающей среды.",
+      "href": "https://priorglass.ru/osteklenie-zdanij/alyuminievoe-osteklenie/holodnoe/",
+      "photo": {
+        "source": "https://priorglass.ru/wp-content/themes/priorglass/images/holodnoe-osteklenie-alyuminievym-profilem.png",
+        "path": "assets/aluminium/holodnoe-osteklenie-alyuminievym-profilem.webp",
+        "alt": "Холодное остекление алюминиевым профилем",
+        "width": 500,
+        "height": 450,
+        "mode": "Lossless source conversion; no geometry or colour changes"
+      }
+    },
+    {
+      "title": "Теплое остекление алюминиевым профилем",
+      "description": "Отличается от предыдущего вида термовставками внутри профиля, позволяющими обеспечить высокую степень теплосбережения в помещении. Такие конструкции прочны, надежны, устойчивы к резким температурным перепадам, долговечны. Затраты на их приобретение несколько выше расходов на холодные системы.",
+      "href": "https://priorglass.ru/osteklenie-zdanij/alyuminievoe-osteklenie/teploe/",
+      "photo": {
+        "source": "https://priorglass.ru/wp-content/themes/priorglass/images/teploe-osteklenie-alyuminievym-profilem.png",
+        "path": "assets/aluminium/teploe-osteklenie-alyuminievym-profilem.webp",
+        "alt": "Теплое остекление алюминиевым профилем",
+        "width": 500,
+        "height": 450,
+        "mode": "Lossless source conversion; no geometry or colour changes"
+      }
+    }
+  ],
+  "windows": [
+    {
+      "title": "Двухстворчатое окно",
+      "price": "от 15 000 руб.",
+      "photo": {
+        "source": "https://priorglass.ru/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/window-dvuhst.png",
+        "path": "assets/aluminium/window-dvuhst.webp",
+        "alt": "Двухстворчатое окно с алюминиевым профилем",
+        "width": 195,
+        "height": 193,
+        "mode": "Lossless source conversion; no geometry or colour changes"
+      }
+    },
+    {
+      "title": "Трехстворчатое окно",
+      "price": "от 23 000 руб.",
+      "photo": {
+        "source": "https://priorglass.ru/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/window-trehst.png",
+        "path": "assets/aluminium/window-trehst.webp",
+        "alt": "Трехстворчатое окно с алюминиевым профилем",
+        "width": 245,
+        "height": 163,
+        "mode": "Lossless source conversion; no geometry or colour changes"
+      }
+    },
+    {
+      "title": "П-образный балкон",
+      "price": "от 18 000 руб.",
+      "photo": {
+        "source": "https://priorglass.ru/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/p-obrazniy.png",
+        "path": "assets/aluminium/p-obrazniy.webp",
+        "alt": "Остекление П-образного балкона",
+        "width": 235,
+        "height": 197,
+        "mode": "Lossless source conversion; no geometry or colour changes"
+      }
+    },
+    {
+      "title": "Угловой балкон",
+      "price": "от 15 000 руб.",
+      "photo": {
+        "source": "https://priorglass.ru/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/uglovoy-balkon.png",
+        "path": "assets/aluminium/uglovoy-balkon.webp",
+        "alt": "Остекление углового балкона алюминиевым профилем",
+        "width": 222,
+        "height": 205,
+        "mode": "Lossless source conversion; no geometry or colour changes"
+      }
+    },
+    {
+      "title": "Лоджия",
+      "price": "от 23 000 руб.",
+      "photo": {
+        "source": "https://priorglass.ru/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/lodzhiya.png",
+        "path": "assets/aluminium/lodzhiya.webp",
+        "alt": "Остекление лоджии алюминиевым профилем",
+        "width": 248,
+        "height": 177,
+        "mode": "Lossless source conversion; no geometry or colour changes"
+      }
+    },
+    {
+      "title": "Балкон типа \"Каблук\"",
+      "price": "от 18 000 руб.",
+      "photo": {
+        "source": "https://priorglass.ru/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/balkon-kabluk.png",
+        "path": "assets/aluminium/balkon-kabluk.webp",
+        "alt": "Остекление балкона типа \"Каблук",
+        "width": 275,
+        "height": 212,
+        "mode": "Lossless source conversion; no geometry or colour changes"
+      }
+    }
+  ],
+  "profileTitle": "Цена на остекление алюминиевым профилем: дополнительные факторы",
+  "profileIntro": [
+    "<p>Цена остекления алюминиевым профилем формируется также с учетом следующих факторов: габариты конструкции, тип стеклопакетов и комплектующих, тип расходных материалов, сложность монтажа. Также учитываются затраты на разработку проекта.</p>",
+    "<p>Стоит заметить, что выгодная цена на алюминиевое остекление в Москве отличает компанию «Приоргласс» от других предложений на рынке. У нас вы можете выбрать несколько вариантов профилей, характеристики и ориентировочная стоимость каждого из них указаны ниже.</p>"
+  ],
+  "profiles": [
+    {
+      "title": "AGS",
+      "price": "Цена от 8 000 руб.",
+      "photo": {
+        "source": "https://priorglass.ru/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/ags.png",
+        "path": "assets/aluminium/ags.webp",
+        "alt": "остекление алюминиевым профилем AGS",
+        "width": 170,
+        "height": 177,
+        "mode": "Lossless source conversion; no geometry or colour changes"
+      },
+      "properties": [
+        [
+          "Тип профиля",
+          "теплый, холодный"
+        ],
+        [
+          "Ширина профиля",
+          "от 50 мм"
+        ],
+        [
+          "Толщина стеклопакета",
+          "2-46 мм"
+        ],
+        [
+          "Звукоизоляция",
+          "32 дБ"
+        ],
+        [
+          "Теплоизоляция",
+          "от 0,56"
+        ],
+        [
+          "Воздухонепроницаемость",
+          "класс А"
+        ],
+        [
+          "Влагонепроницаемость",
+          "класс А"
+        ]
+      ],
+      "advantages": [
+        "Высокая теплоизоляция",
+        "Сложные и нестандартные формы конструкций",
+        "Надежность и готовность к интенсивным нагрузкам",
+        "Простая эксплуатация и уход",
+        "Различные варианты заполнения - стеклопакеты, сендвич-панели",
+        "Возможность получить любой цвет конструкции"
+      ]
+    },
+    {
+      "title": "Schuco",
+      "price": "Цена от 25 000 руб.",
+      "photo": {
+        "source": "https://priorglass.ru/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/Schuco.png",
+        "path": "assets/aluminium/schuco.webp",
+        "alt": "остекление алюминиевым профилем Schuco",
+        "width": 193,
+        "height": 192,
+        "mode": "Lossless source conversion; no geometry or colour changes"
+      },
+      "properties": [
+        [
+          "Тип профиля",
+          "теплый, холодный"
+        ],
+        [
+          "Ширина профиля",
+          "от 30 мм"
+        ],
+        [
+          "Толщина стеклопакета",
+          "4-70 мм"
+        ],
+        [
+          "Звукоизоляция",
+          "49 дБ"
+        ],
+        [
+          "Теплоизоляция",
+          "от 0,64"
+        ],
+        [
+          "Воздухонепроницаемость",
+          "класс А"
+        ],
+        [
+          "Влагонепроницаемость",
+          "класс А"
+        ]
+      ],
+      "advantages": [
+        "Высокая теплоизоляция",
+        "Сложные и нестандартные формы конструкций",
+        "Надежность и готовность к интенсивным нагрузкам",
+        "Простая эксплуатация и уход",
+        "Различные варианты заполнения - стеклопакеты, сендвич-панели",
+        "Возможность получить любой цвет конструкции"
+      ]
+    },
+    {
+      "title": "Сиал",
+      "price": "Цена от 6 200 руб.",
+      "photo": {
+        "source": "https://priorglass.ru/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/Sial.png",
+        "path": "assets/aluminium/sial.webp",
+        "alt": "остекление алюминиевым профилем Сиал",
+        "width": 168,
+        "height": 153,
+        "mode": "Lossless source conversion; no geometry or colour changes"
+      },
+      "properties": [
+        [
+          "Тип профиля",
+          "теплый, холодный"
+        ],
+        [
+          "Ширина профиля",
+          "24 мм"
+        ],
+        [
+          "Толщина стеклопакета",
+          "24-32 мм"
+        ],
+        [
+          "Звукоизоляция",
+          "27 дБ"
+        ],
+        [
+          "Теплоизоляция",
+          "от 2,54"
+        ],
+        [
+          "Воздухонепроницаемость",
+          "класс А"
+        ],
+        [
+          "Влагонепроницаемость",
+          "класс А"
+        ]
+      ],
+      "advantages": [
+        "Высокая теплоизоляция",
+        "Сложные и нестандартные формы конструкций",
+        "Надежность и готовность к интенсивным нагрузкам",
+        "Простая эксплуатация и уход",
+        "Различные варианты заполнения - стеклопакеты, сендвич-панели",
+        "Возможность получить любой цвет конструкции"
+      ]
+    },
+    {
+      "title": "Vidnal",
+      "price": "Цена от 6 400 руб.",
+      "photo": {
+        "source": "https://priorglass.ru/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/Vidnal.png",
+        "path": "assets/aluminium/vidnal.webp",
+        "alt": "остекление алюминиевым профилем Vidnal",
+        "width": 175,
+        "height": 175,
+        "mode": "Lossless source conversion; no geometry or colour changes"
+      },
+      "properties": [
+        [
+          "Тип профиля",
+          "теплый, холодный"
+        ],
+        [
+          "Ширина профиля",
+          "60 мм"
+        ],
+        [
+          "Толщина стеклопакета",
+          "42-49 мм"
+        ],
+        [
+          "Звукоизоляция",
+          "40 дБ"
+        ],
+        [
+          "Теплоизоляция",
+          "от 1,03"
+        ],
+        [
+          "Воздухонепроницаемость",
+          "класс А"
+        ],
+        [
+          "Влагонепроницаемость",
+          "класс А"
+        ]
+      ],
+      "advantages": [
+        "Высокая теплоизоляция",
+        "Сложные и нестандартные формы конструкций",
+        "Надежность и готовность к интенсивным нагрузкам",
+        "Простая эксплуатация и уход",
+        "Различные варианты заполнения - стеклопакеты, сендвич-панели",
+        "Возможность получить любой цвет конструкции"
+      ]
+    },
+    {
+      "title": "Krauss",
+      "price": "Цена от 6 000 руб.",
+      "photo": {
+        "source": "https://priorglass.ru/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/Krauss.png",
+        "path": "assets/aluminium/krauss.webp",
+        "alt": "остекление алюминиевым профилем Krauss",
+        "width": 101,
+        "height": 136,
+        "mode": "Lossless source conversion; no geometry or colour changes"
+      },
+      "properties": [
+        [
+          "Тип профиля",
+          "теплый, холодный"
+        ],
+        [
+          "Ширина профиля",
+          "45 мм"
+        ],
+        [
+          "Толщина стеклопакета",
+          "1-92 мм"
+        ],
+        [
+          "Звукоизоляция",
+          "40 дБ"
+        ],
+        [
+          "Теплоизоляция",
+          "от 2,46"
+        ],
+        [
+          "Воздухонепроницаемость",
+          "класс А"
+        ],
+        [
+          "Влагонепроницаемость",
+          "класс А"
+        ]
+      ],
+      "advantages": [
+        "Высокая теплоизоляция",
+        "Сложные и нестандартные формы конструкций",
+        "Надежность и готовность к интенсивным нагрузкам",
+        "Простая эксплуатация и уход",
+        "Различные варианты заполнения - стеклопакеты, сендвич-панели",
+        "Возможность получить любой цвет конструкции"
+      ]
+    },
+    {
+      "title": "Татпроф",
+      "price": "Цена от 6 800 руб.",
+      "photo": {
+        "source": "https://priorglass.ru/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/Tatprof.png",
+        "path": "assets/aluminium/tatprof.webp",
+        "alt": "остекление алюминиевым профилем Татпроф",
+        "width": 160,
+        "height": 160,
+        "mode": "Lossless source conversion; no geometry or colour changes"
+      },
+      "properties": [
+        [
+          "Тип профиля",
+          "теплый, холодный"
+        ],
+        [
+          "Ширина профиля",
+          "22 мм"
+        ],
+        [
+          "Толщина стеклопакета",
+          "24-78 мм"
+        ],
+        [
+          "Звукоизоляция",
+          "39 дБ"
+        ],
+        [
+          "Теплоизоляция",
+          "от 1,64"
+        ],
+        [
+          "Воздухонепроницаемость",
+          "класс А"
+        ],
+        [
+          "Влагонепроницаемость",
+          "класс А"
+        ]
+      ],
+      "advantages": [
+        "Высокая теплоизоляция",
+        "Сложные и нестандартные формы конструкций",
+        "Надежность и готовность к интенсивным нагрузкам",
+        "Простая эксплуатация и уход",
+        "Различные варианты заполнения - стеклопакеты, сендвич-панели",
+        "Возможность получить любой цвет конструкции"
+      ]
+    },
+    {
+      "title": "Alutech",
+      "price": "Цена от 7 800 руб.",
+      "photo": {
+        "source": "https://priorglass.ru/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/Alutech.png",
+        "path": "assets/aluminium/alutech.webp",
+        "alt": "остекление алюминиевым профилем Alutech",
+        "width": 168,
+        "height": 153,
+        "mode": "Lossless source conversion; no geometry or colour changes"
+      },
+      "properties": [
+        [
+          "Тип профиля",
+          "теплый, холодный"
+        ],
+        [
+          "Ширина профиля",
+          "43 мм"
+        ],
+        [
+          "Толщина стеклопакета",
+          "24-72 мм"
+        ],
+        [
+          "Звукоизоляция",
+          "43 дБ"
+        ],
+        [
+          "Теплоизоляция",
+          "от 1"
+        ],
+        [
+          "Воздухонепроницаемость",
+          "класс А"
+        ],
+        [
+          "Влагонепроницаемость",
+          "класс А"
+        ]
+      ],
+      "advantages": [
+        "Высокая теплоизоляция",
+        "Сложные и нестандартные формы конструкций",
+        "Надежность и готовность к интенсивным нагрузкам",
+        "Простая эксплуатация и уход",
+        "Различные варианты заполнения - стеклопакеты, сендвич-панели",
+        "Возможность получить любой цвет конструкции"
+      ]
+    },
+    {
+      "title": "Realit",
+      "price": "Цена от 7 000 руб.",
+      "photo": {
+        "source": "https://priorglass.ru/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/Realit.png",
+        "path": "assets/aluminium/realit.webp",
+        "alt": "остекление алюминиевым профилем Realit",
+        "width": 115,
+        "height": 159,
+        "mode": "Lossless source conversion; no geometry or colour changes"
+      },
+      "properties": [
+        [
+          "Тип профиля",
+          "теплый, холодный"
+        ],
+        [
+          "Ширина профиля",
+          "79 мм"
+        ],
+        [
+          "Толщина стеклопакета",
+          "4-71 мм"
+        ],
+        [
+          "Звукоизоляция",
+          "39 дБ"
+        ],
+        [
+          "Теплоизоляция",
+          "от 0,35"
+        ],
+        [
+          "Воздухонепроницаемость",
+          "класс А"
+        ],
+        [
+          "Влагонепроницаемость",
+          "класс А"
+        ]
+      ],
+      "advantages": [
+        "Высокая теплоизоляция",
+        "Сложные и нестандартные формы конструкций",
+        "Надежность и готовность к интенсивным нагрузкам",
+        "Простая эксплуатация и уход",
+        "Различные варианты заполнения - стеклопакеты, сендвич-панели",
+        "Возможность получить любой цвет конструкции"
+      ]
+    },
+    {
+      "title": "Mastech",
+      "price": "Цена от 6 100 руб.",
+      "photo": {
+        "source": "https://priorglass.ru/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/mastech.png",
+        "path": "assets/aluminium/mastech.webp",
+        "alt": "остекление алюминиевым профилем Mastech",
+        "width": 100,
+        "height": 183,
+        "mode": "Lossless source conversion; no geometry or colour changes"
+      },
+      "properties": [
+        [
+          "Тип профиля",
+          "теплый, холодный"
+        ],
+        [
+          "Ширина профиля",
+          "44 мм"
+        ],
+        [
+          "Толщина стеклопакета",
+          "20-46 мм"
+        ],
+        [
+          "Звукоизоляция",
+          "31 дБ"
+        ],
+        [
+          "Теплоизоляция",
+          "от 0,65"
+        ],
+        [
+          "Воздухонепроницаемость",
+          "класс А"
+        ],
+        [
+          "Влагонепроницаемость",
+          "класс А"
+        ]
+      ],
+      "advantages": [
+        "Высокая теплоизоляция",
+        "Сложные и нестандартные формы конструкций",
+        "Надежность и готовность к интенсивным нагрузкам",
+        "Простая эксплуатация и уход",
+        "Различные варианты заполнения - стеклопакеты, сендвич-панели",
+        "Возможность получить любой цвет конструкции"
+      ]
+    }
+  ],
+  "applicationTitle": "Применение остекления алюминиевым профилем",
+  "applicationIntro": "<p>Остекление алюминиевым профилем применяется при строительстве и оформлении:</p>",
+  "applicationList": "<ul>\n<li>частных коттеджей;</li>\n<li>многоэтажных жилых домов;</li>\n<li>торговых центров, кинотеатров, спортивных комплексов и других зданий общественного назначения;</li>\n<li>социальных объектов: школ, университетов и пр.;</li>\n<li>террас, беседок;</li>\n<li>подземных и наземных переходов;</li>\n<li>помещений промышленного назначения;</li>\n<li>оранжерей, зимних садов.</li>\n</ul>",
+  "applicationAfter": "<p>Изготовление алюминиевых конструкций с помощью современных технологий позволяет создавать легкие и прочные системы для указанных выше объектов. Это могут быть рамы, перегородки, тамбуры, входные группы, прозрачные кровли, фасады и т. д. </p>",
+  "applications": [
+    {
+      "title": "жилых домов, в т.ч. многоэтажных;",
+      "photo": {
+        "source": "https://priorglass.ru/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/homes.png",
+        "path": "assets/aluminium/homes.webp",
+        "alt": "алюминиевое остекление домов",
+        "width": 215,
+        "height": 120,
+        "mode": "Lossless source conversion; no geometry or colour changes"
+      }
+    },
+    {
+      "title": "зданий общественного назначения(ТРЦ, спортивные комплексы)",
+      "photo": {
+        "source": "https://priorglass.ru/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/ofice.png",
+        "path": "assets/aluminium/ofice.webp",
+        "alt": "алюминиевое остекление зданий",
+        "width": 215,
+        "height": 120,
+        "mode": "Lossless source conversion; no geometry or colour changes"
+      }
+    },
+    {
+      "title": "производственных и складских площадок;",
+      "photo": {
+        "source": "https://priorglass.ru/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/promishlennie.png",
+        "path": "assets/aluminium/promishlennie.webp",
+        "alt": "алюминиевое остекление складских площадок",
+        "width": 215,
+        "height": 120,
+        "mode": "Lossless source conversion; no geometry or colour changes"
+      }
+    },
+    {
+      "title": "террас, беседок, лоджий;",
+      "photo": {
+        "source": "https://priorglass.ru/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/terrasa.png",
+        "path": "assets/aluminium/terrasa.webp",
+        "alt": "алюминиевое остекление террас",
+        "width": 212,
+        "height": 120,
+        "mode": "Lossless source conversion; no geometry or colour changes"
+      }
+    },
+    {
+      "title": "зимних садов, оранжерей;",
+      "photo": {
+        "source": "https://priorglass.ru/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/sadi.png",
+        "path": "assets/aluminium/sadi.webp",
+        "alt": "алюминиевое остекление зимних садов",
+        "width": 211,
+        "height": 118,
+        "mode": "Lossless source conversion; no geometry or colour changes"
+      }
+    },
+    {
+      "title": "витрин, эркеров, куполов;",
+      "photo": {
+        "source": "https://priorglass.ru/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/vitrini.png",
+        "path": "assets/aluminium/vitrini.webp",
+        "alt": "алюминиевое остекление витрин",
+        "width": 211,
+        "height": 117,
+        "mode": "Lossless source conversion; no geometry or colour changes"
+      }
+    },
+    {
+      "title": "инерьеров в офисах — конструкции используют в качестве перегородок.",
+      "photo": {
+        "source": "https://priorglass.ru/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/intereri.png",
+        "path": "assets/aluminium/intereri.webp",
+        "alt": "алюминиевое остекление инерьеров",
+        "width": 211,
+        "height": 117,
+        "mode": "Lossless source conversion; no geometry or colour changes"
+      }
+    }
+  ],
+  "advantageTitle": "Преимущества алюминиевого остекления",
+  "advantageIntro": "<p>Алюминиевое остекление — это оптимальное соотношения качества материалов, доступной стоимости и функциональности. В числе его преимуществ:</p>",
+  "advantages": [
+    "универсальность — системы подходят и для объектов с малой площадью, и для панорамного остекления;",
+    "экологическая безопасность — в составе алюминия не содержится вредных веществ;",
+    "пластичность материала — это дает возможность изготавливать рамы любых форм;",
+    "стойкость к температурным перепадам — эксплуатационные характеристики сохраняются при диапазоне от – 60 до + 90 °С;",
+    "малый вес — системы подходят даже для домов старой постройки;",
+    "высокие антикоррозийные характеристики и невосприимчивость к факторам окружающей среды;",
+    "прочность и долговечность;",
+    "высокая скорость монтажа — сборка модулей производится на месте установки."
+  ],
+  "relatedTitle": "Алюминиевое остекление",
+  "related": [
+    {
+      "title": "Алюминиевое витражное остекление",
+      "href": "https://priorglass.ru/osteklenie-zdanij/alyuminievoe-osteklenie/vitrazhnoe/"
+    },
+    {
+      "title": "Конструкции из алюминиевого профиля",
+      "href": "https://priorglass.ru/osteklenie-zdanij/konstruktsii-s-alyuminievym-profilem/"
+    }
+  ],
+  "sourceCoreHtml": "<div class=\"alyuminievoe-osteklenie\" id=\"page-11855 alyuminievoe-osteklenie\">\n<section class=\"wrapper common-info\">\n<h1>Алюминиевое остекление</h1>\n<p>Алюминиевое остекление предполагает использование рамных конструкций, каркас которых выполнен из металлического профиля и заполнен стеклянными полотнами. Сегодня это популярный способ защиты балкона или лоджии от осадков и температурных перепадов, а также обеспечения естественного освещения. Данная система позволяет с легкостью застеклять объекты любой сложности и различных форм.</p>\n<p>Для создания рам используется легкий и довольно тонкий алюминиевый профиль, позволяющий максимально сохранить обзор. Внутри него предусмотрены технологические пустоты, в которые при необходимости помещают термовставки. Для защиты от внешних факторов и механических повреждений профиль подвергается эмалировки или анодированию. Остекление алюминием выглядит современно и лаконично, не перегружает основание балкона и позволяет сэкономить пространство.</p>\n<h2>Цена на алюминиевое остекление</h2>\n<p>Цена на алюминиевое остекление является еще одним преимуществом данного способа оформления балконов. Оно значительно дешевле пластиковых аналогов. Кроме того, в компании «Приоргласс» налажено собственное производство алюминиевых конструкций, что позволяет нам реализовывать их без посреднических наценок.</p>\n<div class=\"info-box-wrapper\">\n<div class=\"images\">\n<img alt=\"Холодное остекление алюминиевым профилем\" src=\"/wp-content/themes/priorglass/images/holodnoe-osteklenie-alyuminievym-profilem.png\"/>\n</div>\n<div class=\"text\">\n<p class=\"title\">Холодное остекление алюминиевым профилем</p>\n<p>Вариант, подходящий для неотапливаемых помещений и объектов — беседок, складов, автомобильных боксов, террас и пр. В зданиях с отоплением такие конструкции применяются для застекления балконов и лоджий, создания перегородок. В числе преимуществ систем данного типа — невысокая цена, надежная защита помещения от факторов окружающей среды.</p>\n<a href=\"/osteklenie-zdanij/alyuminievoe-osteklenie/holodnoe/\">Подробнее <i aria-hidden=\"true\" class=\"fa fa-angle-right\"></i></a>\n</div>\n</div>\n<div class=\"info-box-wrapper\">\n<div class=\"images re\">\n<img alt=\"Теплое остекление алюминиевым профилем\" src=\"/wp-content/themes/priorglass/images/teploe-osteklenie-alyuminievym-profilem.png\"/>\n</div>\n<div class=\"text\">\n<p class=\"title\">Теплое остекление алюминиевым профилем</p>\n<p>Отличается от предыдущего вида термовставками внутри профиля, позволяющими обеспечить высокую степень теплосбережения в помещении. Такие конструкции прочны, надежны, устойчивы к резким температурным перепадам, долговечны. Затраты на их приобретение несколько выше расходов на холодные системы.   </p>\n<a href=\"/osteklenie-zdanij/alyuminievoe-osteklenie/teploe/\">Подробнее <i aria-hidden=\"true\" class=\"fa fa-angle-right\"></i></a>\n</div>\n</div>\n</section>\n<section class=\"wrapper price-list\">\n<div class=\"container-list\">\n<div class=\"element-box\">\n<div class=\"image-box\">\n<img alt=\"Двухстворчатое окно с алюминиевым профилем\" src=\"/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/window-dvuhst.png\" title=\"Двухстворчатое окно с алюминиевым профилем\"/>\n</div>\n<div class=\"title-box\">\n<span>Двухстворчатое окно</span>\n</div>\n<div class=\"price-box\">\n<img src=\"/wp-content/themes/priorglass/images/icon-price-glass.png\"/>\n<span>от 15 000 руб.</span>\n</div>\n</div>\n<div class=\"element-box\">\n<div class=\"image-box\">\n<img alt=\"Трехстворчатое окно с алюминиевым профилем\" src=\"/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/window-trehst.png\" title=\"Трехстворчатое окно с алюминиевым профилем\"/>\n</div>\n<div class=\"title-box\">\n<span>Трехстворчатое окно</span>\n</div>\n<div class=\"price-box\">\n<img src=\"/wp-content/themes/priorglass/images/icon-price-glass.png\"/>\n<span>от 23 000 руб.</span>\n</div>\n</div>\n<div class=\"element-box\">\n<div class=\"image-box\">\n<img alt=\"Остекление П-образного балкона\" src=\"/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/p-obrazniy.png\" title=\"Остекление П-образного балкона\"/>\n</div>\n<div class=\"title-box\">\n<span>П-образный балкон</span>\n</div>\n<div class=\"price-box\">\n<img src=\"/wp-content/themes/priorglass/images/icon-price-glass.png\"/>\n<span>от 18 000 руб.</span>\n</div>\n</div>\n<div class=\"element-box\">\n<div class=\"image-box\">\n<img alt=\"Остекление углового балкона алюминиевым профилем\" src=\"/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/uglovoy-balkon.png\" title=\"Остекление углового балкона алюминиевым профилем\"/>\n</div>\n<div class=\"title-box\">\n<span>Угловой балкон</span>\n</div>\n<div class=\"price-box\">\n<img src=\"/wp-content/themes/priorglass/images/icon-price-glass.png\"/>\n<span>от 15 000 руб.</span>\n</div>\n</div>\n<div class=\"element-box\">\n<div class=\"image-box\">\n<img alt=\"Остекление лоджии алюминиевым профилем\" src=\"/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/lodzhiya.png\" title=\"Остекление лоджии алюминиевым профилем\"/>\n</div>\n<div class=\"title-box\">\n<span>Лоджия</span>\n</div>\n<div class=\"price-box\">\n<img src=\"/wp-content/themes/priorglass/images/icon-price-glass.png\"/>\n<span>от 23 000 руб.</span>\n</div>\n</div>\n<div class=\"element-box\">\n<div class=\"image-box\">\n<img alt='Остекление балкона типа \"Каблук' src=\"/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/balkon-kabluk.png\" title='Остекление балкона типа \"Каблук'/>\n</div>\n<div class=\"title-box\">\n<span>Балкон типа \"Каблук\"</span>\n</div>\n<div class=\"price-box\">\n<img src=\"/wp-content/themes/priorglass/images/icon-price-glass.png\"/>\n<span>от 18 000 руб.</span>\n</div>\n</div>\n</div>\n</section>\n<section class=\"wrapper catalog-list\">\n<h2>Цена на остекление алюминиевым профилем: дополнительные факторы</h2>\n<p>Цена остекления алюминиевым профилем формируется также с учетом следующих факторов: габариты конструкции, тип стеклопакетов и комплектующих, тип расходных материалов, сложность монтажа. Также учитываются затраты на разработку проекта.</p>\n<p>Стоит заметить, что выгодная цена на алюминиевое остекление в Москве отличает компанию «Приоргласс» от других предложений на рынке. У нас вы можете выбрать несколько вариантов профилей, характеристики и ориентировочная стоимость каждого из них указаны ниже.</p>\n<div class=\"container-list\">\n<div class=\"element-box\">\n<div class=\"product-box\">\n<div class=\"image-box\">\n<img alt=\"остекление алюминиевым профилем AGS\" src=\"/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/ags.png\"/>\n</div>\n<div class=\"content-box\">\n<div class=\"title\">\n<span>AGS</span>\n</div>\n<div class=\"price\">\n<img src=\"/wp-content/themes/priorglass/images/icon-price-glass.png\"/>\n<span>Цена от 8 000 руб.</span>\n</div>\n<div class=\"button-wrap\">\n<a class=\"popup\" href=\"#callback\">Получить консультацию</a>\n</div>\n<a class=\"js-toggle\" href=\"#\">Подробнее <i aria-hidden=\"true\" class=\"fa fa-angle-down fa-lg\"></i></a>\n</div>\n</div>\n<div class=\"js-toggle-block\" style=\"display: none;\">\n<ul class=\"tabs-links\">\n<li class=\"active\">\n<span>Характеристики</span>\n</li>\n<li>\n<span>Преимущества</span>\n</li>\n</ul>\n<div class=\"tabs-content\">\n<div class=\"content-box active\">\n<ul>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Высокая теплоизоляция</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Сложные и нестандартные формы конструкций</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Надежность и готовность к интенсивным нагрузкам</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Простая эксплуатация и уход</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Различные варианты заполнения - стеклопакеты, сендвич-панели</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Возможность получить любой цвет конструкции</li>\n</ul>\n</div>\n<div class=\"content-box\">\n<ul class=\"tr\">\n<li><span>Тип профиля</span><span>теплый, холодный</span></li>\n<li><span>Ширина профиля</span><span>от 50 мм</span></li>\n<li><span>Толщина стеклопакета</span><span>2-46 мм</span></li>\n<li><span>Звукоизоляция</span><span>32 дБ</span></li>\n<li><span>Теплоизоляция</span><span>от 0,56</span></li>\n<li><span>Воздухонепроницаемость</span><span>класс А</span></li>\n<li><span>Влагонепроницаемость</span><span>класс А</span></li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n<div class=\"element-box\">\n<div class=\"product-box\">\n<div class=\"image-box\">\n<img alt=\"остекление алюминиевым профилем Schuco\" src=\"/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/Schuco.png\"/>\n</div>\n<div class=\"content-box\">\n<div class=\"title\">\n<span>Schuco</span>\n</div>\n<div class=\"price\">\n<img src=\"/wp-content/themes/priorglass/images/icon-price-glass.png\"/>\n<span>Цена от 25 000 руб.</span>\n</div>\n<div class=\"button-wrap\">\n<a class=\"popup\" href=\"#callback\">Получить консультацию</a>\n</div>\n<a class=\"js-toggle\" href=\"#\">Подробнее <i aria-hidden=\"true\" class=\"fa fa-angle-down fa-lg\"></i></a>\n</div>\n</div>\n<div class=\"js-toggle-block\" style=\"display: none;\">\n<ul class=\"tabs-links\">\n<li class=\"active\">\n<span>Характеристики</span>\n</li>\n<li>\n<span>Преимущества</span>\n</li>\n</ul>\n<div class=\"tabs-content\">\n<div class=\"content-box active\">\n<ul>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Высокая теплоизоляция</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Сложные и нестандартные формы конструкций</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Надежность и готовность к интенсивным нагрузкам</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Простая эксплуатация и уход</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Различные варианты заполнения - стеклопакеты, сендвич-панели</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Возможность получить любой цвет конструкции</li>\n</ul>\n</div>\n<div class=\"content-box\">\n<ul class=\"tr\">\n<li><span>Тип профиля</span><span>теплый, холодный</span></li>\n<li><span>Ширина профиля</span><span>от 30 мм</span></li>\n<li><span>Толщина стеклопакета</span><span>4-70 мм</span></li>\n<li><span>Звукоизоляция</span><span>49 дБ</span></li>\n<li><span>Теплоизоляция</span><span>от 0,64</span></li>\n<li><span>Воздухонепроницаемость</span><span>класс А</span></li>\n<li><span>Влагонепроницаемость</span><span>класс А</span></li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n<div class=\"element-box\">\n<div class=\"product-box\">\n<div class=\"image-box\">\n<img alt=\"остекление алюминиевым профилем Сиал\" src=\"/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/Sial.png\"/>\n</div>\n<div class=\"content-box\">\n<div class=\"title\">\n<span>Сиал</span>\n</div>\n<div class=\"price\">\n<img src=\"/wp-content/themes/priorglass/images/icon-price-glass.png\"/>\n<span>Цена от 6 200 руб.</span>\n</div>\n<div class=\"button-wrap\">\n<a class=\"popup\" href=\"#callback\">Получить консультацию</a>\n</div>\n<a class=\"js-toggle\" href=\"#\">Подробнее <i aria-hidden=\"true\" class=\"fa fa-angle-down fa-lg\"></i></a>\n</div>\n</div>\n<div class=\"js-toggle-block\" style=\"display: none;\">\n<ul class=\"tabs-links\">\n<li class=\"active\">\n<span>Характеристики</span>\n</li>\n<li>\n<span>Преимущества</span>\n</li>\n</ul>\n<div class=\"tabs-content\">\n<div class=\"content-box active\">\n<ul>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Высокая теплоизоляция</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Сложные и нестандартные формы конструкций</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Надежность и готовность к интенсивным нагрузкам</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Простая эксплуатация и уход</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Различные варианты заполнения - стеклопакеты, сендвич-панели</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Возможность получить любой цвет конструкции</li>\n</ul>\n</div>\n<div class=\"content-box\">\n<ul class=\"tr\">\n<li><span>Тип профиля</span><span>теплый, холодный</span></li>\n<li><span>Ширина профиля</span><span>24 мм</span></li>\n<li><span>Толщина стеклопакета</span><span>24-32 мм</span></li>\n<li><span>Звукоизоляция</span><span>27 дБ</span></li>\n<li><span>Теплоизоляция</span><span>от 2,54</span></li>\n<li><span>Воздухонепроницаемость</span><span>класс А</span></li>\n<li><span>Влагонепроницаемость</span><span>класс А</span></li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n<div class=\"element-box\">\n<div class=\"product-box\">\n<div class=\"image-box\">\n<img alt=\"остекление алюминиевым профилем Vidnal\" src=\"/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/Vidnal.png\"/>\n</div>\n<div class=\"content-box\">\n<div class=\"title\">\n<span>Vidnal</span>\n</div>\n<div class=\"price\">\n<img src=\"/wp-content/themes/priorglass/images/icon-price-glass.png\"/>\n<span>Цена от 6 400 руб.</span>\n</div>\n<div class=\"button-wrap\">\n<a class=\"popup\" href=\"#callback\">Получить консультацию</a>\n</div>\n<a class=\"js-toggle\" href=\"#\">Подробнее <i aria-hidden=\"true\" class=\"fa fa-angle-down fa-lg\"></i></a>\n</div>\n</div>\n<div class=\"js-toggle-block\" style=\"display: none;\">\n<ul class=\"tabs-links\">\n<li class=\"active\">\n<span>Характеристики</span>\n</li>\n<li>\n<span>Преимущества</span>\n</li>\n</ul>\n<div class=\"tabs-content\">\n<div class=\"content-box active\">\n<ul>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Высокая теплоизоляция</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Сложные и нестандартные формы конструкций</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Надежность и готовность к интенсивным нагрузкам</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Простая эксплуатация и уход</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Различные варианты заполнения - стеклопакеты, сендвич-панели</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Возможность получить любой цвет конструкции</li>\n</ul>\n</div>\n<div class=\"content-box\">\n<ul class=\"tr\">\n<li><span>Тип профиля</span><span>теплый, холодный</span></li>\n<li><span>Ширина профиля</span><span>60 мм</span></li>\n<li><span>Толщина стеклопакета</span><span>42-49 мм</span></li>\n<li><span>Звукоизоляция</span><span>40 дБ</span></li>\n<li><span>Теплоизоляция</span><span>от 1,03</span></li>\n<li><span>Воздухонепроницаемость</span><span>класс А</span></li>\n<li><span>Влагонепроницаемость</span><span>класс А</span></li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n<div class=\"element-box\">\n<div class=\"product-box\">\n<div class=\"image-box\">\n<img alt=\"остекление алюминиевым профилем Krauss\" src=\"/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/Krauss.png\"/>\n</div>\n<div class=\"content-box\">\n<div class=\"title\">\n<span>Krauss</span>\n</div>\n<div class=\"price\">\n<img src=\"/wp-content/themes/priorglass/images/icon-price-glass.png\"/>\n<span>Цена от 6 000 руб.</span>\n</div>\n<div class=\"button-wrap\">\n<a class=\"popup\" href=\"#callback\">Получить консультацию</a>\n</div>\n<a class=\"js-toggle\" href=\"#\">Подробнее <i aria-hidden=\"true\" class=\"fa fa-angle-down fa-lg\"></i></a>\n</div>\n</div>\n<div class=\"js-toggle-block\" style=\"display: none;\">\n<ul class=\"tabs-links\">\n<li class=\"active\">\n<span>Характеристики</span>\n</li>\n<li>\n<span>Преимущества</span>\n</li>\n</ul>\n<div class=\"tabs-content\">\n<div class=\"content-box active\">\n<ul>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Высокая теплоизоляция</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Сложные и нестандартные формы конструкций</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Надежность и готовность к интенсивным нагрузкам</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Простая эксплуатация и уход</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Различные варианты заполнения - стеклопакеты, сендвич-панели</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Возможность получить любой цвет конструкции</li>\n</ul>\n</div>\n<div class=\"content-box\">\n<ul class=\"tr\">\n<li><span>Тип профиля</span><span>теплый, холодный</span></li>\n<li><span>Ширина профиля</span><span>45 мм</span></li>\n<li><span>Толщина стеклопакета</span><span>1-92 мм</span></li>\n<li><span>Звукоизоляция</span><span>40 дБ</span></li>\n<li><span>Теплоизоляция</span><span>от 2,46</span></li>\n<li><span>Воздухонепроницаемость</span><span>класс А</span></li>\n<li><span>Влагонепроницаемость</span><span>класс А</span></li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n<div class=\"element-box\">\n<div class=\"product-box\">\n<div class=\"image-box\">\n<img alt=\"остекление алюминиевым профилем Татпроф\" src=\"/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/Tatprof.png\"/>\n</div>\n<div class=\"content-box\">\n<div class=\"title\">\n<span>Татпроф</span>\n</div>\n<div class=\"price\">\n<img src=\"/wp-content/themes/priorglass/images/icon-price-glass.png\"/>\n<span>Цена от 6 800 руб.</span>\n</div>\n<div class=\"button-wrap\">\n<a class=\"popup\" href=\"#callback\">Получить консультацию</a>\n</div>\n<a class=\"js-toggle\" href=\"#\">Подробнее <i aria-hidden=\"true\" class=\"fa fa-angle-down fa-lg\"></i></a>\n</div>\n</div>\n<div class=\"js-toggle-block\" style=\"display: none;\">\n<ul class=\"tabs-links\">\n<li class=\"active\">\n<span>Характеристики</span>\n</li>\n<li>\n<span>Преимущества</span>\n</li>\n</ul>\n<div class=\"tabs-content\">\n<div class=\"content-box active\">\n<ul>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Высокая теплоизоляция</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Сложные и нестандартные формы конструкций</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Надежность и готовность к интенсивным нагрузкам</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Простая эксплуатация и уход</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Различные варианты заполнения - стеклопакеты, сендвич-панели</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Возможность получить любой цвет конструкции</li>\n</ul>\n</div>\n<div class=\"content-box\">\n<ul class=\"tr\">\n<li><span>Тип профиля</span><span>теплый, холодный</span></li>\n<li><span>Ширина профиля</span><span>22 мм</span></li>\n<li><span>Толщина стеклопакета</span><span>24-78 мм</span></li>\n<li><span>Звукоизоляция</span><span>39 дБ</span></li>\n<li><span>Теплоизоляция</span><span>от 1,64</span></li>\n<li><span>Воздухонепроницаемость</span><span>класс А</span></li>\n<li><span>Влагонепроницаемость</span><span>класс А</span></li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n<div class=\"element-box\">\n<div class=\"product-box\">\n<div class=\"image-box\">\n<img alt=\"остекление алюминиевым профилем Alutech\" src=\"/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/Alutech.png\"/>\n</div>\n<div class=\"content-box\">\n<div class=\"title\">\n<span>Alutech</span>\n</div>\n<div class=\"price\">\n<img src=\"/wp-content/themes/priorglass/images/icon-price-glass.png\"/>\n<span>Цена от 7 800 руб.</span>\n</div>\n<div class=\"button-wrap\">\n<a class=\"popup\" href=\"#callback\">Получить консультацию</a>\n</div>\n<a class=\"js-toggle\" href=\"#\">Подробнее <i aria-hidden=\"true\" class=\"fa fa-angle-down fa-lg\"></i></a>\n</div>\n</div>\n<div class=\"js-toggle-block\" style=\"display: none;\">\n<ul class=\"tabs-links\">\n<li class=\"active\">\n<span>Характеристики</span>\n</li>\n<li>\n<span>Преимущества</span>\n</li>\n</ul>\n<div class=\"tabs-content\">\n<div class=\"content-box active\">\n<ul>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Высокая теплоизоляция</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Сложные и нестандартные формы конструкций</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Надежность и готовность к интенсивным нагрузкам</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Простая эксплуатация и уход</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Различные варианты заполнения - стеклопакеты, сендвич-панели</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Возможность получить любой цвет конструкции</li>\n</ul>\n</div>\n<div class=\"content-box\">\n<ul class=\"tr\">\n<li><span>Тип профиля</span><span>теплый, холодный</span></li>\n<li><span>Ширина профиля</span><span>43 мм</span></li>\n<li><span>Толщина стеклопакета</span><span>24-72 мм</span></li>\n<li><span>Звукоизоляция</span><span>43 дБ</span></li>\n<li><span>Теплоизоляция</span><span>от 1</span></li>\n<li><span>Воздухонепроницаемость</span><span>класс А</span></li>\n<li><span>Влагонепроницаемость</span><span>класс А</span></li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n<div class=\"element-box\">\n<div class=\"product-box\">\n<div class=\"image-box\">\n<img alt=\"остекление алюминиевым профилем Realit\" src=\"/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/Realit.png\"/>\n</div>\n<div class=\"content-box\">\n<div class=\"title\">\n<span>Realit</span>\n</div>\n<div class=\"price\">\n<img src=\"/wp-content/themes/priorglass/images/icon-price-glass.png\"/>\n<span>Цена от 7 000 руб.</span>\n</div>\n<div class=\"button-wrap\">\n<a class=\"popup\" href=\"#callback\">Получить консультацию</a>\n</div>\n<a class=\"js-toggle\" href=\"#\">Подробнее <i aria-hidden=\"true\" class=\"fa fa-angle-down fa-lg\"></i></a>\n</div>\n</div>\n<div class=\"js-toggle-block\" style=\"display: none;\">\n<ul class=\"tabs-links\">\n<li class=\"active\">\n<span>Характеристики</span>\n</li>\n<li>\n<span>Преимущества</span>\n</li>\n</ul>\n<div class=\"tabs-content\">\n<div class=\"content-box active\">\n<ul>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Высокая теплоизоляция</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Сложные и нестандартные формы конструкций</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Надежность и готовность к интенсивным нагрузкам</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Простая эксплуатация и уход</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Различные варианты заполнения - стеклопакеты, сендвич-панели</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Возможность получить любой цвет конструкции</li>\n</ul>\n</div>\n<div class=\"content-box\">\n<ul class=\"tr\">\n<li><span>Тип профиля</span><span>теплый, холодный</span></li>\n<li><span>Ширина профиля</span><span>79 мм</span></li>\n<li><span>Толщина стеклопакета</span><span>4-71 мм</span></li>\n<li><span>Звукоизоляция</span><span>39 дБ</span></li>\n<li><span>Теплоизоляция</span><span>от 0,35</span></li>\n<li><span>Воздухонепроницаемость</span><span>класс А</span></li>\n<li><span>Влагонепроницаемость</span><span>класс А</span></li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n<div class=\"element-box\">\n<div class=\"product-box\">\n<div class=\"image-box\">\n<img alt=\"остекление алюминиевым профилем Mastech\" src=\"/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/mastech.png\"/>\n</div>\n<div class=\"content-box\">\n<div class=\"title\">\n<span>Mastech</span>\n</div>\n<div class=\"price\">\n<img src=\"/wp-content/themes/priorglass/images/icon-price-glass.png\"/>\n<span>Цена от 6 100 руб.</span>\n</div>\n<div class=\"button-wrap\">\n<a class=\"popup\" href=\"#callback\">Получить консультацию</a>\n</div>\n<a class=\"js-toggle\" href=\"#\">Подробнее <i aria-hidden=\"true\" class=\"fa fa-angle-down fa-lg\"></i></a>\n</div>\n</div>\n<div class=\"js-toggle-block\" style=\"display: none;\">\n<ul class=\"tabs-links\">\n<li class=\"active\">\n<span>Характеристики</span>\n</li>\n<li>\n<span>Преимущества</span>\n</li>\n</ul>\n<div class=\"tabs-content\">\n<div class=\"content-box active\">\n<ul>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Высокая теплоизоляция</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Сложные и нестандартные формы конструкций</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Надежность и готовность к интенсивным нагрузкам</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Простая эксплуатация и уход</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Различные варианты заполнения - стеклопакеты, сендвич-панели</li>\n<li><i aria-hidden=\"true\" class=\"fa fa-plus\"></i> Возможность получить любой цвет конструкции</li>\n</ul>\n</div>\n<div class=\"content-box\">\n<ul class=\"tr\">\n<li><span>Тип профиля</span><span>теплый, холодный</span></li>\n<li><span>Ширина профиля</span><span>44 мм</span></li>\n<li><span>Толщина стеклопакета</span><span>20-46 мм</span></li>\n<li><span>Звукоизоляция</span><span>31 дБ</span></li>\n<li><span>Теплоизоляция</span><span>от 0,65</span></li>\n<li><span>Воздухонепроницаемость</span><span>класс А</span></li>\n<li><span>Влагонепроницаемость</span><span>класс А</span></li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n</div>\n</section>\n<section class=\"wrapper use-list\">\n<h2>Применение остекления алюминиевым профилем</h2>\n<p>Остекление алюминиевым профилем применяется при строительстве и оформлении:</p>\n<ul>\n<li>частных коттеджей;</li>\n<li>многоэтажных жилых домов;</li>\n<li>торговых центров, кинотеатров, спортивных комплексов и других зданий общественного назначения;</li>\n<li>социальных объектов: школ, университетов и пр.;</li>\n<li>террас, беседок;</li>\n<li>подземных и наземных переходов;</li>\n<li>помещений промышленного назначения;</li>\n<li>оранжерей, зимних садов.</li>\n</ul>\n<p>Изготовление алюминиевых конструкций с помощью современных технологий позволяет создавать легкие и прочные системы для указанных выше объектов. Это могут быть рамы, перегородки, тамбуры, входные группы, прозрачные кровли, фасады и т. д. </p>\n<div class=\"container-list\">\n<div class=\"element-box\">\n<div class=\"image-box\">\n<img alt=\"алюминиевое остекление домов\" src=\"/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/homes.png\"/>\n</div>\n<div class=\"title-box\">\n<span>жилых домов, в т.ч. многоэтажных;</span>\n</div>\n</div>\n<div class=\"element-box\">\n<div class=\"image-box\">\n<img alt=\"алюминиевое остекление зданий\" src=\"/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/ofice.png\"/>\n</div>\n<div class=\"title-box\">\n<span>зданий общественного назначения(ТРЦ, спортивные комплексы)</span>\n</div>\n</div>\n<div class=\"element-box\">\n<div class=\"image-box\">\n<img alt=\"алюминиевое остекление складских площадок\" src=\"/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/promishlennie.png\"/>\n</div>\n<div class=\"title-box\">\n<span>производственных и складских площадок;</span>\n</div>\n</div>\n<div class=\"element-box\">\n<div class=\"image-box\">\n<img alt=\"алюминиевое остекление террас\" src=\"/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/terrasa.png\"/>\n</div>\n<div class=\"title-box\">\n<span>террас, беседок, лоджий;</span>\n</div>\n</div>\n<div class=\"element-box\">\n<div class=\"image-box\">\n<img alt=\"алюминиевое остекление зимних садов\" src=\"/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/sadi.png\"/>\n</div>\n<div class=\"title-box\">\n<span>зимних садов, оранжерей;</span>\n</div>\n</div>\n<div class=\"element-box\">\n<div class=\"image-box\">\n<img alt=\"алюминиевое остекление витрин\" src=\"/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/vitrini.png\"/>\n</div>\n<div class=\"title-box\">\n<span>витрин, эркеров, куполов;</span>\n</div>\n</div>\n<div class=\"element-box\">\n<div class=\"image-box\">\n<img alt=\"алюминиевое остекление инерьеров\" src=\"/wp-content/themes/priorglass/images/alyuminievoe-osteklenie/intereri.png\"/>\n</div>\n<div class=\"title-box\">\n<span>инерьеров в офисах — конструкции используют в качестве перегородок.</span>\n</div>\n</div>\n</div>\n<h2>Преимущества алюминиевого остекления</h2>\n<p>Алюминиевое остекление — это оптимальное соотношения качества материалов, доступной стоимости и функциональности. В числе его преимуществ:</p>\n<ul>\n<li>универсальность — системы подходят и для объектов с малой площадью, и для панорамного остекления;</li>\n<li>экологическая безопасность — в составе алюминия не содержится вредных веществ;</li>\n<li>пластичность материала — это дает возможность изготавливать рамы любых форм;</li>\n<li>стойкость к температурным перепадам — эксплуатационные характеристики сохраняются при диапазоне от – 60 до + 90 °С;</li>\n<li>малый вес — системы подходят даже для домов старой постройки;</li>\n<li>высокие антикоррозийные характеристики и невосприимчивость к факторам окружающей среды;</li>\n<li>прочность и долговечность;</li>\n<li>высокая скорость монтажа — сборка модулей производится на месте установки.</li>\n</ul>\n</section>\n<section class=\"section-box\">\n<div class=\"container special-content\">\n<div class=\"container-title\"><h2>Алюминиевое остекление</h2></div>\n<div class=\"content-box\">\n<ul>\n<li><a href=\"https://priorglass.ru/osteklenie-zdanij/alyuminievoe-osteklenie/vitrazhnoe/\">Алюминиевое витражное остекление</a></li>\n<li><a href=\"https://priorglass.ru/osteklenie-zdanij/konstruktsii-s-alyuminievym-profilem/\">Конструкции из алюминиевого профиля</a></li>\n</ul>\n</div>\n</div>\n</section>\n</div>",
+  "sourceSha256": "304c6179b6ae4f5178669ec8a366ac1b22e06493e331a6578f6fa9058d02fbe5"
+}

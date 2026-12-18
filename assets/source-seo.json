@@ -7090,6 +7090,38 @@
         }
       ],
       "sourceSha256": "0a4296d90c8758867283ee90e4cb6369aa76796be8a9cdfe90a6237ff3b2cc57"
+    },
+    "osteklenie-zdanij/alyuminievoe-osteklenie/index.html": {
+      "source": "https://priorglass.ru/osteklenie-zdanij/alyuminievoe-osteklenie/",
+      "resolvedSource": "https://priorglass.ru/osteklenie-zdanij/alyuminievoe-osteklenie/",
+      "title": "Остекление алюминиевым профилем в Москве - цена за м2 на алюминиевое остекление - «Приоргласс»",
+      "meta": [
+        {
+          "property": "og:title",
+          "content": "Алюминиевое остекление"
+        },
+        {
+          "property": "og:image",
+          "content": "/wp-content/themes/priorglass/img/logo.png"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:url",
+          "content": "/osteklenie-zdanij/alyuminievoe-osteklenie/"
+        },
+        {
+          "name": "description",
+          "content": "Алюминиевое остекление в Москве под ключ недорого. Цены на остекление алюминием. Остекление алюминиевым профилем с гарантией. Выезд специалиста на объект бесплатно."
+        },
+        {
+          "name": "keywords",
+          "content": "остекление алюминиевым профилем,остекление алюминием,алюминиевое остекление цена,остекление алюминиевым профилем цена,алюминиевое остекление цена в москве"
+        }
+      ],
+      "sourceSha256": "304c6179b6ae4f5178669ec8a366ac1b22e06493e331a6578f6fa9058d02fbe5"
     }
   }
 }

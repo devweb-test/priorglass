@@ -39,6 +39,7 @@ PARTITION_DETAIL_SLUGS += (
 )
 COMPANY_SLUGS += PARTITION_DETAIL_SLUGS
 COMPANY_SLUGS += ('riflenoe-steklo',)
+COMPANY_SLUGS += ('osteklenie-zdanij/alyuminievoe-osteklenie',)
 GLASS_MATERIAL_SLUGS = tuple(page['slug'] for page in json.loads((ROOT / 'assets/glass-materials-content.json').read_text())['pages'])
 COMPANY_SLUGS += GLASS_MATERIAL_SLUGS
 GLASS_THICKNESS_SLUGS = tuple('prozrachnoe-steklo/' + slug for slug in ('steklo-2-mm', 'steklo-3-mm', 'steklo-4mm', 'steklo-5mm', 'steklo-6mm', 'steklo-8mm', 'steklo-10mm', 'steklo-12-mm', 'steklo-15-mm', 'steklo-19-mm'))
